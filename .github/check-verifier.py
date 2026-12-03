@@ -17,7 +17,7 @@ with tempfile.TemporaryDirectory() as work:
     artifact = Path(work) / 'fixture.json'
     for body, expected in [(proof, True), ('by sorry', False)]:
         artifact.write_text(json.dumps({'version':2, 'imports':[], 'dependencies':[], 'theorem':'Readiness.'+name,
-            'source':'namespace Readiness\ntheorem '+name+' '+statement+' := '+body+'\nend Readiness\n'}, ensure_ascii=False))
+            'source':'namespace Readiness\ntheorem '+name+' '+statement+' := '+body+'\nend Readiness\n'}, ensure_ascii=False, indent=2) + '\n')
         result = subprocess.run([sys.executable,'scripts/verify_open.py',str(artifact),'--policy',str(policy),
             '--policy-hash',config['policy']['sha256'],'--head',revision,'--base',revision,'--protocol-commit',commit,
             '--repository',config['repository']], capture_output=True,text=True)

@@ -30,6 +30,6 @@ jobs:
       - name: Build pinned Lean and Mathlib
         working-directory: protocol
         run: bash github/build-full-lean.sh
-      - name: Check proof acceptance, rejection and upstream attribution
+      - name: Check proof acceptance and rejection
         working-directory: protocol
         run: python3 ../problem/.github/check-verifier.py ../problem
