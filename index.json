@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Multi-block absorbed-stream recovery for the leanVM duplex transcript (closes D3 GoalT1)",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "The finalized registration transaction failed execution.",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-6-1eaeeae5bc92-6ecb1de32adb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47229297681",
-      "updatedAt": "2026-12-03T23:44:13.969Z",
+      "updatedAt": "2026-12-03T23:44:17.599Z",
       "commentId": 7395826357,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-4-6564df32e020-28da64124931",
