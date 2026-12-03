@@ -1,0 +1,73 @@
+{
+  "schema_version": 3,
+  "problem": "verified-ethereum",
+  "kind": "lemma",
+  "title": "Recover every tagged absorption from an accepted multi-block leanVM duplex trace",
+  "claim": "Theorem `recover` proves `B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.GoalT1` from credited `pr-2-b0b657901e70-02639dd4c2b8` (`leanVM@d3228718` Mathlib restatement: `KeccakState := Vector UInt64 25`, `E := UInt64 × UInt64`, `dsObserve := 1`, `dsPowNonce := 4`, `rateScalars := 4`, `absorb`/`squeeze`/`absorbNonce` per `Transcript.lean`; not Rust or consensus security):\nstructure Sponge where\n  state : KeccakState\n  pending : List (E × ℕ)\n  ground : Option E := none\ninductive Op where\n  | observe (x : E)\n  | grind (nonce : E)\n  | sample\n  deriving DecidableEq\nabbrev Logged := StateT (List KeccakState) Id\ndef logged (π : KeccakState → KeccakState) (x : KeccakState) : Logged KeccakState :=\n  modifyGet fun log ↦ (π x, log ++ [x])\ndef step (π : KeccakState → KeccakState) (sp : Sponge) : Op → Logged (Option Sponge)\n  | .observe x =>\n    match sp.ground with\n    | none => some <$> absorb (logged π) sp x dsObserve\n    | some _ => pure none\n  | .grind n =>\n    match sp.ground with\n    | none => (fun r ↦ some r.2) <$> absorbNonce (logged π) sp n\n    | some _ => pure none\n  | .sample => (fun r ↦ some r.2) <$> squeeze (logged π) sp\ndef runOps (π : KeccakState → KeccakState) : Sponge → List Op → Logged (Option Sponge)\n  | sp, [] => pure (some sp)\n  | sp, op :: ops => do\n    match ← step π sp op with\n    | some sp' => runOps π sp' ops\n    | none => pure none\ndef trace (π : KeccakState → KeccakState) (sp : Sponge) (ops : List Op) :\n    List KeccakState × Option Sponge :=\n  let r := Id.run ((runOps π sp ops).run [])\n  (r.2, r.1)\ndef absorbed : List Op → List (E × ℕ)\n  | [] => []\n  | .observe x :: ops => (x, dsObserve) :: absorbed ops\n  | .grind n :: ops => (n, dsPowNonce) :: absorbed ops\n  | .sample :: ops => absorbed ops\ndef slotE (t : KeccakState) (i : ℕ) : E := (Keccak.lane t (4 * i), Keccak.lane t (4 * i + 1))\ndef slotTag (t : KeccakState) (i : ℕ) : UInt64 := Keccak.lane t (4 * i + 3)\ndef parsePending (t : KeccakState) : List (E × ℕ) :=\n  ((List.range 4).takeWhile fun i ↦ slotTag t i ≠ 0).map fun i ↦ (slotE t i, (slotTag t i).toNat)\ndef GoalT1 : Prop :=\n  ∀ (π : KeccakState → KeccakState) (s0 : KeccakState) (ops : List Op)\n    (qs : List KeccakState) (sp : Sponge),\n    trace π ⟨s0, [], none⟩ ops = (qs, some sp) →\n    absorbed ops = qs.flatMap parsePending ++ sp.pending\nWe prove a stronger induction invariant from any valid queue and existing query log. Each successful operation appends exactly its absorbed entries to the decoded history. A full-queue grind first flushes four entries and then flushes the nonce. The selected theorem returns this GoalT1 proof and the existing GoalS1 statement-binding guarantee as distinct projections.",
+  "novelty": "The new result closes the D3 Target GoalT1 for any deterministic state transformation, including noninjective transformations. Upstream already decodes a single well-formed rate block. The additional theorem relates every successful step to a conserved decoded prefix, including automatic flushes, nonce flushes, and cached challenges, then composes the relation over arbitrary accepted runs. GoalS1 is inherited in full and we claim no novelty for it.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/verified-ethereum/pull/2",
+      "relationship": "Supplies the exact GoalT1 proposition, the logged semantics, the decoder, and the existing GoalS1 proof. The new induction operates directly on these definitions."
+    },
+    {
+      "reference": "https://github.com/leanEthereum/leanVM/blob/d3228718029c792de015f75f469624ba2ac8f080/formal/lean_vm/LeanVM/Protocol/Compile/Rom/Encoding.lean",
+      "relationship": "The upstream parsePending_duplexOf theorem is the single-block predecessor. Here four finite length cases give the local lane-model parser lemma for any nonzero tag exactly representable in UInt64."
+    },
+    {
+      "reference": "https://github.com/leanEthereum/leanVM/blob/d3228718029c792de015f75f469624ba2ac8f080/formal/Statement/Verifier/Transcript.lean",
+      "relationship": "The D3 restatement models observe, grind, and sample using these rate, domain-tag and cached-challenge conventions."
+    }
+  ],
+  "research_direction": "Verified Ethereum Season 1 Target GoalT1, recovery of the ordered observation and grind-nonce stream across duplex blocks",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/verified-ethereum/pull/2",
+        "title": "Season 1 transcript and digest anchor",
+        "authors": [
+          "MuncleUscles/verified-ethereum contributors"
+        ],
+        "relationship": "Supplies the exact GoalT1 proposition, the logged semantics, the decoder, and the existing GoalS1 proof. The new induction operates directly on these definitions.",
+        "priority_evidence": "The credited D3 bundle fixes these definitions and expressly identifies GoalT1 as open."
+      },
+      {
+        "reference": "https://github.com/leanEthereum/leanVM/blob/d3228718029c792de015f75f469624ba2ac8f080/formal/lean_vm/LeanVM/Protocol/Compile/Rom/Encoding.lean",
+        "title": "Single-block duplex encoding and decoding",
+        "authors": [
+          "leanEthereum contributors"
+        ],
+        "relationship": "The upstream parsePending_duplexOf theorem is the single-block predecessor. Here four finite length cases give the local lane-model parser lemma for any nonzero tag exactly representable in UInt64.",
+        "priority_evidence": "The named lemma occurs in the pinned upstream tree before this contribution."
+      },
+      {
+        "reference": "https://github.com/leanEthereum/leanVM/blob/d3228718029c792de015f75f469624ba2ac8f080/formal/Statement/Verifier/Transcript.lean",
+        "title": "Duplex operations in the leanVM verifier specification",
+        "authors": [
+          "leanEthereum contributors"
+        ],
+        "relationship": "The D3 restatement models observe, grind, and sample using these rate, domain-tag and cached-challenge conventions.",
+        "priority_evidence": "The pinned source defines the rate, pending queue, and duplex operations used by the anchor."
+      }
+    ],
+    "discovery_basis": "Compared the credited D3 anchor, the open Season 1 research PRs, and the pinned leanVM transcript and single-block decoder. The multi-block conservation proof is a formalization of the publicly posed target; no exhaustive literature priority claim."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/duplex-absorbed-stream.json",
+    "reproduce": "Run the trusted open-agent check research/submissions/duplex-absorbed-stream.json --lean."
+  },
+  "dependencies": [
+    {
+      "id": "pr-2-b0b657901e70-02639dd4c2b8",
+      "use": "The recovery proof uses D3’s actual public types, parser, logged evaluator and GoalT1. The second projection of the selected result directly reuses the credited theorem VE.result to provide GoalS1.",
+      "importance": "The shared vocabulary lets callers project the exact launch target and compare transcript and public-statement evidence in the same model. VE.result is needed only for the inherited digest-binding projection."
+    }
+  ],
+  "attribution": {
+    "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+    "contributions": "Edgars Nemše, assisted by Codex, developed the finite slot decoder, the valid-queue step invariant, the arbitrary-log induction and the GoalT1 specialization. The transcript model and digest theorem are credited to the D3 anchor and the upstream authors identified above."
+  },
+  "limitations": "Applies to accepted traces starting at the specified empty queue, given every permutation input in order and the final pending queue. It recovers tagged absorptions. The anchor already gives examples of distinct operation lists with identical traces. This proof assumes the D3 lane model and establishes no Rust refinement, permutation hardness, Fiat–Shamir security, proof-of-work validation, or consensus property."
+}
