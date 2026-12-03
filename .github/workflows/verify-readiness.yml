@@ -1,0 +1,35 @@
+name: Verified Ethereum Lean readiness
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.open-math/**', '.github/workflows/verify-readiness.yml', '.github/check-verifier.py']
+  push:
+    branches: [main]
+    paths: ['.open-math/**', '.github/workflows/verify-readiness.yml', '.github/check-verifier.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Read this exact reviewed problem configuration
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          path: problem
+          persist-credentials: false
+      - name: Read the pinned protocol implementation
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: MuncleUscles/pnp.fun
+          ref: a2a28236abd2f4f91cd637333a4c75b36e625b31
+          path: protocol
+          persist-credentials: false
+      - name: Build pinned Lean and Mathlib
+        working-directory: protocol
+        run: bash github/build-full-lean.sh
+      - name: Check proof acceptance, rejection and upstream attribution
+        working-directory: protocol
+        run: python3 ../problem/.github/check-verifier.py ../problem
