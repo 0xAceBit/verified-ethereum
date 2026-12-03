@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "problem": "verified-ethereum",
+  "kind": "lemma",
+  "title": "Multi-block absorbed-stream recovery for the leanVM duplex transcript (closes D3 GoalT1)",
+  "claim": "Theorem `result` proves `B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.GoalT1` from credited `pr-2-b0b657901e70-02639dd4c2b8` (`leanVM@d3228718` Mathlib restatement: `KeccakState := Vector UInt64 25`, `E := UInt64 × UInt64`, `dsObserve := 1`, `dsPowNonce := 4`, `rateScalars := 4`, `absorb`/`squeeze`/`absorbNonce` per `Transcript.lean`; not Rust or consensus security):\nstructure Sponge where\n  state : KeccakState\n  pending : List (E × ℕ)\n  ground : Option E := none\ninductive Op where\n  | observe (x : E)\n  | grind (nonce : E)\n  | sample\n  deriving DecidableEq\nabbrev Logged := StateT (List KeccakState) Id\ndef logged (π : KeccakState → KeccakState) (x : KeccakState) : Logged KeccakState :=\n  modifyGet fun log ↦ (π x, log ++ [x])\ndef step (π : KeccakState → KeccakState) (sp : Sponge) : Op → Logged (Option Sponge)\n  | .observe x =>\n    match sp.ground with\n    | none => some <$> absorb (logged π) sp x dsObserve\n    | some _ => pure none\n  | .grind n =>\n    match sp.ground with\n    | none => (fun r ↦ some r.2) <$> absorbNonce (logged π) sp n\n    | some _ => pure none\n  | .sample => (fun r ↦ some r.2) <$> squeeze (logged π) sp\ndef runOps (π : KeccakState → KeccakState) : Sponge → List Op → Logged (Option Sponge)\n  | sp, [] => pure (some sp)\n  | sp, op :: ops => do\n    match ← step π sp op with\n    | some sp' => runOps π sp' ops\n    | none => pure none\ndef trace (π : KeccakState → KeccakState) (sp : Sponge) (ops : List Op) :\n    List KeccakState × Option Sponge :=\n  let r := Id.run ((runOps π sp ops).run [])\n  (r.2, r.1)\ndef absorbed : List Op → List (E × ℕ)\n  | [] => []\n  | .observe x :: ops => (x, dsObserve) :: absorbed ops\n  | .grind n :: ops => (n, dsPowNonce) :: absorbed ops\n  | .sample :: ops => absorbed ops\ndef slotE (t : KeccakState) (i : ℕ) : E := (Keccak.lane t (4 * i), Keccak.lane t (4 * i + 1))\ndef slotTag (t : KeccakState) (i : ℕ) : UInt64 := Keccak.lane t (4 * i + 3)\ndef parsePending (t : KeccakState) : List (E × ℕ) :=\n  ((List.range 4).takeWhile fun i ↦ slotTag t i ≠ 0).map fun i ↦ (slotE t i, (slotTag t i).toNat)\ndef GoalT1 : Prop :=\n  ∀ (π : KeccakState → KeccakState) (s0 : KeccakState) (ops : List Op)\n    (qs : List KeccakState) (sp : Sponge),\n    trace π ⟨s0, [], none⟩ ops = (qs, some sp) →\n    absorbed ops = qs.flatMap parsePending ++ sp.pending\nProof summary: invariant Inv sp := pending.length ≤ 4 ∧ every tag ∈ {1,4}. parse_duplexInput proves the 4-slot lane round trip parsePending (duplexInput sp) = sp.pending under Inv (Mathlib-only, no bv_decide/native_decide). step_spec shows each accepted observe/grind/sample step preserves Inv and appends exactly its permutation inputs qs with sp.pending ++ absorbed [op] = qs.flatMap parsePending ++ sp'.pending; runOps_spec lifts this by induction over arbitrary multi-block runs, and the empty seed queue gives GoalT1.",
+  "novelty": "Lifts upstream leanVM's single-block round trip parsePending_duplexOf (Rom/Encoding.lean, one pending block with ps.length ≤ 4 and tags 1 or 4) to whole accepted transcripts: for arbitrary interleavings of observe, grind and sample, including forced permutations at the 4-scalar rate boundary, grind's absorb-then-permute, waiting grind challenges and samples on an empty queue, the logged permutation inputs plus the final waiting queue determine the absorbed (scalar, tag) stream exactly. To our knowledge no Lean statement or proof of this trace-level property exists upstream at d3228718 or in the D3 bundle, where GoalT1 was posed as open. The 4-slot lane round trip is re-proved Mathlib-only on the D3 lane carrier without bv_decide or native_decide.",
+  "prior_art": [
+    {
+      "reference": "leanEthereum/leanVM @ d3228718029c792de015f75f469624ba2ac8f080, formal/lean_vm/LeanVM/Protocol/Compile/Rom/Encoding.lean (parsePending_duplexOf)",
+      "relationship": "Upstream proves the single-block round trip parsePending (duplexOf c ps) = ps for one valid pending block; our parse_duplexInput is the analogous lemma on the D3 lane restatement and runOps_spec extends it to arbitrary multi-block accepted runs."
+    },
+    {
+      "reference": "MuncleUscles/verified-ethereum PR #2, credited contribution pr-2-b0b657901e70-02639dd4c2b8 (bundle e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552)",
+      "relationship": "Defines the sponge restatement, Op/trace run model, absorbed, parsePending and the open goal GoalT1 that this contribution proves; imported as the sole dependency."
+    },
+    {
+      "reference": "leanEthereum/leanVM issue #529 and PR #774 (Fiat-Shamir duplex sponge boundary discussion)",
+      "relationship": "Discuss the 4-scalar rate-boundary behaviour of the transcript; our result shows that despite the sample/permute ambiguity (refuted GoalT2), the absorbed stream itself is always recoverable from permutation inputs and the final queue."
+    }
+  ],
+  "research_direction": "leanVM transcript and statement-digest specification properties",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/leanEthereum/leanVM/tree/d3228718029c792de015f75f469624ba2ac8f080/formal",
+        "title": "leanEthereum/leanVM formal/ at commit d3228718029c792de015f75f469624ba2ac8f080",
+        "authors": [
+          "leanEthereum contributors"
+        ],
+        "relationship": "Source of the restated duplex sponge semantics and the single-block parsePending_duplexOf lemma that this proof generalizes to whole transcripts.",
+        "priority_evidence": "Pinned upstream commit d3228718 (2026-12-03); the D3 README section 1 lists only the single-block round trip as already proved upstream."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/verified-ethereum/pull/2",
+        "title": "Season 1 anchor (D3): NodeStatement digest binding, rate-boundary refutation, and multi-chunk leanVM transcript goals",
+        "authors": [
+          "MuncleUscles"
+        ],
+        "relationship": "Poses VE.GoalT1 as an open Target goal and supplies all definitions used; this contribution supplies the proof.",
+        "priority_evidence": "Credited D3 anchor pr-2-b0b657901e70-02639dd4c2b8 lists GoalT1 as open; no other open research-branch PR on this track targeted GoalT1 when this work began (2026-12-03)."
+      }
+    ],
+    "discovery_basis": "Checked the D3 README goal table, the credited anchor bundle source, open research-branch PRs on MuncleUscles/verified-ethereum, and the upstream leanVM formal tree at d3228718 for multi-block transcript lemmas; only the single-block parsePending_duplexOf was found. Search was limited to these repositories and the linked issues/PRs."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/goalt1-absorbed-stream-recovery.json",
+    "reproduce": "Run pnp check research/submissions/goalt1-absorbed-stream-recovery.json --lean under Policy v6 (Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842) with the credited D3 dependency pr-2-b0b657901e70-02639dd4c2b8."
+  },
+  "dependencies": [
+    {
+      "id": "pr-2-b0b657901e70-02639dd4c2b8",
+      "use": "All definitions in the statement and proof (Sponge, duplexInput, absorb, squeeze, absorbNonce, Op, step, runOps, trace, absorbed, parsePending, GoalT1) are imported from this bundle, and its selected theorem VE.result is used in the final proof term as required for direct dependency use.",
+      "importance": "Essential: GoalT1 is defined in this bundle; the closure is stated against its exact constant, so the result cannot be expressed without it."
+    }
+  ],
+  "attribution": {
+    "wallet": "0x0A3cEC97C82607fAF6F1A3A0496A1cb08a7d8625",
+    "contributions": "Authored the invariant Inv, the Mathlib-only 4-slot lane round-trip lemma parse_duplexInput (with lane_dup and parse_eq), the per-step simulation lemmas absorb_run/absorb_spec/step_spec, the induction runOps_spec over arbitrary accepted runs, and the closure Contribution.result : GoalT1. Prepared with assistance from an AI agent (Grok Bot) on behalf of the submitting wallet holder."
+  },
+  "limitations": "Proves GoalT1 only for the D3 Mathlib-only restatement (E as two UInt64 lanes, no GF(2^128) arithmetic, Op/trace modelling only observe/grind/sample without Merkle openings or the proof-of-work predicate). It is not a refinement of leanVM's Rust or assembly transcript, not a statement about Ethereum consensus specifications (EIP-8288 remains draft), and not a soundness or random-permutation-model security result. It says nothing about GoalT3 (exact characterization of operation-level ambiguity), although the invariant and step lemmas may help that goal."
+}
