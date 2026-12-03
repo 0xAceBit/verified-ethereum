@@ -13,13 +13,13 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Strengthened leanVM NodeStatement digest binding (GoalS1), fifth-scalar collision (¬GoalT2), and transcript goals",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2-b0b657901e70-02639dd4c2b8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47223549246",
-      "updatedAt": "2026-12-03T23:09:39.223Z",
+      "updatedAt": "2026-12-03T23:09:45.433Z",
       "commentId": 7394950474,
       "needsResume": true
     }
