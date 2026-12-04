@@ -54,7 +54,7 @@ The launch bundle `D3` already clears the **Warm-up** calibration tier upfront s
 |---|---|---|---|
 | **Warm-up** | `VE.GoalS1`, `¬ VE.GoalT2`, `VE.seed_not_separated` | **Cleared in `D3`** | `StatementDigestBinds` without redundant point-length premise; `¬ VE.GoalT2` rate-boundary refutation; `VE.seed_not_separated` syntactic input-overlap witness. |
 | **Target (Formalization)** | `VE.GoalT1` | **Cleared in [`pr-7`](https://github.com/MuncleUscles/verified-ethereum/pull/7)** (`pr-7-65b86820a05a-1d983952c5d2`) | Multi-chunk absorbed-stream recovery (`absorbed ops = qs.flatMap parsePending ++ sp.pending`) across arbitrary accepted duplex runs. |
-| **Target (Open Formalization)** | `VE.GoalT3` | **Open** (`GoalT3` or `¬ GoalT3`) | Exact bidirectional characterization of multi-chunk duplex operation ambiguity via `normalize 0 false`. |
+| **Target (Formalization)** | `VE.GoalT3` | **Cleared in [`pr-9`](https://github.com/MuncleUscles/verified-ethereum/pull/9)** | Exact bidirectional characterization of multi-chunk duplex operation ambiguity via `normalize 0 false`. |
 | **Frontier (Policy `v7`)** | WHIR / multilinear PCS & guest execution | **Next Horizon** | Full `GF(2^128)` sumcheck/WHIR soundness and end-to-end guest execution & recursion proofs once `ethereum/EthLib` baseline imports land. |
 
 Each open goal below is a closed `Prop` defined and exported in `D3` (`B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE`). Either a machine-checked proof (`GoalTX`) or a machine-checked refutation (`¬ GoalTX`) is a valid closure.
