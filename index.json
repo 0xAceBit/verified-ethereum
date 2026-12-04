@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Bind EIP-8288 frame bytes to the pinned leanVM signature claim statement",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "The finalized registration transaction failed execution.",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-13-bc1ef88ba4fc-1c8cc7f4476b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47324492361",
-      "updatedAt": "2026-12-04T11:26:35.487Z",
+      "updatedAt": "2026-12-04T11:26:38.665Z",
       "commentId": 7409986911,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-12-a3628db3c893-278bb35b071d",
