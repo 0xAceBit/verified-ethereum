@@ -1,6 +1,8 @@
 # Verified Ethereum: `leanVM`, `leanSPHINCS`, & `EIP-8288` Implementation-to-Spec Conformance (`verified-ethereum`)
 
-[Explore the Ethereum post-quantum initiative](https://pnp.fun/ethereum-pq/) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+[Explore the Ethereum post-quantum initiative](https://pnp.fun/ethereum-pq/) · [**Wave 3 `Policy v7` EVM & QROM Blueprints (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+
+> **Wave 3 `Policy v7` (`EthLib` + `PQAI` + `EIP-8288` Privacy) Track Now Open:** For theorems directly importing `EthLib.Execution.Evm`, refining the `4,814 B` Yul `leanSPHINCS` AA/multisig wallet, proving `SETCODEFROM` irreversibility, `EIP-8141 + FOCIL` mempool frame isolation, or `< 25k`-gas `PqPrivacyPool8288` conservation & nullifier soundness, submit to [**`MuncleUscles/pq-evm-blueprints`**](https://github.com/MuncleUscles/pq-evm-blueprints) (`Policy v7` + `.olean` `PnpTrunk` + `46 KB` WASM fix). Mathlib conformance proofs against pinned `leanVM@d3228718` & `EthLib@212d502f` transcripts, serialization, and recursive `NodeStatement` batching continue right here on `verified-ethereum`!
 
 Machine-checked Lean 4.36 implementation-to-specification conformance results for Ethereum's pinned post-quantum cryptographic infrastructure: [`leanEthereum/leanVM`](https://github.com/leanEthereum/leanVM/tree/d3228718029c792de015f75f469624ba2ac8f080) (`d3228718` — verifier/transcript interfaces, wire serialization, recursive `NodeStatement` batching, and `EIP-8288`/`EIP-8504` claim bridges) and [`ethereum/EthLib`](https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416) (`212d502f` — `leanSPHINCS`, `leanXMSS`, Keccak sponge, and EVM frame/gas semantics).
 
