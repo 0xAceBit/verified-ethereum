@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact characterization of leanVM duplex transcript ambiguity by normalize (closes D3 GoalT3)",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-9-55013d91db6f-5bc3cc45fb1c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47235483620",
-      "updatedAt": "2026-12-04T00:32:48.140Z",
+      "updatedAt": "2026-12-04T00:32:53.347Z",
       "commentId": 7396672946,
       "needsResume": true
     },
