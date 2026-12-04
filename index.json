@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-20-2b5328e8c83f-42c73b23094e",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-9-55013d91db6f-5bc3cc45fb1c",
+            "points": "20",
+            "reason": "The downstream trace_splice proof applies the earlier theorem's normal-form-to-trace implication to two independently established successful runs with equal global normal forms. This supplies equality of query logs and final sponges for the stage-boundary counterexample and supports its common accepted-output witness. The reuse is mathematically meaningful, not merely an import or citation. However, these fixed short operation lists permit direct transition reduction; the downstream proof does not exploit the difficult completeness direction or an arbitrary-length application. This warrants modest replaceable-infrastructure impact, not discovery credit or a higher band."
+          }
+        ],
+        "reason": "Award one band, paying 20 points from the existing 60-point reserve. The evidence shows a genuine earlier-to-later mathematical application, with no demonstrated circular attribution or artificial splitting. Repeated use in the counterexample and accepted-output witness is counted once. The limited, readily replaceable specialization does not justify additional bands. The remaining 40 reserve points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-9-55013d91db6f-5bc3cc45fb1c"
       ],
       "report": "reports/pr-20-2b5328e8c83f-42c73b23094e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47435104521",
-      "updatedAt": "2026-12-04T22:22:13.562Z",
+      "updatedAt": "2026-12-04T22:22:19.841Z",
       "commentId": 7425357753,
       "needsResume": true
     },
