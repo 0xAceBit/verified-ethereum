@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "State-threaded duplex composition and the limit of grind/sample stage barriers",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-20-2b5328e8c83f-42c73b23094e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47435104521",
-      "updatedAt": "2026-12-04T22:14:51.358Z",
+      "updatedAt": "2026-12-04T22:14:57.415Z",
       "commentId": 7425357753,
       "needsResume": true
     },
