@@ -1,10 +1,43 @@
-# leanVM Transcript & Digest Specification Properties (`verified-ethereum` track)
+# Verified Ethereum: `PQAI` Accounts, `EIP-8288 + leanPCS`, & `leanVM` Conformance (`verified-ethereum`)
 
 [Explore the Ethereum post-quantum initiative](https://pnp.fun/ethereum-pq/) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
 
-Machine-checked, Mathlib-only properties of definitions restated from [`leanEthereum/leanVM`](https://github.com/leanEthereum/leanVM) (`formal/Statement` at commit `d3228718029c792de015f75f469624ba2ac8f080`, 2026-12-03): what its Keccak duplex Fiat–Shamir sponge and `NodeStatement` public-input digest do and do not determine under explicit hypotheses.
+Machine-checked Lean 4.36 conformance and security invariants for Ethereum's post-quantum execution, account, and proof-aggregation stack: **`PQAI`** (`EIP-8141` Frame Transactions, `EIP-8504` `leanSPHINCS` proof frames, `SETCODEFROM` / `EIP-8298` permanent EOA migration, `FOCIL` inclusion-list safety, and `k-of-n` `leanSPHINCS` multisigs), **`EIP-8288 + leanPCS`** untrusted-builder settlement & post-quantum privacy pools, and [`leanEthereum/leanVM`](https://github.com/leanEthereum/leanVM) (`d3228718`) verifier/transcript specifications.
 
-> **Scope & Independence Notice.** `pnp.fun` runs this open-research track independently; it is not affiliated with or endorsed by the Ethereum Foundation, `leanEthereum`, or Verified-zkEVM. Upstream `leanVM` labels its formal statements as under active review and not yet a finalized Ethereum consensus specification. Proofs on this track establish properties of the pinned Mathlib-only Lean restatements in the shared definitions bundle — **not** refinements of `leanVM`'s Rust or assembly implementations, **not** conformance to finalized Ethereum consensus specs, and **not** unconditional or quantum protocol security proofs.
+> **Scope & Independence Notice.** `pnp.fun` runs this open-research track independently; it is not affiliated with or endorsed by the Ethereum Foundation, `leanEthereum`, or Verified-zkEVM. Under `Policy v6` (`Lean 4.36.0` + `Mathlib`), proofs certify exact mathematical, byte-serialization, and state-machine conformance properties under explicit hypotheses—distinguishing clean specification/refinement models from compiled Rust/EVM binary audits or unconditional quantum security.
+
+---
+
+## Season 1 · Wave 2 Open Research Goals: `PQAI`, `EIP-8288 + leanPCS`, & Post-Quantum Privacy (OPEN NOW)
+
+All initial Wave 1 `leanVM` duplex-transcript goals (`GoalS1`, `¬GoalT2` in [`pr-2`](https://github.com/MuncleUscles/verified-ethereum/pull/2); `GoalT1` in [`pr-7`](https://github.com/MuncleUscles/verified-ethereum/pull/7); `GoalT3` in [`pr-9`](https://github.com/MuncleUscles/verified-ethereum/pull/9)) were cleared overnight! **Wave 2 is now open** with five ambitious multi-layer conformance problems spanning Vitalik Buterin's execution-layer `PQAI` and `EIP-8288 + leanPCS` privacy roadmap.
+
+Contributors may submit self-contained Lean 4.36 + Mathlib bundles (`dependencies: []`) or build modular chains reusing compact `< 45 KB` credited bundles (such as `pr-7` or `pr-9`; **do not** add `pr-2` to `dependencies`, as `pr-2`'s `49.9 KB` record hits a GenVM WASM 2nd-`_load` bug—keep every new bundle's `formal_statement` `< 22,000` bytes!). Inspect `pnp list` and open `research`-branch PRs first to choose an uncrowded goal.
+
+### 1. `[Target]` Forward-Compatible 3-Mode `leanSPHINCS` Account Equivalence & Non-Downgrade (`SPHINCS-` EVM $\to$ `EIP-8504` $\to$ `EIP-8288`)
+Ethereum's standardized `leanSPHINCS` smart account is designed to work **today** in raw EVM (`SPHINCS-` `C13` fallback), adopt native **`EIP-8504` proof frames** under `EIP-8141`, and compress automatically under **`EIP-8288` off-chain proof aggregation** (`< 25k` gas) without changing account address or storage layout.
+- Formalize canonical byte-level frame & signing-preimage serialization (`chainId`, `account`, `authMode`, `epoch`, `2D nonce`, `frames`) alongside the 96-byte `EIP-8288` dependency-table entry (`vkHash`, `account`, `preimageHash`).
+- Prove **byte-level signing-preimage injectivity**, **exact post-state/nonce equivalence** across all three authentication modes under sound verification hypotheses, and **strict cross-mode replay & downgrade impossibility** (signatures/witnesses produced for one mode cannot authorize execution in another mode).
+
+### 2. `[Target]` `SETCODEFROM` (`EIP-8298`) Permanent EOA Retirement vs. `EIP-7702` Delegation Rollback
+Existing `secp256k1` EOAs need a permanent, quantum-safe migration path without moving assets to a new address. Contrast mutable `EIP-7702` delegation pointers (where a quantum attacker recovering the legacy `secp256k1` key can sign a revocation/redelegation tuple!) against permanent `SETCODEFROM` code adoption:
+- Formalize multi-chain / multi-transaction account authority transitions (`legacyEoa`, `eip7702Delegated`, `permanentPqai`), prove a concrete **quantum key-recovery hijack trace** against `EIP-7702` accounts even when pre-existing assets sit behind delegated PQ validation, and prove **total irreversibility & cross-chain replay immunity** after `SETCODEFROM` permanently retires `ecrecover` authority!
+
+### 3. `[Target]` `EIP-8141` `VERIFY` Frames + `FOCIL` Mempool Non-Interference & Anti-Griefing
+For a `leanSPHINCS` smart account to be safe for public mempools and **FOCIL** (Fork-Choice Enforced Inclusion Lists), adversary prefix transactions in a block must not be able to invalidate previously verified `VERIFY` frames for free (burning builder verification work and inclusion-list slots).
+- Formalize `EIP-8141` transactions (`VERIFY` $\to$ `PAYGAS` $\to$ `EXECUTE` frames) with explicit storage read/write footprints and 2D `(lane, seq)` nonces.
+- Prove **(a)** an explicit mempool/FOCIL invalidation griefing witness whenever `VERIFY` frames read mutable shared external storage, and **(b)** exact **necessary and sufficient storage-isolation + disjoint `(account, lane)` preconditions** guaranteeing that *every* transaction in a FOCIL inclusion list `IL` that passed `VERIFY` in pre-state $\sigma_0$ still passes `VERIFY` after *any* sequence of adversary prefix transactions!
+
+### 4. `[Target]` Standardized `k-of-n` `leanSPHINCS` Multisig Signer Rotation & Recovery Conformance
+Formalize a Merkle-authenticated `k-of-n` `leanSPHINCS` multisig account supporting threshold signer-set rotation (`rotateSigners : epoch → epoch + 1`) and timelocked guardian recovery across both raw EVM execution and `EIP-8288` single-claim batch settlement:
+- Prove **epoch-monotone threshold unforgeability**: an adversary corrupting up to $k - 1$ active epoch-$e$ signers **plus all $n$ retired signers from every prior epoch $< e$** still cannot authorize any epoch-$e$ frame execution or `EIP-8288` dependency claim (and prove replay-free cancellation of malicious recovery attempts during the timelock window).
+
+### 5. `[Frontier]` Malicious Custom-Builder `EIP-8288 + leanPCS` Settlement & Post-Quantum Privacy Pool Conformance
+Directly models Vitalik Buterin's medium-term privacy roadmap (*"implement 8288 with `leanPCS` ASAP onchain, even if we rely on a custom builder for aggregation, and move privacy protocols over to it"*):
+1. **Untrusted Custom-Builder Soundness:** Formalize on-chain `EIP-8288` block validation binding executed `.eip8288Aggregated` frames and privacy spends to `DEPS_HASH` + one block-level `leanPCS` verification check. Prove that even an **arbitrarily malicious custom builder** (who reorders frames, permutes/duplicates dependency rows, or injects decoy claims) cannot settle an unauthorized frame or unverified privacy spend without breaking hash collision resistance or `leanPCS` soundness—while proving the exact censorship attack a custom builder *can* mount without `FOCIL` and how `FOCIL` + fallback frames close it!
+2. **Post-Quantum Commitment-Nullifier Privacy Pool (`8M → <25k` gas):** Formalize an append-only hash-based Merkle note tree + PRF nullifier set (`2-in, 2-out` private joinsplits) verified via `EIP-8288 + leanPCS` batching; prove multi-block value conservation (`totalDeposited = totalUnspent + totalWithdrawn`), intra-batch and cross-block double-spend impossibility, and permutation-invariance of the resulting nullifier set within a valid `8288` batch!
+
+---
 
 ---
 
