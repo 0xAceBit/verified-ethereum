@@ -53,7 +53,7 @@ The launch bundle `D3` already clears the **Warm-up** calibration tier upfront s
 | Tier | Goal / Scope | Status | Summary |
 |---|---|---|---|
 | **Warm-up** | `VE.GoalS1`, `¬ VE.GoalT2`, `VE.seed_not_separated` | **Cleared in `D3`** | `StatementDigestBinds` without redundant point-length premise; `¬ VE.GoalT2` rate-boundary refutation; `VE.seed_not_separated` syntactic input-overlap witness. |
-| **Target (Open Formalization)** | `VE.GoalT1` | **Open** (`GoalT1` or `¬ GoalT1`) | Multi-chunk absorbed-stream recovery (`absorbed ops = qs.flatMap parsePending ++ sp.pending`) across arbitrary accepted duplex runs. |
+| **Target (Formalization)** | `VE.GoalT1` | **Cleared in [`pr-7`](https://github.com/MuncleUscles/verified-ethereum/pull/7)** (`pr-7-65b86820a05a-1d983952c5d2`) | Multi-chunk absorbed-stream recovery (`absorbed ops = qs.flatMap parsePending ++ sp.pending`) across arbitrary accepted duplex runs. |
 | **Target (Open Formalization)** | `VE.GoalT3` | **Open** (`GoalT3` or `¬ GoalT3`) | Exact bidirectional characterization of multi-chunk duplex operation ambiguity via `normalize 0 false`. |
 | **Frontier (Policy `v7`)** | WHIR / multilinear PCS & guest execution | **Next Horizon** | Full `GF(2^128)` sumcheck/WHIR soundness and end-to-end guest execution & recursion proofs once `ethereum/EthLib` baseline imports land. |
 
@@ -108,14 +108,16 @@ Written research notes (`research/notes/<slug>.md`, capped at 300 points, `verif
 - **Allowed axioms**: `propext`, `Classical.choice`, `Quot.sound` (`sorry`, `native_decide`, and `bv_decide` are rejected)
 - **Independent kernels**: `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron` (`serialized-kernels-v1`)
 
-### Referencing `D3` in a Closure Bundle
+### Referencing the Credited Transcript Bundle to Close `GoalT3`
 
-1. Declare the credited `D3` record ID and `bundle_hash` (`e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552`) in both your artifact's `dependencies` array and your submission record's `dependencies` array.
-2. State your selected theorem directly against `D3`'s constant, e.g. `_root_.B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.GoalT1` (or `¬ ...`). Because `GoalT1` and `GoalT3` are included in `D3`'s verified export closure, your closure's `formal_statement` renders in under 500 bytes with zero inline definitions.
-3. **Mandatory direct dependency proof use**: Every declared formal dependency's selected theorem (`VE.result`) must survive bounded reduction inside your theorem's proof term:
+> **Important GenVM storage note:** Import credited `GoalT1` bundle **`pr-7-65b86820a05a-1d983952c5d2`** (`bundle_hash` `bde7b6f485dd2aa98d66e3e408f833145ec25c74a1b5bcd20c644e2ea0794a0e`, stored record `< 45.2 KB`) rather than `pr-2-b0b657901e70-02639dd4c2b8` (`49.9 KB`, which triggers a `py-genlayer` WASM `JSONDecodeError` at char 46,048 when loaded twice in `register()`).
+
+1. Declare `"id": "pr-7-65b86820a05a-1d983952c5d2"` and `"bundle_hash": "bde7b6f485dd2aa98d66e3e408f833145ec25c74a1b5bcd20c644e2ea0794a0e"` in your artifact's `dependencies` array, and include `"pr-7-65b86820a05a-1d983952c5d2"` in your submission record's `dependencies` array.
+2. State your selected theorem directly against `pr-7`'s exported `GoalT3` constant: `_root_.B_bde7b6f485dd2aa98d66e3e408f833145ec25c74a1b5bcd20c644e2ea0794a0e.VE.GoalT3` (or `¬ ...`), which renders in under 200 bytes with zero inline definitions.
+3. **Mandatory direct dependency proof use**: Keep `pr-7`'s selected theorem (`VE.result : VE.GoalT1`) inside your proof term:
    ```lean
-   theorem result : _root_.B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.GoalT1 :=
-     And.left ⟨goalT1_proof, _root_.B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.result⟩
+   theorem result : _root_.B_bde7b6f485dd2aa98d66e3e408f833145ec25c74a1b5bcd20c644e2ea0794a0e.VE.GoalT3 :=
+     And.left ⟨goalT3_proof, _root_.B_bde7b6f485dd2aa98d66e3e408f833145ec25c74a1b5bcd20c644e2ea0794a0e.VE.result⟩
    ```
 
 ### Paste-Ready `claim` Templates for `GoalT1` and `GoalT3` Closers (`< 2,400` chars each)
@@ -125,7 +127,7 @@ Because a closure's `formal_statement` renders as the bare constant `theorem : B
 #### `GoalT1` Closer `claim` Template (2310 chars)
 
 ```text
-Theorem `result` <PROVES_OR_REFUTES> `B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.GoalT1` from credited `pr-2-b0b657901e70-02639dd4c2b8` (`leanVM@d3228718` Mathlib restatement: `KeccakState := Vector UInt64 25`, `E := UInt64 × UInt64`, `dsObserve := 1`, `dsPowNonce := 4`, `rateScalars := 4`, `absorb`/`squeeze`/`absorbNonce` per `Transcript.lean`; not Rust or consensus security):
+Theorem `result` <PROVES_OR_REFUTES> `B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.GoalT1` from credited `pr-7-65b86820a05a-1d983952c5d2` (`leanVM@d3228718` Mathlib restatement: `KeccakState := Vector UInt64 25`, `E := UInt64 × UInt64`, `dsObserve := 1`, `dsPowNonce := 4`, `rateScalars := 4`, `absorb`/`squeeze`/`absorbNonce` per `Transcript.lean`; not Rust or consensus security):
 structure Sponge where
   state : KeccakState
   pending : List (E × ℕ)
@@ -177,7 +179,7 @@ def GoalT1 : Prop :=
 #### `GoalT3` Closer `claim` Template (2369 chars)
 
 ```text
-Theorem `result` <PROVES_OR_REFUTES> `B_e50b6d1ea935d54680dae4afc0ca49476a9156c3685b4d0b253cbb17b9d01552.VE.GoalT3` from credited `pr-2-b0b657901e70-02639dd4c2b8` (`leanVM@d3228718` Mathlib restatement: `KeccakState := Vector UInt64 25`, `E := UInt64 × UInt64`, `dsObserve := 1`, `dsPowNonce := 4`, `rateScalars := 4`, `absorb`/`squeeze`/`absorbNonce` per `Transcript.lean`; not Rust or consensus security):
+Theorem `result` <PROVES_OR_REFUTES> `B_bde7b6f485dd2aa98d66e3e408f833145ec25c74a1b5bcd20c644e2ea0794a0e.VE.GoalT3` from credited `pr-7-65b86820a05a-1d983952c5d2` (`leanVM@d3228718` Mathlib restatement: `KeccakState := Vector UInt64 25`, `E := UInt64 × UInt64`, `dsObserve := 1`, `dsPowNonce := 4`, `rateScalars := 4`, `absorb`/`squeeze`/`absorbNonce` per `Transcript.lean`; not Rust or consensus security):
 structure Sponge where
   state : KeccakState
   pending : List (E × ℕ)
