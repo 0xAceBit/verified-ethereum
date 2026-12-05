@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-58-0b48cf16ffdf-cfe9f3f4257c",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-42-44255b653007-f1b0e692fe15",
+            "points": "66",
+            "reason": "Substantive reuse is demonstrated in two connected parts of the downstream proof. The certificate constructs its degree-128 cell-constant polynomial and injective column labels using the earlier geometry, nodal translation and label-injectivity results; these enable one locator root to cover all 128 symbols in a corrupt column. The audit also applies the earlier prepared authenticated evaluator to turn the false quotient identity into an arbitrary-point check while preserving the exact 24,961-multiplication count and truncated-hash-clash alternative. Generic interpolation could replace some functionality, but would not directly preserve these column-level and authenticated-cost guarantees. This supports band2 rather than routine infrastructure credit, without awarding discovery credit for classical decoding or interpolation."
+          }
+        ],
+        "reason": "Award two bands, totaling 66 points from the existing 100-point reserve. The earlier evaluator has a standalone mathematical purpose, and the downstream result adds corruption certificates, exact localization and sharp ambiguity rather than merely duplicating it. The supplied proofs show no circular attribution or artificial splitting warranting rejection. The connected uses are counted once, not as separate awards. Impact is substantive but does not demonstrate the unusually strong impact required for band3. The remaining 34 reserve points return to the downstream contributor; the existing 400-point upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-42-44255b653007-f1b0e692fe15"
       ],
       "report": "reports/pr-58-0b48cf16ffdf-cfe9f3f4257c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47526695646",
-      "updatedAt": "2026-12-05T14:25:25.554Z",
+      "updatedAt": "2026-12-05T14:25:32.083Z",
       "commentId": 7439002699,
       "needsResume": true
     },
