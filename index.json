@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-50-3a9a2056a6e3-8bfc622af191",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-35-6511244783f0-cdff2972ba2c",
+            "points": "80",
+            "reason": "Substantive, result-specific reuse beyond routine infrastructure: the downstream falseBound proof extracts the exact fixed-invalid-blob seed set and its 67,092,481 bound from guestLaw, supplying B in the adaptive product and linear-risk inequalities. The final certificate also uses presentation to instantiate the concrete field, decoder and evaluation domain, while byteCount supplies the actual 2^256 answer-space size. Replacing these artifacts would require reproving the concrete guest guarantee, not merely substituting a generic field library. This supports two bands, but not unusually strong impact or discovery credit for classical algebra."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The earlier concrete guest theorem and the later adaptive counting and witness-composition theorem have distinct mathematical roles; the evidence supports meaningful extension rather than artificial splitting or circular attribution. Inherited host and Merkle lemmas receive no separate or recursive award, and multiple uses of the same eligible artifact are counted together. No evidence warrants a third band. The remaining 40 reserve points return to the downstream contributor; the 480-point upfront payout and fixed 600-point total budget remain unchanged."
+      },
       "dependencies": [
         "pr-35-6511244783f0-cdff2972ba2c"
       ],
       "report": "reports/pr-50-3a9a2056a6e3-8bfc622af191.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47511862834",
-      "updatedAt": "2026-12-05T11:22:03.926Z",
+      "updatedAt": "2026-12-05T11:22:09.547Z",
       "commentId": 7436808357,
       "needsResume": true
     },
