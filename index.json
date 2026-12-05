@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Duplex acceptance is exactly the grind discipline, preserved by normalize with its trace output",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-9-55013d91db6f-5bc3cc45fb1c",
+        "pr-41-896e6e3da973-ebc8027681c4"
+      ],
       "report": "reports/pr-49-f8e6e49f579d-a3759cc7321d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47510249851",
-      "updatedAt": "2026-12-05T10:43:02.941Z",
+      "updatedAt": "2026-12-05T10:43:07.470Z",
       "commentId": 7436571637,
       "needsResume": true
     },
