@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-41-896e6e3da973-ebc8027681c4",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-9-55013d91db6f-5bc3cc45fb1c",
+            "points": "20",
+            "reason": "The downstream proof imports the PR #9 namespace and directly applies nf_normalize, the nO/nG/nS equation lemmas, and Contribution.result in proof bodies (not merely as citations). This is concrete reuse of known infrastructure: the retraction statements are short inductions that follow from PR #9's lemmas, and the trace-equality corollary simply re-expresses PR #9's GoalT3 reverse direction. The reuse is useful but replaceable — the downstream contribution is a modest gap-filler over the credited model, not a substantive new result beyond routine infrastructure. Band1 is appropriate."
+          }
+        ],
+        "reason": "Evaluating reuse of the eligible artifact (pr-9-55013d91db6f-5bc3cc45fb1c) by the downstream result (pr-41-896e6e3da973-ebc8027681c4). The downstream proof imports the PR #9 namespace, directly applies nf_normalize (used to derive normalize_idempotent), the equation lemmas nO/nG/nS (used in normalize_of_nf and absorbed_normalize), and calls B_9a7deca...Contribution.result in trace_eq_of_normalize_eq. This is concrete, substantive proof-body use, not mere citation. However, the downstream contribution is itself a small formalization gap-filler over the credited PR #7/#9 model: items (1)-(3) are short list inductions, and item (4) simply restates PR #9's GoalT3 reverse direction via .mpr. The reuse is meaningful but the marginal mathematical impact is modest — it packages known infrastructure (NF predicate, nxt, nf_normalize, result) into a retraction framing without new ambiguity, security, or compositional result. No artificial splitting or circular attribution is evident; the dependency is honestly declared. This warrants band1 (useful but replaceable known infrastructure) rather than band2, since the new statements are straightforward consequences of PR #9's lemmas and the absorbed-stream preservation is a routine observation about sample deletion. Allocating one band at band1 = 20 points to pr-9-55013d91db6f-5bc3cc45fb1c."
+      },
       "dependencies": [
         "pr-9-55013d91db6f-5bc3cc45fb1c"
       ],
       "report": "reports/pr-41-896e6e3da973-ebc8027681c4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47501624882",
-      "updatedAt": "2026-12-05T09:11:16.760Z",
+      "updatedAt": "2026-12-05T09:11:20.695Z",
       "commentId": 7435269086,
       "needsResume": true
     },
