@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Normalize and NF decompose over list append at the folded duplex state, with a single explicit boundary correction",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-45-7aa53c4f34e0-d057b320d389.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47506341599",
-      "updatedAt": "2026-12-05T09:58:16.702Z",
+      "updatedAt": "2026-12-05T09:58:20.885Z",
       "commentId": 7435985881,
       "needsResume": true
     },
