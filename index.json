@@ -20,14 +20,36 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-45-7aa53c4f34e0-d057b320d389",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-9-55013d91db6f-5bc3cc45fb1c",
+            "points": "40",
+            "reason": "The downstream proof folds nxt to define stateAfter, uses nO/nG/nS throughout the normalization inductions, and uses NF in the append characterization. This is useful mathematical infrastructure, not merely an import. However, these definitions and unfolding equations are readily replaceable; component (4) only specializes the existing trace characterization to appended lists. That specialization does not establish additional substantive impact warranting band2."
+          },
+          {
+            "band": 1,
+            "id": "pr-41-896e6e3da973-ebc8027681c4",
+            "points": "40",
+            "reason": "The downstream proof applies the fixed-point law twice after normalize_append, converting the normal forms of the two NF parts into the original lists and proving component (5). This is concrete, useful reuse, but the fixed-point lemma is a short structural-induction consequence of NF and normalize. Its use supports modest infrastructure credit, not discovery credit or a higher-impact award."
+          }
+        ],
+        "reason": "Award two bands totaling 80 points from the existing 120-point reserve; return the remaining 40 points to the downstream contributor, leaving the upfront payout unchanged. The core append decomposition and boundary correction are proved downstream, rather than supplied by either earlier artifact. Routine corollaries and repackaged statements do not justify spending the third band. The allocations distinguish the two actual uses without duplicating attribution or recursively crediting dependencies. No circular attribution is demonstrated, and contributor identity plays no role."
+      },
       "dependencies": [
         "pr-9-55013d91db6f-5bc3cc45fb1c",
         "pr-41-896e6e3da973-ebc8027681c4"
       ],
       "report": "reports/pr-45-7aa53c4f34e0-d057b320d389.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47506341599",
-      "updatedAt": "2026-12-05T10:06:39.743Z",
+      "updatedAt": "2026-12-05T10:06:45.021Z",
       "commentId": 7435985881,
       "needsResume": true
     },
