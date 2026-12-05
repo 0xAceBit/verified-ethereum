@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EIP-8288 / PR #12787 to leanVM Soundness Bridge, Sorting, Discards & Stripping",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-66-ff68511cb960-8d1a6bb45a30.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47545032294",
-      "updatedAt": "2026-12-05T17:06:40.134Z",
+      "updatedAt": "2026-12-05T17:06:46.274Z",
       "commentId": 7441741648,
       "needsResume": true
     },
