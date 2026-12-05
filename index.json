@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-55-e2611457f307-a2728cfe699a",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-35-6511244783f0-cdff2972ba2c",
+            "points": "80",
+            "reason": "Substantive reuse of the concrete field-and-encoding witness, beyond importing a field instance: the downstream proof uses its injective bit-indexed grid to establish the 14-level additive folding structure, and its seed-pair bijection to prove word-decoder injectivity and obtain the left inverse needed for byte-for-byte recovery. Replacing this artifact would require rebuilding these exact layout-compatible guarantees. Credit is for specialized verified infrastructure, not discovery of finite-field or erasure-decoding mathematics; the earlier seed-count and signed-recovery conclusions are not separately credited."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The demonstrated reuse supports the concrete algorithm-to-layout theorem and is neither citation-only nor a duplicate of the downstream derivative algorithm. The supplied dependency direction and distinct mathematical roles show no circular attribution or artificial splitting. The evidence does not establish unusually strong impact warranting band3. Return the remaining 40 points to the downstream contributor, leaving the upfront payout and fixed total budget unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-35-6511244783f0-cdff2972ba2c"
       ],
       "report": "reports/pr-55-e2611457f307-a2728cfe699a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47532909601",
-      "updatedAt": "2026-12-05T15:17:20.073Z",
+      "updatedAt": "2026-12-05T15:17:24.982Z",
       "commentId": 7439928177,
       "needsResume": true
     },
