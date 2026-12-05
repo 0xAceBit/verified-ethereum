@@ -20,13 +20,29 @@
       "impactReserve": "160",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-35-6511244783f0-cdff2972ba2c",
+        "status": "provisional",
+        "budget": 160,
+        "band_points": 53,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-24-cf5be1f4bf2b-c089e461ec5b",
+            "points": "106",
+            "reason": "The downstream proof substantively reuses this artifact's protocol-specific guest-check characterization and signed recovery machinery. It applies guestCode to show that an invalid blob has a nonzero syndrome, syndBound and guestEval to identify and bound its accepting challenges, and certificate together with recovery to obtain collision-or-byte-equality and unique recovery from 64 columns. Replacing this dependency would require reconstructing the guest-to-codeword argument and its integration with signed-root recovery, not merely substituting a routine library lemma. Classical interpolation and polynomial root bounds receive no discovery credit. The abstract result and the downstream concrete field, encoding, domain and normalization proofs have distinct mathematical content; the evidence does not indicate artificial splitting, circular attribution or duplicate credit."
+          }
+        ],
+        "reason": "Band2 is supported by concrete reuse beyond routine infrastructure, but the demonstrated impact does not justify band3. The award consumes two bands, paying 106 points from the existing 160-point reserve. The remaining 54 points return to the downstream contributor; the 640-point upfront payout remains unchanged and the fixed 800-point total is preserved. No recursive propagation occurs. Attribution and account arrangements do not affect this assessment."
+      },
       "dependencies": [
         "pr-24-cf5be1f4bf2b-c089e461ec5b"
       ],
       "report": "reports/pr-35-6511244783f0-cdff2972ba2c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47491985076",
-      "updatedAt": "2026-12-05T07:22:58.680Z",
+      "updatedAt": "2026-12-05T07:23:05.193Z",
       "commentId": 7433821845,
       "needsResume": true
     },
