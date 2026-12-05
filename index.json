@@ -20,13 +20,16 @@
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-73-2d9f8c4382e4-fdc1ed4945f1",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-73-2d9f8c4382e4-fdc1ed4945f1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47546530732",
-      "updatedAt": "2026-12-05T17:32:00.348Z",
+      "updatedAt": "2026-12-05T17:32:08.281Z",
       "commentId": 7441952850,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-66-ff68511cb960-8d1a6bb45a30",
