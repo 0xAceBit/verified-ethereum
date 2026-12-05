@@ -20,13 +20,29 @@
       "impactReserve": "160",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-51-fcd553b51a71-ec3335bb2a87",
+        "status": "provisional",
+        "budget": 160,
+        "band_points": 53,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-35-6511244783f0-cdff2972ba2c",
+            "points": "106",
+            "reason": "Substantive, specialized reuse: the downstream certificate obtains the concrete field and decoder from this artifact; its normalized-basis laws establish the butterfly split identities, its bit-indexed point law identifies FFT outputs with the specified evaluation order, and its cardinality and decoder-pair bijection support byte serialization bijectivity. Replacing these components would require rebuilding concrete conformance proofs, not merely substituting a generic field library. This merits band2 for demonstrated reuse, not discovery credit for classical field theory or additive FFTs."
+          }
+        ],
+        "reason": "The evidence supports one substantive award beyond routine infrastructure, but not unusually strong band3 impact. The earlier field presentation and the later systematic encoder have distinct mathematical roles; no artificial splitting, circular attribution, or duplicate allocation is demonstrated. Unused seed-security conclusions receive no additional credit, and inherited recovery results receive no separate or recursive award. Two bands transfer 106 points from the existing 160-point reserve; the remaining 54 return to the downstream contributor. The 640-point upfront payout and fixed 800-point total remain unchanged."
+      },
       "dependencies": [
         "pr-35-6511244783f0-cdff2972ba2c"
       ],
       "report": "reports/pr-51-fcd553b51a71-ec3335bb2a87.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47514076125",
-      "updatedAt": "2026-12-05T11:54:36.075Z",
+      "updatedAt": "2026-12-05T11:54:42.160Z",
       "commentId": 7437122517,
       "needsResume": true
     },
