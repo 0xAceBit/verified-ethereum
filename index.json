@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-44-9bb16ea7c711-cb25b0ad2b6c",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-9-55013d91db6f-5bc3cc45fb1c",
+            "points": "40",
+            "reason": "The downstream proof explicitly applies this artifact's trace/normal-form equivalence to the two accepted composite runs, obtaining global normal-form equality before barrier factorization and reserved-marker splitting. This supplies the substantive semantic bridge from equal traces to stage recovery, not merely definitions, an import, or a citation. Replacing it would require re-establishing the nontrivial completeness and injectivity argument for normalized accepted runs; elementary list splitting alone cannot supply that step. The downstream theorem adds a distinct separator-recovery conclusion, so the demonstrated reuse is not simply duplication or artificial subdivision of the earlier theorem."
+          }
+        ],
+        "reason": "Award two bands for concrete, substantive reuse beyond routine infrastructure. The evidence supports a direct mathematical dependency without circular attribution, but not unusually strong impact warranting band3: the demonstrated application is a bounded extension within the same formal duplex model. No separate credit is assigned for transitive dependencies, overlapping boundary machinery, or previously established splice behavior. The allocation pays 40 points from the existing 60-point reserve; the remaining 20 points return to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-9-55013d91db6f-5bc3cc45fb1c"
       ],
       "report": "reports/pr-44-9bb16ea7c711-cb25b0ad2b6c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47535695346",
-      "updatedAt": "2026-12-05T15:40:18.780Z",
+      "updatedAt": "2026-12-05T15:40:24.366Z",
       "commentId": 7440341760,
       "needsResume": true
     },
