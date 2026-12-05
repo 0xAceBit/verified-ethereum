@@ -42,9 +42,9 @@
       ],
       "report": "reports/pr-66-ff68511cb960-8d1a6bb45a30.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47545032294",
-      "updatedAt": "2026-12-05T17:19:01.517Z",
+      "updatedAt": "2026-12-05T17:19:09.395Z",
       "commentId": 7441741648,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-62-0784d92cc1b7-b767a1857203",
