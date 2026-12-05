@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Reserved-separator compositional injectivity for duplex stage boundaries",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-44-9bb16ea7c711-cb25b0ad2b6c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47535695346",
-      "updatedAt": "2026-12-05T15:36:39.320Z",
+      "updatedAt": "2026-12-05T15:36:44.785Z",
       "commentId": 7440341760,
       "needsResume": true
     },
