@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The leanVM duplex normal form is canonical: unique NF representatives, deletion-only length and filter laws, and transcript-determined NF forms",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-43-7f3a08e38a06-26469cba1bd3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47505146609",
-      "updatedAt": "2026-12-05T09:45:24.749Z",
+      "updatedAt": "2026-12-05T09:45:30.235Z",
       "commentId": 7435778970,
       "needsResume": true
     },
