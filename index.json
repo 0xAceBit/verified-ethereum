@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-71-2eba00039e0f-3ce5102153af",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-42-44255b653007-f1b0e692fe15",
+            "points": "80",
+            "reason": "The downstream proof substantively uses the prepared authenticated evaluator for every 64-column mask: its correctness supplies the two native-field evaluations per scalar that the new byte bridge converts into exact systematic-payload recovery. It also directly uses versioned-path binding to establish the one-cell node-value guarantee. This is a specialized mathematical interface supporting two actual conclusions, not merely a citation or import. Replacement would require rebuilding an authenticated evaluator with the matching concrete field and byte representation. However, alternative interpolation constructions exist, and the downstream certificate does not exploit the earlier multiplication-count advantage, so the demonstrated impact supports band2 rather than band3."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The evidence establishes substantive integration beyond routine known infrastructure, while leaving the separate Deneb calculation and sharp read bounds attributable to the downstream work. The evaluator, binding lemma and inherited byte model are assessed together, without duplicate or recursive awards for their dependency closure. The supplied proof structure supports a genuine extension rather than circular attribution or artificial splitting. The remaining 40 points return to the downstream contributor; the 480-point upfront payout and fixed 600-point total budget remain unchanged."
+      },
       "dependencies": [
         "pr-42-44255b653007-f1b0e692fe15"
       ],
       "report": "reports/pr-71-2eba00039e0f-3ce5102153af.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47549686211",
-      "updatedAt": "2026-12-05T18:12:43.548Z",
+      "updatedAt": "2026-12-05T18:12:48.876Z",
       "commentId": 7442470723,
       "needsResume": true
     },
