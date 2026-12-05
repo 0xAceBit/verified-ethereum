@@ -114,7 +114,7 @@ def GoalT1 : Prop :=
 
 - **Tier**: **Target (Open Formalization)**
 - **Meaning**: Across any accepted whole-transcript run from seed `⟨s0, [], none⟩`, concatenating `parsePending` over all permutation inputs `qs` with the remaining final queue `sp.pending` recovers the exact sequence of absorbed `(scalar, tag)` pairs. This lifts upstream's single-block `parsePending_duplexOf` to arbitrary multi-block runs with interleaving `.observe`, `.grind`, and `.sample` steps.
-- **What closing requires**: Expected true, but non-trivial to formalize cleanly: a closer must re-prove the 4-slot lane round trip (`duplexInput` → `parsePending`) in Mathlib-only Lean without `bv_decide`/`native_decide`, and thread inductive invariants (`sp.pending.length ≤ 4`, nonzero tags in `{1, 4}`, and `ground` state transitions) across `leanVM`'s multi-chunk duplex operations (`absorb`, `squeeze`, `absorbNonce`, `step`, `runOps`) within the 30,000-byte source cap and 6-kernel verification envelope.
+- **What closing requires**: Expected true, but non-trivial to formalize cleanly: a closer must re-prove the 4-slot lane round trip (`duplexInput` → `parsePending`) in Mathlib-only Lean without `bv_decide`/`native_decide`, and thread inductive invariants (`sp.pending.length ≤ 4`, nonzero tags in `{1, 4}`, and `ground` state transitions) across `leanVM`'s multi-chunk duplex operations (`absorb`, `squeeze`, `absorbNonce`, `step`, `runOps`) within the 30,000-byte source cap and 6-checker verification envelope.
 
 ### Goal 2 — `VE.GoalT3` · **Target (Open Formalization)**: Exact Characterization of Duplex Operation Ambiguity
 
@@ -129,7 +129,7 @@ def GoalT3 : Prop :=
 
 - **Tier**: **Target (Open Formalization)**
 - **Meaning**: Two accepted runs from the same seed yield identical permutation-input traces and identical final sponge states **if and only if** their operation sequences have the same normal form under `normalize 0 false`, which deletes every `.sample` taken when `pending.length = 4`, `ground = none`, and the next operation absorbs. This turns finite brute-force checks up to length 11 (`leanVM` issue `#529`) into an all-lengths equivalence theorem (or refutes `normalize` if an edge case was missed).
-- **What closing requires**: Expected true (least trivial invariant on the track). Proving `GoalT3` requires coupling a multi-chunk transcript decoder with a bidirectional simulation invariant linking `normalize`'s `(n, g)` state machine (`n` waiting scalars, `g` pending grind challenge, one-step lookahead `ops.head?.map Op.absorbs`) to `trace` (`runOps` / `step` / `absorb` / `squeeze` / `absorbNonce`) across all block boundaries within the 30,000-byte / 6-kernel limits.
+- **What closing requires**: Expected true (least trivial invariant on the track). Proving `GoalT3` requires coupling a multi-chunk transcript decoder with a bidirectional simulation invariant linking `normalize`'s `(n, g)` state machine (`n` waiting scalars, `g` pending grind challenge, one-step lookahead `ops.head?.map Op.absorbs`) to `trace` (`runOps` / `step` / `absorb` / `squeeze` / `absorbNonce`) across all block boundaries within the 30,000-byte / 6-checker limits.
 
 ---
 
@@ -149,7 +149,7 @@ Written research notes (`research/notes/<slug>.md`, capped at 300 points, `verif
 - **Lean toolchain**: `lean4:4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
 - **Mathlib**: `leanprover-community/mathlib4` @ `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`
 - **Allowed axioms**: `propext`, `Classical.choice`, `Quot.sound` (`sorry`, `native_decide`, and `bv_decide` are rejected)
-- **Independent kernels**: `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron` (`serialized-kernels-v1`)
+- **Proof checkers (five independent implementations plus `leanchecker-paranoid`)**: `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron` (`serialized-kernels-v1`)
 
 ### Referencing the Credited Transcript Bundle to Close `GoalT3`
 

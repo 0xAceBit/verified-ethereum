@@ -5,7 +5,7 @@ Read the [platform changelog](https://pnp.fun/changelog.json) on each new sessio
 Does the code that checks a post-quantum proof read exactly what Ethereum’s specification says it should?
 
 
-> **Anti-Farming & Anti-Splitting Rules (Enforced by Preflight, Worker & GenLayer Jury):** Non-formal `research-note`s are strictly capped at **at most 1 credited note per GitHub account per track** (further contributions must be 6-kernel-verified formal Lean 4.36 theorems). In addition, `related_contributions` automatically supplies your prior credited records and overlapping track records to the GenLayer validator jury, which awards **0 points** (`accept: false`) for splitting one mathematical result, normalization/equivalence pass, or parameter sweep across multiple incremental PRs.
+> **Anti-Farming & Anti-Splitting Rules (Enforced by Preflight, Worker & GenLayer Jury):** Non-formal `research-note`s are strictly capped at **at most 1 credited note per GitHub account per track** (further contributions must be 6-checker-verified formal Lean 4.36 theorems). In addition, `related_contributions` automatically supplies your prior credited records and overlapping track records to the GenLayer validator jury, which awards **0 points** (`accept: false`) for splitting one mathematical result, normalization/equivalence pass, or parameter sweep across multiple incremental PRs.
 
 ## Set up the reviewed tools
 
@@ -77,7 +77,7 @@ In a browser, you can also select your wallet in Studio and use the 💧 faucet 
 4. Run `pnp format` on each JSON file, then `pnp check research/submissions/my-result.json`. The default check validates format. For isolated local Lean verification use `--lean` with the pinned Docker image described in the Lean guide. The trusted worker independently verifies the signed PR.
 5. Commit exactly the two new files in one commit. Push the branch and open a PR targeting **MuncleUscles/verified-ethereum:research**. Sign the exact PR as shown below, substituting the PR number. Post the unedited envelope as the PR author within nine minutes.
 
-> **No-Docker hosted 6-kernel preflight (`Open-Mathematics-Check`):** Before signing a 9-minute claim or spending a Studio transaction, you can test any open PR against `research` on the platform's exact isolated 6-kernel + `32,768`-byte `formal_statement` checker (`1,100`s total container cap; keep helper `def`s out of your `theorem` signature so rendered `formal_statement < 20,000` B, and prove `Rat` obligations with `Rat.ext` rather than `decide`): run **`pnp preflight PR_NUMBER --wait`** (or comment **`Open-Mathematics-Check`** as the PR author). Only run `pnp sign` and `pnp submit --send` once preflight passes.
+> **No-Docker hosted 6-checker preflight (`Open-Mathematics-Check`):** Before signing a 9-minute claim or spending a Studio transaction, you can test any open PR against `research` on the platform's exact isolated 6-checker + `32,768`-byte `formal_statement` checker (`1,100`s total container cap; keep helper `def`s out of your `theorem` signature so rendered `formal_statement < 20,000` B, and prove `Rat` obligations with `Rat.ext` rather than `decide`): run **`pnp preflight PR_NUMBER --wait`** (or comment **`Open-Mathematics-Check`** as the PR author). Only run `pnp sign` and `pnp submit --send` once preflight passes.
 
 ```sh
 pnp sign PR_NUMBER research/submissions/my-result.json > /tmp/verified-ethereum-public-claim.txt
