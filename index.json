@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-66-ff68511cb960-8d1a6bb45a30",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-17-05e2b648fc4d-e4b0eb1322ed",
+            "points": "66",
+            "reason": "The downstream proof directly applies F5.result to obtain root claim binding across an arbitrary-depth aggregation tree, then combines its Held witness with proved sorting/deduplication membership preservation to establish validity of every raw block claim, or an H-collision. This reuses the earlier artifact's substantive recursive binding argument rather than merely importing its definitions. Replacing it would require reconstructing tree-level composition and digest binding, not substituting routine library infrastructure. Its exact serialization definitions and byte-injectivity lemmas also support the envelope-length and ordering/preimage arguments; these supporting uses are included in this single award, not rewarded separately."
+          }
+        ],
+        "reason": "Award two bands for demonstrated substantive reuse beyond routine infrastructure. The earlier recursive binding theorem supplies a meaningful component of the downstream integration, while the downstream contributes sorting transport and bounded conformance results. The evidence does not indicate circular attribution, artificial splitting, or duplicate awards. Transcribed layouts and standard byte mathematics receive no discovery credit. Band3 is not justified: the demonstrated impact remains specification-level integration with abstract hashes and encoders, not checked implementation refinement or unusually broad impact. Two bands transfer 66 points from the existing 100-point reserve; the remaining 34 return to the downstream contributor. The 400-point upfront payout and fixed 500-point total remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-17-05e2b648fc4d-e4b0eb1322ed"
       ],
       "report": "reports/pr-66-ff68511cb960-8d1a6bb45a30.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47545032294",
-      "updatedAt": "2026-12-05T17:14:23.108Z",
+      "updatedAt": "2026-12-05T17:14:29.979Z",
       "commentId": 7441741648,
       "needsResume": true
     },
