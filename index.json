@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Encode every systematic EIP-8479 blob with 106,496 shared butterfly multiplications",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-35-6511244783f0-cdff2972ba2c"
+      ],
       "report": "reports/pr-51-fcd553b51a71-ec3335bb2a87.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47514076125",
-      "updatedAt": "2026-12-05T11:43:33.558Z",
+      "updatedAt": "2026-12-05T11:43:39.178Z",
       "commentId": 7437122517,
       "needsResume": true
     },
