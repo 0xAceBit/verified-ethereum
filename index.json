@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-42-44255b653007-f1b0e692fe15",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-35-6511244783f0-cdff2972ba2c",
+            "points": "40",
+            "reason": "The downstream proof directly eliminates PeerField.presentation to obtain the field, characteristic two, exact byte decoder and embedded point order. It then uses the supplied binary point formula in geometry to establish the translated cell coordinates needed for its evaluator. This is substantive infrastructure use: it makes the generic evaluator apply to the specified concrete representation. However, the reused field construction and encoding are known, replaceable infrastructure; the downstream proof develops the coset factorization, versioned-root check and multiplication accounting itself. The earlier seed-count and normalization results are not demonstrated sources of additional impact here. One band is justified without discovery credit."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the downstream result's existing 120-point reserve. The evidence supports useful concrete infrastructure reuse, but does not establish impact beyond that level. The earlier concrete presentation and the later structured evaluator have distinct mathematical roles; the supplied proof shows no circular attribution or duplicated evaluator award. Transitive dependencies receive no separate or recursive allocation. Identity and account arrangements play no role. The remaining 80 reserve points return to the downstream contributor, leaving the existing 480-point upfront payout unchanged and preserving the fixed 600-point total budget."
+      },
       "dependencies": [
         "pr-35-6511244783f0-cdff2972ba2c"
       ],
       "report": "reports/pr-42-44255b653007-f1b0e692fe15.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47498157292",
-      "updatedAt": "2026-12-05T08:40:58.257Z",
+      "updatedAt": "2026-12-05T08:41:04.657Z",
       "commentId": 7434740958,
       "needsResume": true
     },
