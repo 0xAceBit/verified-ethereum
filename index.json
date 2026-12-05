@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Certify PeerDAS openings with unknown corrupt columns at the sharp 64 + 2e threshold",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-42-44255b653007-f1b0e692fe15"
+      ],
       "report": "reports/pr-58-0b48cf16ffdf-cfe9f3f4257c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47526695646",
-      "updatedAt": "2026-12-05T14:14:53.700Z",
+      "updatedAt": "2026-12-05T14:14:59.543Z",
       "commentId": 7439002699,
       "needsResume": true
     },
