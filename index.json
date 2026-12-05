@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Recover EIP-4844 point values from authenticated PeerDAS cells",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-71-2eba00039e0f-3ce5102153af.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47549686211",
-      "updatedAt": "2026-12-05T18:09:39.590Z",
+      "updatedAt": "2026-12-05T18:09:45.139Z",
       "commentId": 7442470723,
       "needsResume": true
     },
