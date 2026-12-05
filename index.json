@@ -20,14 +20,30 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-49-f8e6e49f579d-a3759cc7321d",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-9-55013d91db6f-5bc3cc45fb1c",
+            "points": "20",
+            "reason": "The downstream proof substantively uses this artifact's normalization equations in the induction proving preservation of the grind discipline, and applies its selected accepted-run characterization to identify the normalized run's log and final sponge. This is useful but replaceable infrastructure here: the artifact already exports norm_trace, which directly supplies the trace-preservation consequence. The demonstrated downstream use therefore warrants modest infrastructure impact, not higher-band credit."
+          }
+        ],
+        "reason": "Allocate one band, paying 20 points from the existing 60-point reserve. No award to pr-41-896e6e3da973-ebc8027681c4: its verified idempotence application supplies the normal-form equality in the final composition, but that composition recovers trace preservation already available directly through pr-9's stronger norm_trace lemma. The evidence does not establish sufficient additional mathematical impact for this avoidable intermediate step; awarding it separately would duplicate credit for the same consequence. Neither dependency supplies the downstream acceptance characterization itself. No circular attribution is evident, and identity arrangements play no role. The remaining 40 reserve points return to the downstream contributor; the upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-9-55013d91db6f-5bc3cc45fb1c",
         "pr-41-896e6e3da973-ebc8027681c4"
       ],
       "report": "reports/pr-49-f8e6e49f579d-a3759cc7321d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47510249851",
-      "updatedAt": "2026-12-05T10:54:24.134Z",
+      "updatedAt": "2026-12-05T10:54:29.459Z",
       "commentId": 7436571637,
       "needsResume": true
     },
