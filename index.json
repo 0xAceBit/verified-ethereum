@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "A concrete 32-byte seed bound for the EIP-8479 PeerDAS guest",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-24-cf5be1f4bf2b-c089e461ec5b"
+      ],
       "report": "reports/pr-35-6511244783f0-cdff2972ba2c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47491985076",
-      "updatedAt": "2026-12-05T07:12:09.634Z",
+      "updatedAt": "2026-12-05T07:12:15.762Z",
       "commentId": 7433821845,
       "needsResume": true
     },
