@@ -15,6 +15,23 @@
       "title": "leanVM's Rust AggregateProof envelope: decode takes back every encode, accepts only encodings, and refuses a forged count before reading",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "46",
+        "initial_points": "3954",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4000",
+        "problem": "verified-ethereum",
+        "returned_points": "754",
+        "total_award_budgets": "33100",
+        "total_awarded": "32900",
+        "total_impact_points": "930",
+        "total_initial_points": "31970",
+        "total_note_points": "6900",
+        "total_reserved_points": "200",
+        "total_returned_points": "4110",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-122-345e974f6a0e-10f346651c56.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47616323403",
-      "updatedAt": "2026-12-06T06:14:16.872Z",
+      "updatedAt": "2026-12-06T06:14:21.974Z",
       "commentId": 7449878752,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-133-b74b59df301f-8f34a0092fac",
