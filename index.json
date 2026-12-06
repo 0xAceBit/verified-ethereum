@@ -15,6 +15,23 @@
       "title": "leanVM's Rust coord_difference merges two coordinates' terms into an equal-valued sum with no zero-scaled term, for every column assignment",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "6414",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6500",
+        "problem": "verified-ethereum",
+        "returned_points": "1214",
+        "total_award_budgets": "39500",
+        "total_awarded": "39300",
+        "total_impact_points": "1050",
+        "total_initial_points": "38250",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "5210",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-121-27aeb7ee1374-9584ee21d5ec.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47646029407",
-      "updatedAt": "2026-12-06T12:43:07.403Z",
+      "updatedAt": "2026-12-06T12:43:12.995Z",
       "commentId": 7456912417,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-162-890915787ae1-3ce54f3c7e22",
