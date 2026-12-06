@@ -15,6 +15,23 @@
       "title": "leanVM's verifier batches stacked claims soundly: with scales = powers(r, n), a wrong claimed value survives dot for at most n - 1 challenges r",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "8814",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8900",
+        "problem": "verified-ethereum",
+        "returned_points": "1694",
+        "total_award_budgets": "46100",
+        "total_awarded": "45900",
+        "total_impact_points": "1210",
+        "total_initial_points": "44690",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6130",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-204-34e1c2960dcf-b83a9a9820aa.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47713047692",
-      "updatedAt": "2026-12-06T23:16:09.220Z",
+      "updatedAt": "2026-12-06T23:16:15.245Z",
       "commentId": 7465065320,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-173-1f804a1792fb-58665c82dc98",
