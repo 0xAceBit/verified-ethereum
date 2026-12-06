@@ -15,6 +15,23 @@
       "title": "leanVM's Rust AggregateClaims byte form is a canonical bijection, and decoding does not enforce the documented sorting",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1600",
+        "problem": "verified-ethereum",
+        "returned_points": "320",
+        "total_award_budgets": "25600",
+        "total_awarded": "25400",
+        "total_impact_points": "804",
+        "total_initial_points": "24596",
+        "total_note_points": "6000",
+        "total_reserved_points": "200",
+        "total_returned_points": "2916",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-95-618eb5ed811b-22f5c3641bb0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47589739240",
-      "updatedAt": "2026-12-06T01:03:48.743Z",
+      "updatedAt": "2026-12-06T01:03:54.108Z",
       "commentId": 7448665243,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-111-b6bfe2b51cd0-7794d81b8697",
