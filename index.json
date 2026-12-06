@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust DA statement digest H(root, z) binds the root up to a Keccak collision, and a rooted digest is zero only on a zero preimage",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-125-919bb5497e0b-c93843e4613f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47602105284",
-      "updatedAt": "2026-12-06T03:17:39.480Z",
+      "updatedAt": "2026-12-06T03:17:42.668Z",
       "commentId": 7450515403,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-117-fc78c7044181-6d34e750b5c0",
