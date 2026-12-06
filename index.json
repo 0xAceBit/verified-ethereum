@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust next_scalar and grind_check agree, outcome for outcome, with the read and grind arms of Transcript.lean's run, over the credited sponge",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-76-ddda5921ede3-2b77fc2d6324"
+      ],
       "report": "reports/pr-133-b74b59df301f-8f34a0092fac.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47614669926",
-      "updatedAt": "2026-12-06T05:51:39.864Z",
+      "updatedAt": "2026-12-06T05:51:44.861Z",
       "commentId": 7452509671,
       "needsResume": true
     },
