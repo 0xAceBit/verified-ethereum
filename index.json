@@ -15,6 +15,23 @@
       "title": "leanVM's Rust sumcheck and sumcheck_round_poly refine Bus.lean's sumcheck for count >= 2 given simulating steps; the spec accepts rounds Rust rejects below",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "160",
+        "initial_points": "3640",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3800",
+        "problem": "verified-ethereum",
+        "returned_points": "600",
+        "total_award_budgets": "37900",
+        "total_awarded": "37700",
+        "total_impact_points": "1050",
+        "total_initial_points": "36650",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4890",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-150-b0c1c61fbe78-63e9dbd00019.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47633643747",
-      "updatedAt": "2026-12-06T09:57:30.773Z",
+      "updatedAt": "2026-12-06T09:57:37.687Z",
       "commentId": 7455184662,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-118-5c36bad88532-230d80f40c87",
