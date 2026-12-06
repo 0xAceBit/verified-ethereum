@@ -15,6 +15,23 @@
       "title": "leanVM's Rust child witness layout (child.rs): merkle_cap_depth window alignment, col_groups/block_groups isolation, and group_runs consecutiveness",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "verified-ethereum",
+        "returned_points": "240",
+        "total_award_budgets": "31300",
+        "total_awarded": "31100",
+        "total_impact_points": "850",
+        "total_initial_points": "30250",
+        "total_note_points": "6600",
+        "total_reserved_points": "200",
+        "total_returned_points": "3890",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-135-61c12af48941-6869a73819d8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47611146210",
-      "updatedAt": "2026-12-06T05:19:42.900Z",
+      "updatedAt": "2026-12-06T05:19:48.437Z",
       "commentId": 7451962851,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-106-bc6eb8db8d1e-6d389c6a25cf",
