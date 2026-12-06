@@ -15,6 +15,23 @@
       "title": "leanVM build_layout refines buildLayout on six announced row counts, with exact placements and all off-domain outcomes",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "verified-ethereum",
+        "returned_points": "80",
+        "total_award_budgets": "44200",
+        "total_awarded": "44000",
+        "total_impact_points": "1210",
+        "total_initial_points": "42790",
+        "total_note_points": "7500",
+        "total_reserved_points": "200",
+        "total_returned_points": "5930",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-220-ba586b2d6c65-4c63113e5078.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47684785987",
-      "updatedAt": "2026-12-06T19:49:03.058Z",
+      "updatedAt": "2026-12-06T19:49:09.389Z",
       "commentId": 7462417164,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-182-36ff8238bc69-c91e3539d654",
