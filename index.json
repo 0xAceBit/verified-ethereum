@@ -15,13 +15,30 @@
       "title": "EIP-8288 get_deps_hash drops the scheme byte: executable scheme-confusion attack and fix",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "33500",
+        "total_awarded": "33300",
+        "total_impact_points": "930",
+        "total_initial_points": "32370",
+        "total_note_points": "6900",
+        "total_reserved_points": "200",
+        "total_returned_points": "4190",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-153-8a4fa2d7958b-37c46933d528.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47618251840",
-      "updatedAt": "2026-12-06T06:40:58.388Z",
+      "updatedAt": "2026-12-06T06:41:03.505Z",
       "commentId": 7453015011,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-152-2f1dbcd89054-8d4519f87a6f",
