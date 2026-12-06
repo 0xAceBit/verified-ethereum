@@ -15,6 +15,23 @@
       "title": "leanVM leanSPHINCS FORS recovery refines EthLib: ordered hash trace, 265 calls, 268 permutations and 240 path visits",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "verified-ethereum",
+        "returned_points": "80",
+        "total_award_budgets": "33500",
+        "total_awarded": "33300",
+        "total_impact_points": "930",
+        "total_initial_points": "32370",
+        "total_note_points": "6900",
+        "total_reserved_points": "200",
+        "total_returned_points": "4190",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-152-2f1dbcd89054-8d4519f87a6f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47616974972",
-      "updatedAt": "2026-12-06T06:30:28.546Z",
+      "updatedAt": "2026-12-06T06:30:34.944Z",
       "commentId": 7452849151,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-122-345e974f6a0e-10f346651c56",
