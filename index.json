@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-150-b0c1c61fbe78-63e9dbd00019",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-76-ddda5921ede3-2b77fc2d6324",
+            "points": "80",
+            "reason": "The downstream proof (pr-150) uses pr-76 substantively. RustSponge.result is used in sim_next, so every read in the routine (next_scalar's observe, tag 1) depends on the Rust absorb refining the spec absorb on abs. RustSponge.otherOps supplies sim_sample, sim_grind, the absorb_nonce panic, the checked_shl mask, and the hypotheses discharged in RustSumcheck.steps. Without pr-76, each of these would require re-proving the fixed-array sponge against the list-based spec. The reuse is not citation-only or artificially split, and it is not circular. The downstream work adds its own distinct obstacles (reversed fold, count arithmetic, lifting to whole programs). It is a transcription-level refinement of known upstream code, so it counts as substantive infrastructure but not discovery. Band 2 fits because the dependency is load-bearing for every transcript step, though the sponge lemmas are replaceable in principle by re-proof, and the selected theorem takes the sample and grind steps as parameters. Band 3 is not warranted. The 40 points are paid from the existing reserve, and the remaining reserve is not spent."
+          }
+        ],
+        "reason": "Only one eligible earlier artifact, pr-76, is listed. Its proof-body use is verified and substantive, so it receives band 2. The remaining reserve returns to the downstream contributor, since no other eligible IDs exist and band 3 is unsupported."
+      },
       "dependencies": [
         "pr-76-ddda5921ede3-2b77fc2d6324"
       ],
       "report": "reports/pr-150-b0c1c61fbe78-63e9dbd00019.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47633643747",
-      "updatedAt": "2026-12-06T09:53:23.026Z",
+      "updatedAt": "2026-12-06T09:53:29.556Z",
       "commentId": 7455184662,
       "needsResume": true
     },
