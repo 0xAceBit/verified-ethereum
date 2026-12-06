@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's verifier keccak_hash equals the keccak256 crate's hash on every input, and Digest from_halves inverts halves",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-113-09da1e2e1064-ed52eafdbe16.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47606872282",
-      "updatedAt": "2026-12-06T04:14:41.162Z",
+      "updatedAt": "2026-12-06T04:14:44.486Z",
       "commentId": 7451273270,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-132-cccbc374e43c-9c59f0c532ce",
