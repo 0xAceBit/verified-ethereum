@@ -15,6 +15,23 @@
       "title": "leanVM's Rust aggregation coverage planner (coverage.rs) induces a write-once slot bijection and scheme isolation",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "120",
+        "total_award_budgets": "28300",
+        "total_awarded": "28100",
+        "total_impact_points": "850",
+        "total_initial_points": "27250",
+        "total_note_points": "6000",
+        "total_reserved_points": "200",
+        "total_returned_points": "3410",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-107-92b0be9918a1-22b61c19bf76.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47600488750",
-      "updatedAt": "2026-12-06T03:08:31.579Z",
+      "updatedAt": "2026-12-06T03:08:37.710Z",
       "commentId": 7450217801,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-127-bfc99f45ec1f-4219514a1b1a",
