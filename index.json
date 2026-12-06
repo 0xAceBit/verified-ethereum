@@ -15,6 +15,23 @@
       "title": "leanVM pcs/xmul.rs novel-basis X-multiplication dyadic prefix closure, 8-column SIMD sums8/mul_x_block conformance, and linearity",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1700",
+        "problem": "verified-ethereum",
+        "returned_points": "340",
+        "total_award_budgets": "38600",
+        "total_awarded": "38400",
+        "total_impact_points": "1050",
+        "total_initial_points": "37350",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "5030",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-184-6c8867230a59-ad34ed33f586.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47637639490",
-      "updatedAt": "2026-12-06T11:15:07.943Z",
+      "updatedAt": "2026-12-06T11:15:13.949Z",
       "commentId": 7455744686,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-123-5b8cd346d10d-c46cf2554695",
