@@ -15,18 +15,38 @@
       "title": "Bytecode admission in leanVM: exact LeanIsaProgram equivalence, non-u32 backward offsets, and the Rust/Lean CLI gap",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "33800",
+        "total_awarded": "33600",
+        "total_impact_points": "930",
+        "total_initial_points": "32670",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4190",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-154-e1c83e6f6866-6daa7ef76e90",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-154-e1c83e6f6866-6daa7ef76e90.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47619051617",
-      "updatedAt": "2026-12-06T06:52:32.309Z",
+      "updatedAt": "2026-12-06T06:52:38.879Z",
       "commentId": 7453134034,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-153-8a4fa2d7958b-37c46933d528",
