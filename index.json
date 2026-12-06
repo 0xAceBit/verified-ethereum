@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust verify_gkr_grand_products refines verifyGkrGrandProducts in step form, every depth, given simulating sample/grind/sumcheck steps and a ring law",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-76-ddda5921ede3-2b77fc2d6324"
+      ],
       "report": "reports/pr-188-a89b37e306f7-1bfd0927c13e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47650604814",
-      "updatedAt": "2026-12-06T13:15:10.426Z",
+      "updatedAt": "2026-12-06T13:15:15.730Z",
       "commentId": 7457553398,
       "needsResume": true
     },
