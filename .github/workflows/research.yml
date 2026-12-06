@@ -80,7 +80,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 8c4fd62efa587663bb3e799fc0dcf4bdc5c85b14
+          ref: 9f71df1093e45c97fcf90b38654552fe6d817b81
           path: review
           persist-credentials: false
       - name: Install the review worker’s pinned dependencies
@@ -92,6 +92,7 @@ jobs:
         env:
           OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
           GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
       - name: Build pinned isolated Lean
         if: steps.claim.outputs.comment_id != '' && steps.claim.outputs.needs_lean != 'false'
         run: bash github/build-full-lean.sh
