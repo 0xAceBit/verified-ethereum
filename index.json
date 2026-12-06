@@ -15,6 +15,23 @@
       "title": "leanVM's Rust K::inv Itoh–Tsujii chain computes x^(2^64−2) and is the GF(2^64) inverse",
       "status": "credited",
       "points": "700",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1000",
+        "problem": "verified-ethereum",
+        "returned_points": "140",
+        "total_award_budgets": "35600",
+        "total_awarded": "35400",
+        "total_impact_points": "930",
+        "total_initial_points": "34470",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4550",
+        "transferable": false
+      },
       "awardBudget": "700",
       "initialPaid": "560",
       "impactReserve": "140",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-165-c71e9f00511b-d0b61c2d32d1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47624462680",
-      "updatedAt": "2026-12-06T08:05:31.667Z",
+      "updatedAt": "2026-12-06T08:05:37.916Z",
       "commentId": 7453897381,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-113-c18e3f9012ed-d529bdc7dfa8",
