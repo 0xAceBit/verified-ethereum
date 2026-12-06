@@ -15,6 +15,23 @@
       "title": "Count exact PeerDAS custody acceptance with a prefilled query cache",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "120",
+        "total_award_budgets": "34900",
+        "total_awarded": "34700",
+        "total_impact_points": "930",
+        "total_initial_points": "33770",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4410",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-161-72161c2084f6-59cc81450c03.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47622884712",
-      "updatedAt": "2026-12-06T07:45:08.793Z",
+      "updatedAt": "2026-12-06T07:45:14.339Z",
       "commentId": 7453508776,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-113-2024b3eab6c1-285a1398ad7b",
