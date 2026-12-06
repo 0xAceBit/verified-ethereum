@@ -15,6 +15,23 @@
       "title": "The leanVM Rust WHIR query sampler returns the specified Merkle rows and advances the transcript by exactly the specified draws",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1000",
+        "problem": "verified-ethereum",
+        "returned_points": "200",
+        "total_award_budgets": "30100",
+        "total_awarded": "29900",
+        "total_impact_points": "850",
+        "total_initial_points": "29050",
+        "total_note_points": "6600",
+        "total_reserved_points": "200",
+        "total_returned_points": "3650",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-102-766b71c64cad-709b6931cce5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47608746169",
-      "updatedAt": "2026-12-06T04:48:53.182Z",
+      "updatedAt": "2026-12-06T04:48:59.274Z",
       "commentId": 7451594237,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-96-80cf89dfa274-79d484c2240c",
