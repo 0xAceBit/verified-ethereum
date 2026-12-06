@@ -15,6 +15,23 @@
       "title": "leanVM's Rust PCS Merkle commitment: every path open builds reaches the tree's root under MerklePath::root, and a path binds its leaf",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2200",
+        "problem": "verified-ethereum",
+        "returned_points": "440",
+        "total_award_budgets": "26200",
+        "total_awarded": "26000",
+        "total_impact_points": "804",
+        "total_initial_points": "25196",
+        "total_note_points": "6000",
+        "total_reserved_points": "200",
+        "total_returned_points": "3036",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-112-46b2f9f4027f-9b30a266588a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47591425412",
-      "updatedAt": "2026-12-06T01:22:23.898Z",
+      "updatedAt": "2026-12-06T01:22:28.912Z",
       "commentId": 7448923018,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-98-90c385befaba-3dc846e59a03",
