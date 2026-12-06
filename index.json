@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak-256 permutations(len) = len/136 + 1 is the exact permutation count of hash and of the streaming Hasher for every split",
       "status": "credited",
       "points": "654",
+      "walletTotalPoints": {
+        "impact_points": "46",
+        "initial_points": "2854",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2900",
+        "problem": "verified-ethereum",
+        "returned_points": "534",
+        "total_award_budgets": "26900",
+        "total_awarded": "26700",
+        "total_impact_points": "850",
+        "total_initial_points": "25850",
+        "total_note_points": "6000",
+        "total_reserved_points": "200",
+        "total_returned_points": "3130",
+        "transferable": false
+      },
       "awardBudget": "700",
       "initialPaid": "560",
       "impactReserve": "140",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-114-244515673f61-061ee0975a06.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47593020296",
-      "updatedAt": "2026-12-06T01:46:33.065Z",
+      "updatedAt": "2026-12-06T01:46:37.744Z",
       "commentId": 7449167998,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-103-8b2c657c0fd7-62cb0a10d01e",
