@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust lean_xmss_hints windows are the base-256 digits of every u32 leaf index, linked to the shifted indices the guest reads",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-126-1af00dbeb5e8-37f6fd88c0b4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47602179385",
-      "updatedAt": "2026-12-06T03:22:50.167Z",
+      "updatedAt": "2026-12-06T03:22:54.247Z",
       "commentId": 7450526265,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-125-919bb5497e0b-c93843e4613f",
