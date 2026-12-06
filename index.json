@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust cell_bytes is injective on u128 cells and pack_16_bytes inverts it, keeping exactly the first 16 bytes",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-127-bfc99f45ec1f-4219514a1b1a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47599851335",
-      "updatedAt": "2026-12-06T02:51:48.705Z",
+      "updatedAt": "2026-12-06T02:51:52.687Z",
       "commentId": 7450185348,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-121-83c9cee008dc-d9c74886c171",
