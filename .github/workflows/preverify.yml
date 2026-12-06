@@ -1,0 +1,91 @@
+name: Open research pre-verification
+on:
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      comment_id:
+        description: Signed claim comment ID to pre-verify
+        required: false
+        type: string
+      preverify_offset:
+        description: 0-based index into unverified funded queue (0..99)
+        required: false
+        type: string
+permissions:
+  actions: read
+  contents: read
+jobs:
+  preverify:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.action == 'created' && github.event.issue.pull_request && (startsWith(github.event.comment.body, 'Open-Mathematics-Claim: ') || startsWith(github.event.comment.body, 'Open-Mathematics-Process: '))))
+    environment: protocol
+    concurrency:
+      group: open-preverify-${{ github.event.issue.number || inputs.comment_id || format('batch-{0}-{1}', inputs.preverify_offset, github.run_id) }}
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: protocol
+    env:
+      OPEN_MATH_PROBLEM_DIR: ${{ github.workspace }}/problem
+      OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
+    steps:
+      - name: Read this exact reviewed problem configuration
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          path: problem
+          persist-credentials: false
+      - name: Read the pinned protocol verifier
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: MuncleUscles/pnp.fun
+          ref: a2a28236abd2f4f91cd637333a4c75b36e625b31
+          path: protocol
+          persist-credentials: false
+      - name: Read the reviewed pre-verification runner
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: MuncleUscles/pnp.fun
+          ref: 9f71df1093e45c97fcf90b38654552fe6d817b81
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22.22.0
+          cache: npm
+          cache-dependency-path: review/package-lock.json
+      - name: Install the review runner’s pinned dependencies
+        run: npm ci --ignore-scripts
+        working-directory: review
+      - name: Select a funded claim for pre-verification
+        id: prepare
+        run: node ../review/github/open-preverify.mjs --prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          COMMENT_ID: ${{ inputs.comment_id || '' }}
+          PREVERIFY_OFFSET: ${{ inputs.preverify_offset || '' }}
+      - name: Build pinned isolated Lean image
+        if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
+        run: bash github/build-full-lean.sh
+      - name: Run isolated pre-verification
+        if: steps.prepare.outputs.ready == 'true'
+        run: node ../review/github/open-preverify.mjs --verify
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+          VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
+          PREVERIFY_OUT_DIR: /tmp/open-preverify-out
+      - name: Upload signed pre-verification artifact
+        if: steps.prepare.outputs.ready == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: open-preverify-${{ steps.prepare.outputs.id }}
+          path: /tmp/open-preverify-out/preverify.json
+          if-no-files-found: ignore
+          retention-days: 5
