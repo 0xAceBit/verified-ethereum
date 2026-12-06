@@ -15,6 +15,23 @@
       "title": "leanVM leanXMSS leaf index, host to guest: host window hints pass the guest dispatch, and accepted hints give addresses and path one u32 index",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "8214",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8300",
+        "problem": "verified-ethereum",
+        "returned_points": "1574",
+        "total_award_budgets": "43500",
+        "total_awarded": "43300",
+        "total_impact_points": "1210",
+        "total_initial_points": "42090",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "5850",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-203-4e172b1ff51c-a5c30ca39f23.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47682791175",
-      "updatedAt": "2026-12-06T18:21:19.355Z",
+      "updatedAt": "2026-12-06T18:21:25.208Z",
       "commentId": 7461573746,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-189-482c75e61989-7a725851c8d4",
