@@ -15,6 +15,23 @@
       "title": "leanVM's streaming Keccak-256 Hasher equals hash of the whole message for every split, and prefixed_hasher is H(prefix|address|payload)",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1100",
+        "problem": "verified-ethereum",
+        "returned_points": "220",
+        "total_award_budgets": "25100",
+        "total_awarded": "24900",
+        "total_impact_points": "804",
+        "total_initial_points": "24096",
+        "total_note_points": "6000",
+        "total_reserved_points": "200",
+        "total_returned_points": "2816",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-111-b6bfe2b51cd0-7794d81b8697.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47588477286",
-      "updatedAt": "2026-12-06T00:49:03.781Z",
+      "updatedAt": "2026-12-06T00:49:09.378Z",
       "commentId": 7448477506,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-110-3a8900eb5d61-359af0ceb95a",
