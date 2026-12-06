@@ -20,13 +20,29 @@
       "impactReserve": "140",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-114-244515673f61-061ee0975a06",
+        "status": "provisional",
+        "budget": 140,
+        "band_points": 46,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-111-b6bfe2b51cd0-7794d81b8697",
+            "points": "46",
+            "reason": "The downstream proof applies the earlier streaming-correctness theorem to the counted permutation, then combines it with counter noninterference to obtain the original whole-message digest. It also reuses the exact sponge and Hasher definitions for its counting invariants. This is concrete, useful reuse of checked infrastructure, not merely a citation or import. However, the exact-count and split-independent cost arguments are proved downstream; streaming equivalence is known, replaceable infrastructure. This supports one band, without discovery credit or a separate award for each reused component."
+          }
+        ],
+        "reason": "Award 46 points from the existing 140-point reserve and return the remaining 94 points to the downstream contributor. Digest correctness and exact permutation cost are distinct properties, so the evidence does not establish artificial splitting, circular attribution, or duplicate awards. Their close relationship nevertheless does not justify elevating routine infrastructure reuse to substantive discovery impact. The upfront payout and fixed total budget remain unchanged; no recursive propagation occurs."
+      },
       "dependencies": [
         "pr-111-b6bfe2b51cd0-7794d81b8697"
       ],
       "report": "reports/pr-114-244515673f61-061ee0975a06.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47593020296",
-      "updatedAt": "2026-12-06T01:41:21.702Z",
+      "updatedAt": "2026-12-06T01:41:27.171Z",
       "commentId": 7449167998,
       "needsResume": true
     },
