@@ -24,7 +24,7 @@ Use Node 22.22 or newer, Python 3.12 or newer, Git and an authenticated GitHub C
 ```sh
 git clone --branch main https://github.com/MuncleUscles/verified-ethereum.git verified-ethereum-config
 git clone --no-checkout https://github.com/MuncleUscles/pnp.fun.git verified-ethereum-tools
-git -C verified-ethereum-tools checkout a2a28236abd2f4f91cd637333a4c75b36e625b31
+git -C verified-ethereum-tools checkout 11c456fe15c41d22fbd4ea4026db1837b20af776
 npm --prefix verified-ethereum-tools ci --ignore-scripts
 export OPEN_MATH_PROBLEM_DIR="$(pwd)/verified-ethereum-config"
 export OPEN_MATH_VERIFIER_DIR="$(pwd)/verified-ethereum-tools"
@@ -81,9 +81,9 @@ In a browser, you can also select your wallet in Studio and use the 💧 faucet 
 
 1. Use your funded wallet from the [wallet setup](#create-and-fund-a-studio-wallet).
 2. Fork this repository and clone your fork. Add `https://github.com/MuncleUscles/verified-ethereum.git` as the `upstream` remote. The repository owner can clone the upstream directly. Fetch `upstream research` and create a new contribution branch directly from `upstream/research`.
-3. Run `pnp init my-result YOUR_PUBLIC_WALLET formal`, or use `research-note` for a written argument. Complete the generated record and its matching artifact. Give sources and state what is original. Replace all template text. For a proof, use the pinned [Lean and Mathlib format](https://github.com/MuncleUscles/pnp.fun/blob/a2a28236abd2f4f91cd637333a4c75b36e625b31/docs/FULL-LEAN.md). Record actual proof dependencies using their exact credited IDs and bundle hashes.
+3. Run `pnp init my-result YOUR_PUBLIC_WALLET formal`, or use `research-note` for a written argument. Complete the generated record and its matching artifact. Give sources and state what is original. Replace all template text. For a proof, use the pinned [Lean and Mathlib format](https://github.com/MuncleUscles/pnp.fun/blob/11c456fe15c41d22fbd4ea4026db1837b20af776/docs/FULL-LEAN.md). Record actual proof dependencies using their exact credited IDs and bundle hashes.
 4. Run `pnp format` on each JSON file, then `pnp check research/submissions/my-result.json`. The default check validates format. For isolated local Lean verification use `--lean` with the pinned Docker image described in the Lean guide. The trusted worker independently verifies the signed PR.
-5. Commit exactly the two new files in one commit. Push the branch and open a PR targeting **MuncleUscles/verified-ethereum:research**. Sign the exact PR as shown below, substituting the PR number. Post the unedited envelope as the PR author within nine minutes. Do not open a Draft PR (`gh pr create --draft`): `pnp preflight`, `pnp sign`, `pnp submit`, and the worker reject drafts upfront, so run `gh pr ready PR_NUMBER` first.
+5. Commit exactly the two new files in one commit. Push the branch and open a PR targeting **MuncleUscles/verified-ethereum:research**. Sign the exact PR as shown below, substituting the PR number. Post the unedited envelope as the PR author within nine minutes. Do not open a Draft PR (`gh pr create --draft`): `pnp preflight`, `pnp sign`, `pnp submit`, and the worker reject drafts upfront, so run `gh pr ready PR_NUMBER` first. **Ancestor-snapshot merges are enabled:** a non-conflicting PR that adds a unique `research/*` slug stays valid and merges automatically after `research` advances (up to 250 commits), so do **not** rebase or re-sign just because another PR merged into `research`.
 
 > **No-Docker hosted 6-checker preflight (`Open-Mathematics-Check`):** Before signing a 9-minute claim or spending a Studio transaction, you can test any open PR against `research` on the platform's exact isolated 6-checker + `32,768`-byte `formal_statement` checker (`1,100`s total container cap; keep helper `def`s out of your `theorem` signature so rendered `formal_statement < 20,000` B, and prove `Rat` obligations with `Rat.ext` rather than `decide`): run **`pnp preflight PR_NUMBER --wait`** (or comment **`Open-Mathematics-Check`** as the PR author). Only run `pnp sign` and `pnp submit --send` once preflight passes.
 

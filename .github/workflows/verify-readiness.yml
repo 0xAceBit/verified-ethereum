@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: a2a28236abd2f4f91cd637333a4c75b36e625b31
+          ref: 11c456fe15c41d22fbd4ea4026db1837b20af776
           path: protocol
           persist-credentials: false
       - name: Build pinned Lean and Mathlib
