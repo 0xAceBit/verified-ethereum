@@ -15,18 +15,38 @@
       "title": "Exact cutoff sensitivity of leanVM bus padding corrections",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "28600",
+        "total_awarded": "28400",
+        "total_impact_points": "850",
+        "total_initial_points": "27550",
+        "total_note_points": "6300",
+        "total_reserved_points": "200",
+        "total_returned_points": "3410",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-120-99e1b44d2219-12c6ef265c89",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-120-99e1b44d2219-12c6ef265c89.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47603306667",
-      "updatedAt": "2026-12-06T03:43:08.123Z",
+      "updatedAt": "2026-12-06T03:43:13.586Z",
       "commentId": 7450702401,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-128-fcff197e245b-f50562650976",
