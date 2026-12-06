@@ -13,15 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Canonical 7740-byte leanSPHINCS signature and 32-byte public-key serialization bijection",
-      "status": "approved",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-80-08af5ef2b565-2d600fd7da02.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47682956365",
-      "updatedAt": "2026-12-06T18:39:35.763Z",
+      "updatedAt": "2026-12-06T18:39:41.394Z",
       "commentId": 7444018597,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-70-5ce8bd5d4634-b3b49c63af2e",
