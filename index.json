@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-189-482c75e61989-7a725851c8d4",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-133-b74b59df301f-8f34a0092fac",
+            "points": "80",
+            "reason": "Substantive reuse occurs in sim_lift: TF.result.1 supplies matching successful answers, preservation of Inv and absT, and rejection correspondence for transcript reads and grinds. sim_readOod applies this lifted result to grind(15) and Call.read, composing them with sampling and the weight proof. Replacing this dependency would require reproving the implementation-specific stream-cursor, sponge-state and failure-case correspondence, not merely substituting routine library infrastructure. The earlier per-call refinement and the later OOD/stacked-opening composition have distinct mathematical content; the evidence does not indicate artificial splitting, circular attribution or duplicate awards. No credit is assigned to the unused-argument audit wrapper."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The demonstrated implementation-specific reuse exceeds routine infrastructure, but its local scope and the downstream theorem's explicit sample and WHIR hypotheses do not establish unusually strong impact warranting band3. Return the unallocated 40 points to the downstream contributor; leave the upfront 480-point payout unchanged. No additional issuance or recursive propagation occurs."
+      },
       "dependencies": [
         "pr-133-b74b59df301f-8f34a0092fac"
       ],
       "report": "reports/pr-189-482c75e61989-7a725851c8d4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47675661075",
-      "updatedAt": "2026-12-06T17:27:48.256Z",
+      "updatedAt": "2026-12-06T17:27:54.650Z",
       "commentId": 7461103786,
       "needsResume": true
     },
