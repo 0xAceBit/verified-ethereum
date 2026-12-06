@@ -15,13 +15,30 @@
       "title": "EIP-8288 DEPS_HASH vs leanVM claimListDigest: a concrete preimage and hash-choice gap",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "28300",
+        "total_awarded": "28100",
+        "total_impact_points": "850",
+        "total_initial_points": "27250",
+        "total_note_points": "6000",
+        "total_reserved_points": "200",
+        "total_returned_points": "3410",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-128-fcff197e245b-f50562650976.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47602796675",
-      "updatedAt": "2026-12-06T03:32:40.512Z",
+      "updatedAt": "2026-12-06T03:32:46.320Z",
       "commentId": 7450625665,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-126-1af00dbeb5e8-37f6fd88c0b4",
