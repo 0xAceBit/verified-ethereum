@@ -15,6 +15,23 @@
       "title": "leanVM’s in-place WHIR row fold refines the Lean verifier, with an exact width and prefix law",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1600",
+        "problem": "verified-ethereum",
+        "returned_points": "320",
+        "total_award_budgets": "30700",
+        "total_awarded": "30500",
+        "total_impact_points": "850",
+        "total_initial_points": "29650",
+        "total_note_points": "6600",
+        "total_reserved_points": "200",
+        "total_returned_points": "3770",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-106-bc6eb8db8d1e-6d389c6a25cf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47609905555",
-      "updatedAt": "2026-12-06T05:03:35.073Z",
+      "updatedAt": "2026-12-06T05:03:40.669Z",
       "commentId": 7451766279,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-102-766b71c64cad-709b6931cce5",
