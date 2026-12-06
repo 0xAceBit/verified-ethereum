@@ -15,6 +15,23 @@
       "title": "leanVM’s XOR, MUL, SET, DEREF and JUMP tables agree on column layout, ordered flush coefficients, constraints and padding",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1000",
+        "problem": "verified-ethereum",
+        "returned_points": "200",
+        "total_award_budgets": "46700",
+        "total_awarded": "46500",
+        "total_impact_points": "1210",
+        "total_initial_points": "45290",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6250",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-235-07a9c898224f-403bd7d31f00.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47713137423",
-      "updatedAt": "2026-12-06T23:39:22.898Z",
+      "updatedAt": "2026-12-06T23:39:29.017Z",
       "commentId": 7466569474,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-22-73d80d0bf1b4-00cfc835885f",
