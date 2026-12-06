@@ -15,6 +15,23 @@
       "title": "leanVM's Rust leanSPHINCS digest reader (scheme.rs digest_fields) and WOTS+C codeword and counter search (wots.rs) refine EthLib's Digest and Encoding",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2900",
+        "problem": "verified-ethereum",
+        "returned_points": "580",
+        "total_award_budgets": "38300",
+        "total_awarded": "38100",
+        "total_impact_points": "1050",
+        "total_initial_points": "37050",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4970",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-104-a8242367b50c-47ed6a6e15da.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47635143783",
-      "updatedAt": "2026-12-06T10:19:29.293Z",
+      "updatedAt": "2026-12-06T10:19:35.764Z",
       "commentId": 7455396925,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-188-1e2939cc3aba-dd444716f77c",
