@@ -15,6 +15,23 @@
       "title": "leanVM's Rust bytecode check accepts every encoded program, so Program::from never panics, but it also accepts non-encodings",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "46",
+        "initial_points": "3654",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3700",
+        "problem": "verified-ethereum",
+        "returned_points": "694",
+        "total_award_budgets": "27700",
+        "total_awarded": "27500",
+        "total_impact_points": "850",
+        "total_initial_points": "26650",
+        "total_note_points": "6000",
+        "total_reserved_points": "200",
+        "total_returned_points": "3290",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-103-479ca912806e-e92517d60c53.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47595969253",
-      "updatedAt": "2026-12-06T02:16:05.004Z",
+      "updatedAt": "2026-12-06T02:16:10.560Z",
       "commentId": 7449614920,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-108-0a04a786c2df-ebaabd9fa785",
