@@ -15,18 +15,38 @@
       "title": "EIP-8288's msghash is undefined: candidate readings, who can compute them, and a corrected restricted-domain adapter contract",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "45500",
+        "total_awarded": "45300",
+        "total_impact_points": "1210",
+        "total_initial_points": "44090",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6010",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-237-676fd977f43b-3a340b2ef27b",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-237-676fd977f43b-3a340b2ef27b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47694434004",
-      "updatedAt": "2026-12-06T21:15:20.566Z",
+      "updatedAt": "2026-12-06T21:15:27.586Z",
       "commentId": 7463819975,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-226-fac8b0584184-9f18e7ae834f",
