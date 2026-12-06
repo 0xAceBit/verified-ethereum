@@ -15,6 +15,23 @@
       "title": "EIP-8288 get_deps_hash without the scheme byte is sound up to a collision or a cross-scheme key coincidence, which is accepted; a tagged digest fixes it",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "verified-ethereum",
+        "returned_points": "80",
+        "total_award_budgets": "44900",
+        "total_awarded": "44700",
+        "total_impact_points": "1210",
+        "total_initial_points": "43490",
+        "total_note_points": "7800",
+        "total_reserved_points": "200",
+        "total_returned_points": "6010",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-233-24a022fc2033-b5a3666a3e94.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47693639712",
-      "updatedAt": "2026-12-06T20:44:05.616Z",
+      "updatedAt": "2026-12-06T20:44:12.461Z",
       "commentId": 7463712156,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-219-2d59ce3a9a66-a76957c2f9b3",
