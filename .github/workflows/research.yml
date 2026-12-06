@@ -30,6 +30,7 @@ jobs:
     concurrency:
       group: research-executor
       cancel-in-progress: false
+      queue: max
     runs-on: ubuntu-24.04
     timeout-minutes: 50
     defaults:
@@ -79,7 +80,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 8641a4bd8e7a5cf1132742a06a2c8081ba39f331
+          ref: af4b4ad93faed2d50a02ec0f17de108524758ebc
           path: review
           persist-credentials: false
       - name: Install the review worker’s pinned dependencies
