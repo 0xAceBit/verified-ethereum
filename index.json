@@ -15,18 +15,38 @@
       "title": "Decoded AggregateClaims in leanVM: who enforces the documented sorting, and what duplicates and order still change",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "29500",
+        "total_awarded": "29300",
+        "total_impact_points": "850",
+        "total_initial_points": "28450",
+        "total_note_points": "6600",
+        "total_reserved_points": "200",
+        "total_returned_points": "3530",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-132-cccbc374e43c-9c59f0c532ce",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-132-cccbc374e43c-9c59f0c532ce.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47605890101",
-      "updatedAt": "2026-12-06T04:10:03.376Z",
+      "updatedAt": "2026-12-06T04:10:09.154Z",
       "commentId": 7451129436,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-115-2e37a4993dcc-1d7ba5908b00",
