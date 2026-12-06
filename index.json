@@ -15,6 +15,23 @@
       "title": "leanVM's Rust WHIR config (whir.rs derive_config, whir_queries; transcript.rs grinding_bits) refines the Lean ladder (table as a parameter) and grindingBits",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2600",
+        "problem": "verified-ethereum",
+        "returned_points": "520",
+        "total_award_budgets": "29200",
+        "total_awarded": "29000",
+        "total_impact_points": "850",
+        "total_initial_points": "28150",
+        "total_note_points": "6300",
+        "total_reserved_points": "200",
+        "total_returned_points": "3530",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-115-2e37a4993dcc-1d7ba5908b00.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47604674844",
-      "updatedAt": "2026-12-06T03:58:32.422Z",
+      "updatedAt": "2026-12-06T03:58:38.446Z",
       "commentId": 7450914967,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-120-99e1b44d2219-12c6ef265c89",
