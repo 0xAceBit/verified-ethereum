@@ -15,18 +15,38 @@
       "title": "leanVM wire compression versus returned owned-path payload",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "43800",
+        "total_awarded": "43600",
+        "total_impact_points": "1210",
+        "total_initial_points": "42390",
+        "total_note_points": "7500",
+        "total_reserved_points": "200",
+        "total_returned_points": "5850",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-182-36ff8238bc69-c91e3539d654",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-182-36ff8238bc69-c91e3539d654.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47683009768",
-      "updatedAt": "2026-12-06T19:16:34.112Z",
+      "updatedAt": "2026-12-06T19:16:40.823Z",
       "commentId": 7459596171,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-22-73d80d0bf1b4-00cfc835885f",
