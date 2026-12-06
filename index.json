@@ -15,6 +15,23 @@
       "title": "leanVM's Rust next_scalar and grind_check agree, outcome for outcome, with the read and grind arms of Transcript.lean's run, over the credited sponge",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "3120",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3200",
+        "problem": "verified-ethereum",
+        "returned_points": "560",
+        "total_award_budgets": "32800",
+        "total_awarded": "32600",
+        "total_impact_points": "930",
+        "total_initial_points": "31670",
+        "total_note_points": "6900",
+        "total_reserved_points": "200",
+        "total_returned_points": "4050",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-133-b74b59df301f-8f34a0092fac.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47614669926",
-      "updatedAt": "2026-12-06T06:08:07.345Z",
+      "updatedAt": "2026-12-06T06:08:13.904Z",
       "commentId": 7452509671,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-140-c885549fc697-2b1b759fa76e",
