@@ -15,6 +15,23 @@
       "title": "leanVM's Rust stack_offsets places every block as an aligned, disjoint subcube of the stack, so Placement's high-bit selector is exact",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "6114",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6200",
+        "problem": "verified-ethereum",
+        "returned_points": "1154",
+        "total_award_budgets": "37300",
+        "total_awarded": "37100",
+        "total_impact_points": "970",
+        "total_initial_points": "36130",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4850",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-118-5c36bad88532-230d80f40c87.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47632433724",
-      "updatedAt": "2026-12-06T09:34:07.892Z",
+      "updatedAt": "2026-12-06T09:34:13.229Z",
       "commentId": 7454939479,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-110-b3dcfd7834e8-93eef96d61bc",
