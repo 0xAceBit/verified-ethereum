@@ -15,6 +15,23 @@
       "title": "leanVM's Rust ISA bytecode: split-table g_pow is g^e for every u32 exponent, and encode is injective when g has order at least 2^32",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "46",
+        "initial_points": "4854",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4900",
+        "problem": "verified-ethereum",
+        "returned_points": "934",
+        "total_award_budgets": "36000",
+        "total_awarded": "35800",
+        "total_impact_points": "930",
+        "total_initial_points": "34870",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4630",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-98-0cc7cd886a8b-cb356ca84427.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47626577327",
-      "updatedAt": "2026-12-06T08:29:20.978Z",
+      "updatedAt": "2026-12-06T08:29:28.016Z",
       "commentId": 7454187270,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-68-a28eb4b35e98-a845e4a5430c",
