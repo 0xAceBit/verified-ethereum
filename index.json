@@ -15,6 +15,23 @@
       "title": "leanVM's Rust LeanDA verify_cell is complete for the specified commitment and binds cell and blob count; its count check is necessary",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "46",
+        "initial_points": "4454",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4500",
+        "problem": "verified-ethereum",
+        "returned_points": "854",
+        "total_award_budgets": "34300",
+        "total_awarded": "34100",
+        "total_impact_points": "930",
+        "total_initial_points": "33170",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4290",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-96-d28f93d06b2a-a1bbcd56ecc6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47620075912",
-      "updatedAt": "2026-12-06T07:08:13.196Z",
+      "updatedAt": "2026-12-06T07:08:18.827Z",
       "commentId": 7453267249,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-154-e1c83e6f6866-6daa7ef76e90",
