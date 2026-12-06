@@ -15,6 +15,23 @@
       "title": "leanVM's Rust lean_vrf from_cache_bytes takes back every cache_to_bytes, and any bytes it accepts give the same key or a Keccak collision",
       "status": "credited",
       "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "5514",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5600",
+        "problem": "verified-ethereum",
+        "returned_points": "1034",
+        "total_award_budgets": "36700",
+        "total_awarded": "36500",
+        "total_impact_points": "970",
+        "total_initial_points": "35530",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "4730",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-110-b3dcfd7834e8-93eef96d61bc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47629881745",
-      "updatedAt": "2026-12-06T09:19:52.218Z",
+      "updatedAt": "2026-12-06T09:19:58.843Z",
       "commentId": 7454579520,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-177-3ec875a1d2b8-c77e86ec0b30",
