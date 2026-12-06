@@ -15,6 +15,23 @@
       "title": "leanVM's Rust verify_stacked_opening and read_ood(_, 15) refine Whir.lean's step-form verifyStackedOpening and readOod, given simulating sample and verify_whir",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "320",
+        "initial_points": "5280",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5600",
+        "problem": "verified-ethereum",
+        "returned_points": "800",
+        "total_award_budgets": "43000",
+        "total_awarded": "42800",
+        "total_impact_points": "1210",
+        "total_initial_points": "41590",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "5750",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-189-482c75e61989-7a725851c8d4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47675661075",
-      "updatedAt": "2026-12-06T17:32:31.674Z",
+      "updatedAt": "2026-12-06T17:32:40.500Z",
       "commentId": 7461103786,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-198-3762e45c840a-540c9b4503d3",
