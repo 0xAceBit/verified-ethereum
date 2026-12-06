@@ -15,6 +15,23 @@
       "title": "leanVM's Rust WHIR helpers (ext_row; subspace_roots(n), Subspace::new(n).at for n < 64; novel_eval) refine Whir.lean, diverging exactly on a short novel basis",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "160",
+        "initial_points": "4240",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4400",
+        "problem": "verified-ethereum",
+        "returned_points": "720",
+        "total_award_budgets": "39200",
+        "total_awarded": "39000",
+        "total_impact_points": "1050",
+        "total_initial_points": "37950",
+        "total_note_points": "7200",
+        "total_reserved_points": "200",
+        "total_returned_points": "5150",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-175-26353d45b3d5-5ee12a51f74c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47642571393",
-      "updatedAt": "2026-12-06T11:53:30.596Z",
+      "updatedAt": "2026-12-06T11:53:37.027Z",
       "commentId": 7456426223,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-184-6c8867230a59-ad34ed33f586",
