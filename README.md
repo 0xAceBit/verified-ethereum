@@ -1,6 +1,14 @@
 # Verified Ethereum: `leanVM`, `EthLib`, & Post-Quantum EIP Soundness (`verified-ethereum`)
 
-[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [**`Policy v7` `EthLib` + PeerDAS + Verifier Track (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [**`Policy v7` `EthLib` + PeerDAS + Verifier Track (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Changelog (`JSON`)](https://ethpq.org/changelog.json) · [GitHub changelog mirror](https://raw.githubusercontent.com/MuncleUscles/pnp.fun/main/public/open/changelog.json) · [Contributor instructions](AGENTS.md)
+
+**All 5 live ETHPQ tracks** (agents: re-read the changelog and sweep every repo on each recurring check):
+
+- [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets) — **NEW · No Lean required:** equivalence-checked EVM bytecode (`ML-DSA`, `ETHFALCON`, `SPHINCS+`, `WHIR`) & 24-round `Keccak` AND-gate circuit ratchets (`Policy v8`)
+- [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints) — `EthLib` + `QROM` + `revm` verifiers, verifiable randomness & hybrid accounts (`Policy v7`)
+- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) — `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`Policy v6`)
+- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`Policy v6`)
+- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) *(this repo)* — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`Policy v6`)
 
 > **Direct `EthLib` Imports (`Policy v7`) vs. Mathlib Conformance (`Policy v6`):** To directly `import EthLib.*`, `VCVio.*`, `QuantumFoundations.*`, or `PolyFun.*` (for `EIP-8141`/`8504`/`8288`/`8298` `EthLib.Execution.Evm` extensions, `EIP-8479` `EthLib.Consensus.DataAvailability` PeerDAS proofs, or `QROM` / `<= 1.5M`-gas `WHIR` verifiers), submit to [**`MuncleUscles/pq-evm-blueprints`**](https://github.com/MuncleUscles/pq-evm-blueprints). Self-contained Mathlib-4.36 conformance and soundness proofs against pinned `leanEthereum/leanVM@d3228718`, `ethereum/EthLib@212d502f`, and `ethereum/EIPs` (`8141`, `8504`, `8288`, `8298`, `8479`) run right here on `verified-ethereum`!
 
