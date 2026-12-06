@@ -15,13 +15,30 @@
       "title": "leanSPHINCS signature serialization is a byte-exact bijection at 7,740 bytes",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "29500",
+        "total_awarded": "29300",
+        "total_impact_points": "850",
+        "total_initial_points": "28450",
+        "total_note_points": "6600",
+        "total_reserved_points": "200",
+        "total_returned_points": "3530",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-134-6a0b870da051-75c7d2749efb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47607465469",
-      "updatedAt": "2026-12-06T04:28:37.576Z",
+      "updatedAt": "2026-12-06T04:28:43.019Z",
       "commentId": 7451376144,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-124-584f5548936d-f4f0a6ef3fe9",
