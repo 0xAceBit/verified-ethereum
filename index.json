@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-188-a89b37e306f7-1bfd0927c13e",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-76-ddda5921ede3-2b77fc2d6324",
+            "points": "80",
+            "reason": "The downstream scalar-read simulation uses the earlier absorb-refinement conjunct to obtain successful absorption, preservation of nPending <= 4, and equality of abstract sponge states; its rejection branch also uses the earlier ground-pending failure result. This simulation is then composed for the initial reads and repeated child reads throughout the GKR walk. Replacing it would require reproving the concrete fixed-array-to-list representation bridge, including full-rate flushing and stale slots, rather than substituting routine algebraic infrastructure. The sponge refinement and the GKR integration have distinct mathematical content, with no demonstrated circular attribution or duplicate award."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The evidence demonstrates substantive reuse beyond routine infrastructure, but not unusually strong impact warranting band3: the downstream theorem remains conditional on sampling, grinding, and sumcheck simulations, and concerns hand-transcribed implementation and specification models. No discovery credit is assigned for known sponge or GKR mathematics, and the redundant top-level dependency mention earns no additional credit. The remaining 40 reserve points return to the downstream contributor; the existing upfront payout stays unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-76-ddda5921ede3-2b77fc2d6324"
       ],
       "report": "reports/pr-188-a89b37e306f7-1bfd0927c13e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47650604814",
-      "updatedAt": "2026-12-06T13:26:41.196Z",
+      "updatedAt": "2026-12-06T13:26:46.710Z",
       "commentId": 7457553398,
       "needsResume": true
     },
