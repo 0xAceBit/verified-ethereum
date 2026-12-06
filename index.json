@@ -15,6 +15,23 @@
       "title": "leanVM proof wire conformance on a 64-bit host, including rejected inputs and the checked writer",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2200",
+        "problem": "verified-ethereum",
+        "returned_points": "440",
+        "total_award_budgets": "31900",
+        "total_awarded": "31700",
+        "total_impact_points": "850",
+        "total_initial_points": "30850",
+        "total_note_points": "6600",
+        "total_reserved_points": "200",
+        "total_returned_points": "4010",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-141-65ff73115eac-d8ddd17ed32b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47612407433",
-      "updatedAt": "2026-12-06T05:34:45.397Z",
+      "updatedAt": "2026-12-06T05:34:50.939Z",
       "commentId": 7452174761,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-135-61c12af48941-6869a73819d8",
