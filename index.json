@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust lean_vrf from_cache_bytes takes back every cache_to_bytes, and any bytes it accepts give the same key or a Keccak collision",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-93-a912cce28764-0864f47303af"
+      ],
       "report": "reports/pr-110-b3dcfd7834e8-93eef96d61bc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47629881745",
-      "updatedAt": "2026-12-06T09:03:06.582Z",
+      "updatedAt": "2026-12-06T09:03:12.027Z",
       "commentId": 7454579520,
       "needsResume": true
     },
