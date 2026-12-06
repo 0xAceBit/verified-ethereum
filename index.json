@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust E::pow square-and-multiply returns self^e for every u64 exponent, and powers(base, count) is [base^0 .. base^(count-1)]",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-124-584f5548936d-f4f0a6ef3fe9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47607169626",
-      "updatedAt": "2026-12-06T04:18:42.348Z",
+      "updatedAt": "2026-12-06T04:18:45.729Z",
       "commentId": 7451327239,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-113-09da1e2e1064-ed52eafdbe16",
