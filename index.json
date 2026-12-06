@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-110-b3dcfd7834e8-93eef96d61bc",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-93-a912cce28764-0864f47303af",
+            "points": "40",
+            "reason": "Substantive, verified proof-body reuse beyond routine infrastructure. The downstream reload theorem's proof reuses the earlier artifact's full transcription (VrfKey, layer, pruned, withCache, node, opens), the reference tree P, and load-bearing lemmas (node_below, P_length, layer_spec, ov_div, pruned_honest, in_block) plus the credited tree theorem itself (lean_vrf_tree) in the final proof of lean_vrf_reload; the statement itself is about keys pruned returns. The reuse is necessary and not replaceable without re-deriving the tree theory; it is not self-circular (the reload serialization/completeness content is new). Not band3: reuse, while deep, is the anticipated follow-on within one construction rather than unusually strong demonstrated cross-problem impact."
+          }
+        ],
+        "reason": "Only pr-93 shows concrete, verified, substantive mathematical reuse in the downstream proof body. Allocating a single band of the three-band ceiling; remaining reserve returns to the downstream contributor per policy."
+      },
       "dependencies": [
         "pr-93-a912cce28764-0864f47303af"
       ],
       "report": "reports/pr-110-b3dcfd7834e8-93eef96d61bc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47629881745",
-      "updatedAt": "2026-12-06T09:14:21.995Z",
+      "updatedAt": "2026-12-06T09:14:27.687Z",
       "commentId": 7454579520,
       "needsResume": true
     },
