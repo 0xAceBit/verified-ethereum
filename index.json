@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-158-1f43c46e5f9c-5e4e17eeda6e",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-133-b74b59df301f-8f34a0092fac",
+            "points": "80",
+            "reason": "The proof body of TW.result (pr-158-1f43c46e5f9c-5e4e17eeda6e) applies the TF.result record (pr-133-b74b59df301f-8f34a0092fac) at its core. Conjunct 1 (stepSim) is applied at every next_scalar and grind_check node in the induction in sim. Conjunct 2 (the finish stream check) closes the end-to-end accept equality. The record's sampleSim and newSim supply the sample arm and the Transcript::new base case. Its types (RT, VState, Call, step, rCall, absT, Inv) form the statement of the downstream theorem. The reuse is not citation-only. Without it the induction would have to re-prove every arm of the Rust transcript against run, which is the hard, non-routine part of the work. The reuse is not artificially split, circular or duplicated, since the downstream result lifts a one-call theorem to whole programs and failure propagation. It is band 2 and not band 3 because the program-level lift is described as a mechanical standard simulation lift, the downstream scope is limited (no commit or query arms, a self-built program tree rather than verify_execution), and the demonstrated impact is a single downstream use, not unusually strong impact."
+          }
+        ],
+        "reason": "Only one listed eligible ID exists, pr-133-b74b59df301f-8f34a0092fac. Its proof-body use in the downstream result is verified and substantive: the downstream induction depends on its per-call refinement and finish-condition conjuncts, plus its sampleSim and newSim. The use goes beyond routine infrastructure, so band 2 is awarded, and the remaining reserve is not spent because band 3 would need unusually strong demonstrated impact. Allocation is 40 points (band_points 40, one band, under the 3-band ceiling), with the rest of the reserve returned to the downstream contributor. Wallet and identity arrangements were not considered."
+      },
       "dependencies": [
         "pr-133-b74b59df301f-8f34a0092fac"
       ],
       "report": "reports/pr-158-1f43c46e5f9c-5e4e17eeda6e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47782306538",
-      "updatedAt": "2026-12-07T11:26:45.330Z",
+      "updatedAt": "2026-12-07T11:26:51.220Z",
       "commentId": 7476508052,
       "needsResume": true
     },
