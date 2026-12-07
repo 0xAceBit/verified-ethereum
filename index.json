@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's da.rs membership_challenge, transcribed over 2^64 nonces, equals the step form of LeanDA's membershipChallengeWith given simulating sponge steps",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-169-0179756d97f4-376ea7e5326f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47810239764",
-      "updatedAt": "2026-12-07T14:33:09.888Z",
+      "updatedAt": "2026-12-07T14:33:16.933Z",
       "commentId": 7480560200,
       "needsResume": true
     },
