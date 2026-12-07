@@ -15,6 +15,23 @@
       "title": "leanVM keccak_gkr/basis.rs byte_sums subset-sum DP, byte-chunked PolyEval::eval, and 128-bit carry preservation",
       "status": "credited",
       "points": "700",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4600",
+        "problem": "verified-ethereum",
+        "returned_points": "920",
+        "total_award_budgets": "72100",
+        "total_awarded": "71900",
+        "total_impact_points": "1908",
+        "total_initial_points": "69992",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "10032",
+        "transferable": false
+      },
       "awardBudget": "700",
       "initialPaid": "560",
       "impactReserve": "140",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-187-dfed761cec07-bfe6f63f831a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47863552646",
-      "updatedAt": "2026-12-07T22:41:45.078Z",
+      "updatedAt": "2026-12-07T22:41:51.964Z",
       "commentId": 7493695218,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-185-174c313d058c-e7f8848e99fc",
