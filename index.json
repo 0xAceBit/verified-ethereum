@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Goal 4: Multi-stage leanVM duplex composition, splice counterexample, and .grind/.sample barrier injectivity",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-9-55013d91db6f-5bc3cc45fb1c"
+      ],
       "report": "reports/pr-211-957502e807a0-a2e76c2c1bee.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47746051004",
-      "updatedAt": "2026-12-07T05:57:44.585Z",
+      "updatedAt": "2026-12-07T05:57:50.720Z",
       "commentId": 7471300972,
       "needsResume": true
     },
