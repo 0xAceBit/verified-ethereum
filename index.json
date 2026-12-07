@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM keccak_gkr RMFE bilinearity, product-projection completeness, and 2-byte embed split",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-179-4b33f4868e46-7473de35de5d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47862162186",
-      "updatedAt": "2026-12-07T20:49:58.911Z",
+      "updatedAt": "2026-12-07T20:50:03.256Z",
       "commentId": 7493709828,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-178-c483883e2f42-59696acd695d",
