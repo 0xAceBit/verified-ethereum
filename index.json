@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM keccak_gkr/open.rs width-w quadratic sumcheck soundness and open_inputs bilinear fold swap",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-202-d42832c06ee5-4caa0ecb7143.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47863635512",
-      "updatedAt": "2026-12-07T23:10:51.775Z",
+      "updatedAt": "2026-12-07T23:10:55.465Z",
       "commentId": 7493680709,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-201-754a3d115f65-b09518334965",
