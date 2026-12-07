@@ -15,6 +15,23 @@
       "title": "Stable leanVM prover row evaluation refines verifier interpolation, with exact optimal splits",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1500",
+        "problem": "verified-ethereum",
+        "returned_points": "300",
+        "total_award_budgets": "59900",
+        "total_awarded": "59700",
+        "total_impact_points": "1848",
+        "total_initial_points": "57852",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "8012",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-267-e9ea1cb8ae7d-5d04630f9997.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47785523227",
-      "updatedAt": "2026-12-07T11:58:06.483Z",
+      "updatedAt": "2026-12-07T11:58:13.237Z",
       "commentId": 7472730150,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-158-1f43c46e5f9c-5e4e17eeda6e",
