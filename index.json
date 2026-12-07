@@ -15,6 +15,23 @@
       "title": "leanVM index_mle refines dense geometric row evaluation",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "60",
+        "total_award_budgets": "49000",
+        "total_awarded": "48800",
+        "total_impact_points": "1316",
+        "total_initial_points": "47484",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6604",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-155-9bc5372887a6-db0ddcadaf5a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47718011389",
-      "updatedAt": "2026-12-07T01:39:25.755Z",
+      "updatedAt": "2026-12-07T01:39:32.298Z",
       "commentId": 7467499685,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-131-a077030d8b4f-a58e1902c7a1",
