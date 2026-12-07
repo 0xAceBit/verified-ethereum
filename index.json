@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Given simulating steps, leanVM's Rust table_sumcheck refines Bus.lean's tableSumcheck; it returns no Ok on a short equality point or constraint-power slice",
       "status": "credited",
-      "points": "480",
+      "points": "600",
       "walletTotalPoints": {
         "impact_points": "512",
         "initial_points": "6227",
@@ -35,15 +35,15 @@
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "120",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-190-fbeed7a38ce4-d63eb14bf844",
-        "status": "provisional",
+        "status": "settled",
         "budget": 120,
         "band_points": 40,
         "paid_points": "0",
-        "returned_points": "0",
+        "returned_points": "120",
         "allocations": [],
         "reason": "Although pr-76-ddda5921ede3-2b77fc2d6324 is imported in the proof body of the downstream result, the downstream theorem TableSumcheck.result operates purely over transcript obligations and abstract simulation layers where the specific sponge refinement theorem of pr-76 is not substantively required for the proof body logic (passed through unused or through type parameters without driving proof steps). Therefore, concrete evidence of substantive mathematical reuse or dependence is insufficient to justify a positive allocation. All reserve returns unallocated."
       },
@@ -52,7 +52,7 @@
       ],
       "report": "reports/pr-190-fbeed7a38ce4-d63eb14bf844.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47769553035",
-      "updatedAt": "2026-12-07T08:42:13.351Z",
+      "updatedAt": "2026-12-07T08:42:19.128Z",
       "commentId": 7474650246,
       "needsResume": true
     },
