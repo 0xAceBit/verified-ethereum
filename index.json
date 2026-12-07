@@ -15,6 +15,23 @@
       "title": "leanVM's zkDSL compiler const_int_expr folds compile-time integers exactly in u128, succeeds whenever nothing overflows and exponents fit in u32",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "9514",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9600",
+        "problem": "verified-ethereum",
+        "returned_points": "1834",
+        "total_award_budgets": "60200",
+        "total_awarded": "60000",
+        "total_impact_points": "1848",
+        "total_initial_points": "58152",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "8072",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-195-2472bd0118e5-e43695fe1700.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47798795080",
-      "updatedAt": "2026-12-07T12:32:13.446Z",
+      "updatedAt": "2026-12-07T12:32:19.341Z",
       "commentId": 7478882410,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-269-9e57f520b7f0-e015c6c73839",
