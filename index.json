@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-68-72ee3db2624a-cdcdb57f97c6",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-48-44cf0622d2b8-92c44d46146e",
+            "points": "40",
+            "reason": "The downstream non-malleability proof substantively unfolds this artifact's sub-readers and uses its guard-equivalence and parser-decomposition lemmas. Its checked equivalence between the compact reader and the verbatim transcription connects the new proof to the pinned parser. This is useful, replaceable formal infrastructure for known mathematics, warranting modest infrastructure credit rather than discovery credit. Merely carrying forward the earlier prefix-freeness theorem and witness earns no additional credit."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the existing 120-point reserve. The evidence demonstrates actual infrastructure reuse, not just an import or citation. Prefix-freeness and non-malleability are distinct properties, so their separation is not artificial; the earlier artifact does not depend on the downstream result, so attribution is not circular. The downstream canonical-byte argument is newly supplied there, limiting the earlier artifact's impact to band1. No separate award is made for duplicated theorem clauses. The remaining 80 reserve points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
+      },
       "dependencies": [
         "pr-48-44cf0622d2b8-92c44d46146e"
       ],
       "report": "reports/pr-68-72ee3db2624a-cdcdb57f97c6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47824300827",
-      "updatedAt": "2026-12-07T16:07:00.747Z",
+      "updatedAt": "2026-12-07T16:07:07.064Z",
       "commentId": 7482570485,
       "needsResume": true
     },
