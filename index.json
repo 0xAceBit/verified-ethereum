@@ -15,6 +15,23 @@
       "title": "EIP-8151 does not reach EIP-8141's canonical paymaster after #12714: its HASCLAIM pay path still accepts a retired owner key; an owner code check restores it",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1000",
+        "problem": "verified-ethereum",
+        "returned_points": "200",
+        "total_award_budgets": "61200",
+        "total_awarded": "61000",
+        "total_impact_points": "1848",
+        "total_initial_points": "59152",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "8272",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-244-7a0efe996636-883f3ecac07b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47803855699",
-      "updatedAt": "2026-12-07T13:22:43.559Z",
+      "updatedAt": "2026-12-07T13:22:49.921Z",
       "commentId": 7465195996,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-283-b464aeb66dfc-64ce5291456b",
