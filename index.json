@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-200-f4755d634222-9c999446a0f6",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-115-2e37a4993dcc-1d7ba5908b00",
+            "points": "33",
+            "reason": "The downstream proof substantively uses pr-115’s verified configuration refinement: its `WC.result` supplies the config/ladder correspondence, shape characterization, and exact configuration facts used to align the Rust loop with the specification. This is useful enabling infrastructure, but the reuse is bounded to configuration setup rather than the loop-refinement result itself, so it merits band 1."
+          }
+        ],
+        "reason": "One band is warranted for the verified, necessary configuration infrastructure used directly in the downstream proof. No further reserve is allocated: the evidence supports useful enabling reuse, not broader or unusually strong impact."
+      },
       "dependencies": [
         "pr-115-2e37a4993dcc-1d7ba5908b00"
       ],
       "report": "reports/pr-200-f4755d634222-9c999446a0f6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47748544314",
-      "updatedAt": "2026-12-07T07:07:55.583Z",
+      "updatedAt": "2026-12-07T07:08:01.815Z",
       "commentId": 7471647015,
       "needsResume": true
     },
