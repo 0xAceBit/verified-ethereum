@@ -15,6 +15,23 @@
       "title": "Lstar attestation key cache preserves serialized verifier input and rejection precedence",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "120",
+        "total_award_budgets": "50100",
+        "total_awarded": "49900",
+        "total_impact_points": "1316",
+        "total_initial_points": "48584",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6824",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-157-e1674552e7e4-880c7aab9509.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47718018432",
-      "updatedAt": "2026-12-07T02:10:47.715Z",
+      "updatedAt": "2026-12-07T02:10:53.702Z",
       "commentId": 7468916992,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-156-147e0a87201c-0d4e116d98b6",
