@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Stream a LeanDA commitment and selected cell path with an exact hash budget",
       "status": "credited",
-      "points": "240",
+      "points": "260",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1040",
@@ -35,15 +35,15 @@
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "20",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-265-a9be1eda8b24-04cb4885947f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 60,
         "band_points": 20,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "40",
+        "returned_points": "20",
         "allocations": [
           {
             "band": 2,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-265-a9be1eda8b24-04cb4885947f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47781394070",
-      "updatedAt": "2026-12-07T10:58:19.331Z",
+      "updatedAt": "2026-12-07T10:58:25.137Z",
       "commentId": 7472401366,
       "needsResume": true
     },
