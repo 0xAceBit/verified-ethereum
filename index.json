@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Stream a LeanDA commitment and selected cell path with an exact hash budget",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-265-a9be1eda8b24-04cb4885947f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47780952087",
-      "updatedAt": "2026-12-07T10:28:01.510Z",
+      "updatedAt": "2026-12-07T10:28:06.412Z",
       "commentId": 7472401366,
       "needsResume": true
     },
