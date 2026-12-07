@@ -20,13 +20,29 @@
       "impactReserve": "160",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-97-571fa90e819c-7ee78585314e",
+        "status": "provisional",
+        "budget": 160,
+        "band_points": 53,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-35-6511244783f0-cdff2972ba2c",
+            "points": "106",
+            "reason": "The downstream proof of the ScaledWindows certificate in PR 97 makes essential, substantive use of PR 35's PeerField.presentation: it instantiates the field F, the tower generator y, the base generator x, the decoder, the 16,384-point grid, and the characteristic-two field axioms (CharP F 2, x^64+x^4+x^3+x+1=0, y^2+xy+1=0). The proof explicitly reuses PeerField.evalBits, PeerField.evalTwice, PeerField.evalXor, and PeerField.modulusEval to connect the word-level Scaled implementation to the certified algebraic field. This goes beyond routine infrastructure: the field presentation provides the mathematical target that makes the Scaled multiplication theorem meaningful, and the proof cannot be completed without instantiating these specific field elements and properties from PR 35. The reuse is not replaceable by any other artifact since the pinned Rust verifier uses these exact moduli."
+          }
+        ],
+        "reason": "PR 35's PeerField.presentation is the sole source of the certified GF(2^128) tower field that PR 97's ScaledWindows.certificate theorem instantiates to prove the Scaled multiplication correctness. The downstream proof explicitly invokes the field structure, the two irreducible polynomial relations, the evalBits/evalTwice/evalXor/modulusEval lemmas, and the 16,384-point grid from PR 35. This is well-supported substantive reuse beyond routine infrastructure: PR 35 supplies the concrete mathematical instantiation that anchors the entire verification. Band 2 is warranted; band 3 would require unusually strong demonstrated impact, and while the reuse is essential, PR 35's contribution here serves as the algebraic foundation rather than driving a novel discovery in PR 97. No allocation to PR 97 itself since it is the downstream result being reviewed."
+      },
       "dependencies": [
         "pr-35-6511244783f0-cdff2972ba2c"
       ],
       "report": "reports/pr-97-571fa90e819c-7ee78585314e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47717998300",
-      "updatedAt": "2026-12-07T00:53:48.992Z",
+      "updatedAt": "2026-12-07T00:53:54.948Z",
       "commentId": 7448248128,
       "needsResume": true
     },
