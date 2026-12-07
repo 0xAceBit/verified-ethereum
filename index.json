@@ -20,14 +20,36 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-271-b64496d6109f-5434c9cc5bb4",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-255-c0f70a256276-9606f9b2d44d",
+            "points": "80",
+            "reason": "The downstream proof applies Walk.result to the layout, rate and root produced by its new head, discharging the tail's layout requirements from LC. It reuses tailR and tailS for the substantial read-OOD-to-stacked-opening block, including public-input claims, Keccak slicing and stack-claim agreement. Replacing this dependency would require reproving those concrete refinement obligations, not merely substituting routine infrastructure. The downstream head, root-shape argument and finish step add distinct content; the explicit earlier scope and statement-size constraint support genuine modular extension rather than artificial splitting. The conditional composition does not demonstrate band3 impact."
+          },
+          {
+            "band": 1,
+            "id": "pr-133-b74b59df301f-8f34a0092fac",
+            "points": "40",
+            "reason": "The downstream sm_fin proof explicitly applies TF.result's stream-invariant conjunct to identify stream_offset == length with the specification's empty remaining stream. Its scalar reads also use the transcript refinement through the simulation framework. This is useful mathematical infrastructure supporting the initial reads and final acceptance check, not citation-only use. The direct finish equivalence is readily replaceable by standard list-drop and cursor-bound reasoning, warranting modest infrastructure credit. Transcript work already encapsulated in the tail is not counted again as a separate substantive impact."
+          }
+        ],
+        "reason": "Award three bands total: 80 points for substantive tail reuse and 40 points for transcript infrastructure, paid solely from the downstream result's existing 120-point reserve. The awards distinguish concrete proof obligations rather than imports or account arrangements. No circular attribution is evidenced, and overlapping transcript use is not double-counted. The existing 480-point upfront payout remains unchanged; the fixed 600-point total is not increased, and no recursive propagation occurs."
+      },
       "dependencies": [
         "pr-133-b74b59df301f-8f34a0092fac",
         "pr-255-c0f70a256276-9606f9b2d44d"
       ],
       "report": "reports/pr-271-b64496d6109f-5434c9cc5bb4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47773472616",
-      "updatedAt": "2026-12-07T09:20:57.688Z",
+      "updatedAt": "2026-12-07T09:21:04.583Z",
       "commentId": 7475220454,
       "needsResume": true
     },
