@@ -15,6 +15,23 @@
       "title": "leanVM verifier ring switch: the map expansion, the Frobenius target identity and Horner evaluation over any characteristic-two field",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1600",
+        "problem": "verified-ethereum",
+        "returned_points": "260",
+        "total_award_budgets": "47300",
+        "total_awarded": "47100",
+        "total_impact_points": "1210",
+        "total_initial_points": "45890",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6370",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-139-9d8ec16880e6-388e018c1511.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47717833831",
-      "updatedAt": "2026-12-07T00:00:19.074Z",
+      "updatedAt": "2026-12-07T00:00:25.907Z",
       "commentId": 7467244954,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-22-73d80d0bf1b4-00cfc835885f",
