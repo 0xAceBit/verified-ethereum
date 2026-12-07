@@ -15,6 +15,23 @@
       "title": "Streaming prefix-freeness and non-malleability of the leanVM wire length-prefix framing",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "60",
+        "total_award_budgets": "51000",
+        "total_awarded": "50800",
+        "total_impact_points": "1316",
+        "total_initial_points": "49484",
+        "total_note_points": "9000",
+        "total_reserved_points": "200",
+        "total_returned_points": "6884",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-194-fc538f442e42-64e0afe4b375.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47718033830",
-      "updatedAt": "2026-12-07T02:50:03.089Z",
+      "updatedAt": "2026-12-07T02:50:09.429Z",
       "commentId": 7467276727,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-151-1efd9fe78b77-fce5a05c5eab",
