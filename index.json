@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's hints.rs Hints::push uniqueness and lean_sphincs_hints stream counts & SP_LANE_END bounds",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-173-704755b3e262-5cdc41719729.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47862085185",
-      "updatedAt": "2026-12-07T20:30:31.955Z",
+      "updatedAt": "2026-12-07T20:30:36.185Z",
       "commentId": 7493676393,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-171-1807c846ae9b-4ab788f38549",
