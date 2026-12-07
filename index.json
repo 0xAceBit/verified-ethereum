@@ -20,11 +20,20 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-195-2472bd0118e5-e43695fe1700",
+        "status": "settled",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "60",
+        "allocations": [],
+        "reason": "No verified direct dependency; the unused reserve returns to the result's contributor."
+      },
       "dependencies": [],
       "report": "reports/pr-195-2472bd0118e5-e43695fe1700.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47798795080",
-      "updatedAt": "2026-12-07T12:31:56.740Z",
+      "updatedAt": "2026-12-07T12:32:02.315Z",
       "commentId": 7478882410,
       "needsResume": true
     },
