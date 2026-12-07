@@ -20,13 +20,22 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-190-fbeed7a38ce4-d63eb14bf844",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [],
+        "reason": "Although pr-76-ddda5921ede3-2b77fc2d6324 is imported in the proof body of the downstream result, the downstream theorem TableSumcheck.result operates purely over transcript obligations and abstract simulation layers where the specific sponge refinement theorem of pr-76 is not substantively required for the proof body logic (passed through unused or through type parameters without driving proof steps). Therefore, concrete evidence of substantive mathematical reuse or dependence is insufficient to justify a positive allocation. All reserve returns unallocated."
+      },
       "dependencies": [
         "pr-76-ddda5921ede3-2b77fc2d6324"
       ],
       "report": "reports/pr-190-fbeed7a38ce4-d63eb14bf844.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47769465888",
-      "updatedAt": "2026-12-07T08:37:19.670Z",
+      "updatedAt": "2026-12-07T08:37:25.583Z",
       "commentId": 7474650246,
       "needsResume": true
     },
