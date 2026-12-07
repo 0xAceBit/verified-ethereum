@@ -15,6 +15,23 @@
       "title": "leanVM aggregate Merkle hints: the two emission schedules agree, and a cap slot is order-independent exactly when its writers agree",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2500",
+        "problem": "verified-ethereum",
+        "returned_points": "500",
+        "total_award_budgets": "56200",
+        "total_awarded": "56000",
+        "total_impact_points": "1548",
+        "total_initial_points": "54452",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "7572",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-263-146d93b22b42-d1e633539b5e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47773159119",
-      "updatedAt": "2026-12-07T09:04:33.570Z",
+      "updatedAt": "2026-12-07T09:04:40.801Z",
       "commentId": 7472195127,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-266-e2bb56f72f4e-95ed16a9da33",
