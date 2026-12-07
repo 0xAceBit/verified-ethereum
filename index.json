@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's da.rs membership_challenge, transcribed over 2^64 nonces, equals the step form of LeanDA's membershipChallengeWith given simulating sponge steps",
       "status": "credited",
-      "points": "240",
+      "points": "280",
       "walletTotalPoints": {
         "impact_points": "632",
         "initial_points": "7107",
@@ -35,15 +35,15 @@
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "40",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-169-0179756d97f4-376ea7e5326f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 60,
         "band_points": 20,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "40",
         "allocations": [
           {
             "band": 1,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-169-0179756d97f4-376ea7e5326f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47812204942",
-      "updatedAt": "2026-12-07T15:06:51.436Z",
+      "updatedAt": "2026-12-07T15:06:58.509Z",
       "commentId": 7480560200,
       "needsResume": true
     },
