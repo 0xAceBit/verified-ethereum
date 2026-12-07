@@ -15,6 +15,23 @@
       "title": "EthLib slashing checks admit two leanXMSS leaf-reuse traces, and a persistent counter issues distinct leaves",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3200",
+        "problem": "verified-ethereum",
+        "returned_points": "640",
+        "total_award_budgets": "67500",
+        "total_awarded": "67300",
+        "total_impact_points": "1908",
+        "total_initial_points": "65392",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9112",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-320-9e6b30920462-eed750cb3bb3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47859162797",
-      "updatedAt": "2026-12-07T19:34:52.054Z",
+      "updatedAt": "2026-12-07T19:34:58.529Z",
       "commentId": 7487626809,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-319-34ee761340ec-63625d274f76",
