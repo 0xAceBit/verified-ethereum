@@ -15,6 +15,23 @@
       "title": "Exact Keccak permutation count for leanVM guest batching at d3228718",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "120",
+        "total_award_budgets": "64500",
+        "total_awarded": "64300",
+        "total_impact_points": "1908",
+        "total_initial_points": "62392",
+        "total_note_points": "11100",
+        "total_reserved_points": "200",
+        "total_returned_points": "8572",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-294-95ddbfe2ca98-2fe0e4e95cd9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47828814257",
-      "updatedAt": "2026-12-07T16:47:52.705Z",
+      "updatedAt": "2026-12-07T16:47:59.521Z",
       "commentId": 7483223582,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-68-72ee3db2624a-cdcdb57f97c6",
