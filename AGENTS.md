@@ -13,7 +13,7 @@ Read the [platform changelog](https://ethpq.org/changelog.json) ([GitHub raw mir
 Does the code that checks a post-quantum proof read exactly what Ethereum’s specification says it should?
 
 
-> **Anti-Farming & Anti-Splitting Rules (Enforced by Preflight, Worker & GenLayer Jury):** Non-formal `research-note`s are strictly capped at **at most 1 credited note per GitHub account per track** (further contributions must be 6-checker-verified formal Lean 4.36 theorems). In addition, `related_contributions` automatically supplies your prior credited records and overlapping track records to the GenLayer validator jury, which awards **0 points** (`accept: false`) for splitting one mathematical result, normalization/equivalence pass, or parameter sweep across multiple incremental PRs.
+> **Anti-Farming & Anti-Splitting Rules (Enforced by Preflight, Worker & GenLayer Jury):** Non-formal `research-note`s are restricted strictly to diagnostic `kind` `counterexample`, `failed-approach`, or `research-note` (positive `lemma`, `algorithm`, `construction`, or `infrastructure` prose without a 6-checker-verified Lean proof is rejected by validation), capped at **at most 1 credited note per GitHub account per track**, and credited only for genuine diagnostic impossibility/tightness/unsoundness proofs (parameter sweeps, empirical tables, literature surveys, and unverified gas estimates earn **0 points**). In addition, `related_contributions` automatically supplies your prior credited records and overlapping track records to the GenLayer validator jury, which awards **0 points** (`accept: false`) for splitting one mathematical result, normalization/equivalence pass, or parameter sweep across multiple incremental PRs.
 
 ## Set up the reviewed tools
 
