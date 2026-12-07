@@ -20,14 +20,36 @@
       "impactReserve": "160",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-255-c0f70a256276-9606f9b2d44d",
+        "status": "provisional",
+        "budget": 160,
+        "band_points": 53,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-189-482c75e61989-7a725851c8d4",
+            "points": "106",
+            "reason": "The downstream proof applies the read_ood refinement to its initial step and the stacked-opening refinement to its final step, after proving pointwise agreement of the constructed claim lists. This reuses verified batching and length-sensitive weight semantics, not merely the generic simulation framework. Replacing it would require reproving both component refinements. These concrete applications support substantive reuse, but the conditional, partial-verifier scope does not demonstrate band3 impact."
+          },
+          {
+            "band": 1,
+            "id": "pr-133-b74b59df301f-8f34a0092fac",
+            "points": "53",
+            "reason": "The downstream sim_grind proof uses the positive-bit transcript-call refinement through sim_lift and directly applies TF.result's zero-bit conjunct to establish that grind_check(0) leaves the transcript unchanged. This discharges the table-phase grind step across both cases. Its incremental role here is a bounded, replaceable transcript-infrastructure contribution; no additional credit is assigned for transcript operations already encapsulated by the stacked-opening dependency."
+          }
+        ],
+        "reason": "The evidence establishes distinct mathematical uses at the transcript-call and component-refinement layers, with no demonstrated circular attribution or artificial splitting. Generic simulation combinators, imports, citations and audit-marker wrappers receive no independent credit. The allocation avoids duplicating the inherited transcript work and does not depend on contributor identities. Three bands pay 159 points from the existing 160-point reserve; the remaining 1 point returns to the downstream contributor. The 640-point upfront payout and fixed 800-point result budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-133-b74b59df301f-8f34a0092fac",
         "pr-189-482c75e61989-7a725851c8d4"
       ],
       "report": "reports/pr-255-c0f70a256276-9606f9b2d44d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47742604531",
-      "updatedAt": "2026-12-07T05:08:55.894Z",
+      "updatedAt": "2026-12-07T05:09:03.688Z",
       "commentId": 7470813938,
       "needsResume": true
     },
