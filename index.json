@@ -15,6 +15,23 @@
       "title": "leanVM Rust ring_weight matches dense Frobenius-weight evaluation",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "900",
+        "problem": "verified-ethereum",
+        "returned_points": "120",
+        "total_award_budgets": "51600",
+        "total_awarded": "51400",
+        "total_impact_points": "1316",
+        "total_initial_points": "50084",
+        "total_note_points": "9000",
+        "total_reserved_points": "200",
+        "total_returned_points": "7004",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-256-a2a9f22321d2-0773ea7dc30c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47732804704",
-      "updatedAt": "2026-12-07T03:37:07.463Z",
+      "updatedAt": "2026-12-07T03:37:13.725Z",
       "commentId": 7469425116,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-255-4cd92c52de45-dd1a537f6860",
