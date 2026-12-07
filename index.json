@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's Rust walk, from read_ood to the stacked opening (lib.rs L284-372), refines Lib.lean's verifyExecution from readOod on, given simulating sub-verifiers",
       "status": "credited",
-      "points": "640",
+      "points": "641",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "640",
@@ -35,15 +35,15 @@
       "awardBudget": "800",
       "initialPaid": "640",
       "impactReserve": "160",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "1",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-255-c0f70a256276-9606f9b2d44d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 160,
         "band_points": 53,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "159",
+        "returned_points": "1",
         "allocations": [
           {
             "band": 2,
@@ -66,7 +66,7 @@
       ],
       "report": "reports/pr-255-c0f70a256276-9606f9b2d44d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47742798013",
-      "updatedAt": "2026-12-07T05:23:07.778Z",
+      "updatedAt": "2026-12-07T05:23:15.159Z",
       "commentId": 7470813938,
       "needsResume": true
     },
