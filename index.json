@@ -20,13 +20,29 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-225-068c23a72266-233ae3c32be4",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-165-c71e9f00511b-d0b61c2d32d1",
+            "points": "60",
+            "reason": "Substantive use is demonstrated: L5 connects concrete repeated squaring to the earlier sq definition; kInvB instantiates the earlier inversion theorem, which L6 uses to establish concrete K::inv correctness and M6 uses for extension-field norm inversion. This saves a genuine proof obligation, not merely an import or citation. However, the reused Itoh–Tsujii schedule correctness follows from standard exponent algebra and finite-field inversion and is readily replaceable, supporting modest infrastructure impact rather than discovery credit or a higher band."
+          }
+        ],
+        "reason": "Award one band, paying 60 points from the existing 180-point reserve. The abstract schedule proof and downstream word-level and extension-field refinements have distinct mathematical roles; the evidence does not establish artificial splitting, circular attribution, or duplicate awards. The proof-reference wrapper earns no additional credit, and the two inversion applications count as reuse of one artifact, not separate awards. Return the remaining 120 reserve points to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-165-c71e9f00511b-d0b61c2d32d1"
       ],
       "report": "reports/pr-225-068c23a72266-233ae3c32be4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47773688193",
-      "updatedAt": "2026-12-07T09:36:34.772Z",
+      "updatedAt": "2026-12-07T09:36:40.470Z",
       "commentId": 7475251777,
       "needsResume": true
     },
