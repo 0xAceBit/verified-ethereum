@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-211-957502e807a0-a2e76c2c1bee",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-9-55013d91db6f-5bc3cc45fb1c",
+            "points": "40",
+            "reason": "The downstream proof applies the earlier exact normal-form characterization to two accepted barrier-separated runs, then uses its forward implication to turn equality of logs and final sponges into equality of normalized operation lists. The new barrier-splitting lemmas use that equality to recover the nonce and isolate the normalized stages. This is substantive reuse of a specialized all-length theorem, not a citation, import, or routine fold identity; replacing it would require another substantive trace-to-normal-form argument. The downstream contribution adds genuine barrier-specific reasoning, so the reuse is not merely artificial splitting or duplication. Its demonstrated impact remains a local model-level extension, insufficient for band3."
+          }
+        ],
+        "reason": "Award two bands, totaling 40 points from the existing 60-point reserve. Return the remaining 20 points to the downstream contributor, leaving the upfront payout and fixed 300-point result budget unchanged. Credit is limited to the demonstrated mathematical dependency: no recursive allocation, implementation-conformance credit, or cryptographic-security credit is warranted. The supplied evidence does not establish circular attribution or duplicate awards."
+      },
       "dependencies": [
         "pr-9-55013d91db6f-5bc3cc45fb1c"
       ],
       "report": "reports/pr-211-957502e807a0-a2e76c2c1bee.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47746051004",
-      "updatedAt": "2026-12-07T06:12:09.906Z",
+      "updatedAt": "2026-12-07T06:12:17.086Z",
       "commentId": 7471300972,
       "needsResume": true
     },
