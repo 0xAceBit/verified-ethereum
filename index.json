@@ -15,18 +15,38 @@
       "title": "Native-to-guest column claim pooling: shared-prefix keys, raw scaling and stand-in size invariance",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "50400",
+        "total_awarded": "50200",
+        "total_impact_points": "1316",
+        "total_initial_points": "48884",
+        "total_note_points": "8700",
+        "total_reserved_points": "200",
+        "total_returned_points": "6824",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-159-353bdd4ea5b4-902b3f747a8a",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-159-353bdd4ea5b4-902b3f747a8a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47718021834",
-      "updatedAt": "2026-12-07T02:24:38.123Z",
+      "updatedAt": "2026-12-07T02:24:44.531Z",
       "commentId": 7468182222,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-157-e1674552e7e4-880c7aab9509",
