@@ -15,6 +15,23 @@
       "title": "Exact early-exit hash work of leanSPHINCS signing in leanVM and EthLib",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "900",
+        "problem": "verified-ethereum",
+        "returned_points": "180",
+        "total_award_budgets": "52200",
+        "total_awarded": "52000",
+        "total_impact_points": "1316",
+        "total_initial_points": "50684",
+        "total_note_points": "9300",
+        "total_reserved_points": "200",
+        "total_returned_points": "7064",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-196-d0b2e25670ca-2c08867d5c47.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47738811404",
-      "updatedAt": "2026-12-07T04:33:23.774Z",
+      "updatedAt": "2026-12-07T04:33:29.406Z",
       "commentId": 7457618669,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-213-4d9bf0e261cf-5bfa9c0b3be7",
