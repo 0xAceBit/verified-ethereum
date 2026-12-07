@@ -15,6 +15,23 @@
       "title": "leanVM keccak_gkr/table_maps.rs RowMaps GF(2) 8x8 byte-matrix decomposition, AVX2 two-nibble vpshufb equivalence, and linearity",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3900",
+        "problem": "verified-ethereum",
+        "returned_points": "780",
+        "total_award_budgets": "71400",
+        "total_awarded": "71200",
+        "total_impact_points": "1908",
+        "total_initial_points": "69292",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9892",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-185-174c313d058c-e7f8848e99fc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47863552646",
-      "updatedAt": "2026-12-07T22:24:35.293Z",
+      "updatedAt": "2026-12-07T22:24:41.542Z",
       "commentId": 7493679801,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-148-77dfb378552c-badcf5c85339",
