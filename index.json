@@ -15,18 +15,38 @@
       "title": "Exact multi-phase WHIR unpruning, carried-sibling, and P/B bounds in leanVM and EIP-8479",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "65100",
+        "total_awarded": "64900",
+        "total_impact_points": "1908",
+        "total_initial_points": "62992",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "8632",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-279-91f16e7b52cd-2ccf30c88894",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-279-91f16e7b52cd-2ccf30c88894.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47848684906",
-      "updatedAt": "2026-12-07T17:45:57.100Z",
+      "updatedAt": "2026-12-07T17:46:04.119Z",
       "commentId": 7486080387,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-288-0c9c4a28626d-a73382088f29",
