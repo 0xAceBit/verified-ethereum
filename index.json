@@ -15,13 +15,30 @@
       "title": "EIP-8288 discard-set admissibility: the private discards input has no authorization condition, and discard_hashes is scheme-blind",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "67500",
+        "total_awarded": "67300",
+        "total_impact_points": "1908",
+        "total_initial_points": "65392",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9112",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-314-0d1556e2cc38-995e5544c0f0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47859485200",
-      "updatedAt": "2026-12-07T19:47:02.522Z",
+      "updatedAt": "2026-12-07T19:47:08.033Z",
       "commentId": 7487670585,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-320-9e6b30920462-eed750cb3bb3",
