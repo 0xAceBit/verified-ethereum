@@ -15,18 +15,38 @@
       "title": "XMSS leaf reuse vs slashing protection: the caller obligation is not discharged",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "61800",
+        "total_awarded": "61600",
+        "total_impact_points": "1848",
+        "total_initial_points": "59752",
+        "total_note_points": "10200",
+        "total_reserved_points": "200",
+        "total_returned_points": "8272",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-287-dd32380d7255-6f5052224a60",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-287-dd32380d7255-6f5052224a60.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47807465208",
-      "updatedAt": "2026-12-07T14:09:32.288Z",
+      "updatedAt": "2026-12-07T14:09:39.129Z",
       "commentId": 7480143380,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-286-a76cefbec5a5-be7aea327184",
