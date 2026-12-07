@@ -15,13 +15,30 @@
       "title": "leanVM layout.rs tower-field multiplication, memory_if cancellation, layout_limb, and jump_next algebra",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2300",
+        "problem": "verified-ethereum",
+        "returned_points": "460",
+        "total_award_budgets": "68400",
+        "total_awarded": "68200",
+        "total_impact_points": "1908",
+        "total_initial_points": "66292",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9292",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-178-c483883e2f42-59696acd695d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47862085185",
-      "updatedAt": "2026-12-07T20:46:21.169Z",
+      "updatedAt": "2026-12-07T20:46:26.494Z",
       "commentId": 7493684842,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-177-7768caf7555b-8a219d256d5d",
