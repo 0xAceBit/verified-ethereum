@@ -15,6 +15,23 @@
       "title": "leanVM pcs/whir_induce.rs LCH subspace-polynomial linearity, root vanishing, and split tensor monomial factorization",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2900",
+        "problem": "verified-ethereum",
+        "returned_points": "580",
+        "total_award_budgets": "69800",
+        "total_awarded": "69600",
+        "total_impact_points": "1908",
+        "total_initial_points": "67692",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9572",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-181-378fa0f2b633-d71f09833b50.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47863359215",
-      "updatedAt": "2026-12-07T21:31:48.644Z",
+      "updatedAt": "2026-12-07T21:31:54.216Z",
       "commentId": 7493701242,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-180-4f0bf6a95a8a-4d7c4c977460",
