@@ -28,5 +28,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           ORIGINATING_RUN: ${{ github.event.workflow_run.id }}
         run: |
+          if [ -n "${ORIGINATING_RUN:-}" ]; then
+            RAN_STEPS=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$ORIGINATING_RUN/jobs" \
+              --jq '[.jobs[] | select(.runner_id != null and (.steps | length) > 0)] | length')
+            if [ "${RAN_STEPS:-0}" -eq 0 ]; then
+              echo "Skipping recovery for $ORIGINATING_RUN: job failed before runner allocation (concurrency queue cap), no worker state to recover."
+              exit 0
+            fi
+          fi
           gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/research.yml/dispatches" \
             -f ref=main -f "inputs[recover_run]=${ORIGINATING_RUN:-deployment}"
