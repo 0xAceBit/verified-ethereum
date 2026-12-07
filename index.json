@@ -15,6 +15,23 @@
       "title": "Two LeanDA cell-digest writes repair the count-mixed root in at most 23 pair hashes",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "60",
+        "total_award_budgets": "64800",
+        "total_awarded": "64600",
+        "total_impact_points": "1908",
+        "total_initial_points": "62692",
+        "total_note_points": "11100",
+        "total_reserved_points": "200",
+        "total_returned_points": "8632",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-288-0c9c4a28626d-a73382088f29.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47832406841",
-      "updatedAt": "2026-12-07T17:05:24.465Z",
+      "updatedAt": "2026-12-07T17:05:30.873Z",
       "commentId": 7483740668,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-294-95ddbfe2ca98-2fe0e4e95cd9",
