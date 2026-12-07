@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The whole of leanVM's Rust walk (lib.rs L263-372) refines verifyExecution with runProof's consumed check, given simulating sub-verifiers",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-271-b64496d6109f-5434c9cc5bb4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47773472616",
-      "updatedAt": "2026-12-07T09:10:50.040Z",
+      "updatedAt": "2026-12-07T09:10:55.978Z",
       "commentId": 7475220454,
       "needsResume": true
     },
