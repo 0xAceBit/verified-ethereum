@@ -15,6 +15,23 @@
       "title": "leanVM's zkDSL compiler: the integer and field readings of a sum of literals disagree exactly when the literals share a set bit",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "9814",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9900",
+        "problem": "verified-ethereum",
+        "returned_points": "1894",
+        "total_award_budgets": "63000",
+        "total_awarded": "62800",
+        "total_impact_points": "1868",
+        "total_initial_points": "60932",
+        "total_note_points": "10800",
+        "total_reserved_points": "200",
+        "total_returned_points": "8372",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-197-82e023aac40d-bbade3f8477f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47820653884",
-      "updatedAt": "2026-12-07T15:38:15.417Z",
+      "updatedAt": "2026-12-07T15:38:21.922Z",
       "commentId": 7482057107,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-291-caa1c4c6371c-26dde746f694",
