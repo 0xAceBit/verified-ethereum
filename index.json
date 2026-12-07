@@ -15,13 +15,30 @@
       "title": "EthLib leanSPHINCS conformance audit: ADRS domain separation, 7,740-byte canonicality, and 515-permutation early-exit schedule",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "47300",
+        "total_awarded": "47100",
+        "total_impact_points": "1210",
+        "total_initial_points": "45890",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6370",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-62-173ceaebeff8-f17952c53313.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47717991686",
-      "updatedAt": "2026-12-07T00:37:59.170Z",
+      "updatedAt": "2026-12-07T00:38:04.034Z",
       "commentId": 7459531973,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-47-d4b42c5a35bb-3551879ebe0c",
