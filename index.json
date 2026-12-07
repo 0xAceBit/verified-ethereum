@@ -15,6 +15,23 @@
       "title": "Rust leanXMSS key derivation refines Lean byte for byte, with an exact boundary for tagged-seed input overlap",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2900",
+        "problem": "verified-ethereum",
+        "returned_points": "580",
+        "total_award_budgets": "60600",
+        "total_awarded": "60400",
+        "total_impact_points": "1848",
+        "total_initial_points": "58552",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "8152",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-283-b464aeb66dfc-64ce5291456b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47803245262",
-      "updatedAt": "2026-12-07T13:04:24.835Z",
+      "updatedAt": "2026-12-07T13:04:31.372Z",
       "commentId": 7479531768,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-195-2472bd0118e5-e43695fe1700",
