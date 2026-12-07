@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust K and E = GF(2^128) arithmetic (field.rs): conformance of K::square/inv and E::add/mul/mul_k/square/frobenius/inv modulo clmul",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-225-068c23a72266-233ae3c32be4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47773688193",
-      "updatedAt": "2026-12-07T09:32:56.609Z",
+      "updatedAt": "2026-12-07T09:33:01.998Z",
       "commentId": 7475251777,
       "needsResume": true
     },
