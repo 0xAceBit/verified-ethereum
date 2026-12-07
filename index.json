@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's Rust verifier transcript, run through any program of next_scalar, grind_check and sample calls, refines run's read, grind and sample arms",
       "status": "credited",
-      "points": "480",
+      "points": "520",
       "walletTotalPoints": {
         "impact_points": "552",
         "initial_points": "6827",
@@ -35,15 +35,15 @@
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "40",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-158-1f43c46e5f9c-5e4e17eeda6e",
-        "status": "provisional",
+        "status": "settled",
         "budget": 120,
         "band_points": 40,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "80",
+        "returned_points": "40",
         "allocations": [
           {
             "band": 2,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-158-1f43c46e5f9c-5e4e17eeda6e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47785232821",
-      "updatedAt": "2026-12-07T11:44:17.029Z",
+      "updatedAt": "2026-12-07T11:44:23.045Z",
       "commentId": 7476508052,
       "needsResume": true
     },
