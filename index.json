@@ -15,15 +15,32 @@
       "title": "The leanVM duplex (n,g) state is invariant under normalize: nxtFold composition and normalization stability",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "54500",
+        "total_awarded": "54300",
+        "total_impact_points": "1515",
+        "total_initial_points": "52785",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "7265",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-9-55013d91db6f-5bc3cc45fb1c"
       ],
       "report": "reports/pr-160-61f16f42c196-31ce990e63d2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47748317783",
-      "updatedAt": "2026-12-07T06:52:54.742Z",
+      "updatedAt": "2026-12-07T06:53:00.189Z",
       "commentId": 7473976346,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-261-23f6b9d61447-7fb0b8699068",
