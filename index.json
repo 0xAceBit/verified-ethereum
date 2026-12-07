@@ -15,6 +15,23 @@
       "title": "leanVM DA digest, verifier to guest: the guest's own DA cells are da::digest byte for byte, and the statement pins its hinted challenge",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "86",
+        "initial_points": "9214",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9300",
+        "problem": "verified-ethereum",
+        "returned_points": "1774",
+        "total_award_budgets": "58100",
+        "total_awarded": "57900",
+        "total_impact_points": "1728",
+        "total_initial_points": "56172",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "7772",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-206-9ba5a106ea2c-82624abfe25b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47780694868",
-      "updatedAt": "2026-12-07T10:21:38.559Z",
+      "updatedAt": "2026-12-07T10:21:44.928Z",
       "commentId": 7473475272,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-268-d15a33defea0-1635881e6783",
