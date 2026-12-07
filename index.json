@@ -15,6 +15,23 @@
       "title": "Prove the AVX-512 word routing in leanVM’s batched Keccak",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1660",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1660",
+        "problem": "verified-ethereum",
+        "returned_points": "240",
+        "total_award_budgets": "67200",
+        "total_awarded": "67000",
+        "total_impact_points": "1908",
+        "total_initial_points": "65092",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9052",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-319-34ee761340ec-63625d274f76.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47858996060",
-      "updatedAt": "2026-12-07T19:19:30.483Z",
+      "updatedAt": "2026-12-07T19:19:36.748Z",
       "commentId": 7487602015,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-163-f78c6619e5e4-66302d03ecb4",
