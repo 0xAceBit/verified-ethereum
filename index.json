@@ -15,6 +15,23 @@
       "title": "leanVM's Rust Keccak-f backend (lanes.rs permute, in place and x86) equals the Lean statement's keccakF1600 on every state",
       "status": "credited",
       "points": "800",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "900",
+        "points": "3200",
+        "problem": "verified-ethereum",
+        "returned_points": "460",
+        "total_award_budgets": "69200",
+        "total_awarded": "69000",
+        "total_impact_points": "1908",
+        "total_initial_points": "67092",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9452",
+        "transferable": false
+      },
       "awardBudget": "800",
       "initialPaid": "640",
       "impactReserve": "160",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-146-145c071f3883-a2c312633184.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47863359215",
-      "updatedAt": "2026-12-07T21:12:10.960Z",
+      "updatedAt": "2026-12-07T21:12:17.263Z",
       "commentId": 7495647020,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-179-4b33f4868e46-7473de35de5d",
