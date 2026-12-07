@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Given simulating steps, leanVM's Rust table_sumcheck refines Bus.lean's tableSumcheck; it returns no Ok on a short equality point or constraint-power slice",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-76-ddda5921ede3-2b77fc2d6324"
+      ],
       "report": "reports/pr-190-fbeed7a38ce4-d63eb14bf844.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47769465888",
-      "updatedAt": "2026-12-07T08:25:10.703Z",
+      "updatedAt": "2026-12-07T08:25:15.880Z",
       "commentId": 7474650246,
       "needsResume": true
     },
