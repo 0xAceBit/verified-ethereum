@@ -15,18 +15,38 @@
       "title": "Conditional soundness of leanVM ring_switch (2/|E| - 1/|E|^2) and source-derived stacked-claim count",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "63900",
+        "total_awarded": "63580",
+        "total_impact_points": "1868",
+        "total_initial_points": "61712",
+        "total_note_points": "11100",
+        "total_reserved_points": "320",
+        "total_returned_points": "8372",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-292-650ce8e658e8-e01d522c5902",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-292-650ce8e658e8-e01d522c5902.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47825295537",
-      "updatedAt": "2026-12-07T16:23:49.655Z",
+      "updatedAt": "2026-12-07T16:23:56.775Z",
       "commentId": 7482716023,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-68-72ee3db2624a-cdcdb57f97c6",
