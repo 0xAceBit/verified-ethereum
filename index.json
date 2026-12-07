@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's claim_pool deduplication and three-tier pool layout (claim_pool.rs) preserve key and slot bounds",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-167-4c8e7e248e1f-ef8ae49db74a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47862054418",
-      "updatedAt": "2026-12-07T20:21:39.010Z",
+      "updatedAt": "2026-12-07T20:21:43.152Z",
       "commentId": 7493706106,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-164-443ca38a231f-ab30cfab937b",
