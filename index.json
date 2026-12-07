@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-169-0179756d97f4-376ea7e5326f",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-76-ddda5921ede3-2b77fc2d6324",
+            "points": "20",
+            "reason": "The downstream proof substantively uses pr-76's sponge representation and refinement: its mask lemma is used directly, and its operation refinements support the simulation facts connecting the Rust sponge steps to the specification. This is useful, replaceable infrastructure for the nonce-search result, but the downstream mathematical contribution is primarily the finite-search argument, so the reuse does not warrant a higher band."
+          }
+        ],
+        "reason": "Award one band for the demonstrated infrastructure reuse. The downstream result also describes substantial new finite-search reasoning, but that is not attributable to the earlier artifact. No other listed eligible ID is supported as a meaningful reused contribution. The unallocated reserve returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-76-ddda5921ede3-2b77fc2d6324"
       ],
       "report": "reports/pr-169-0179756d97f4-376ea7e5326f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47810239764",
-      "updatedAt": "2026-12-07T14:42:29.419Z",
+      "updatedAt": "2026-12-07T14:42:36.238Z",
       "commentId": 7480560200,
       "needsResume": true
     },
