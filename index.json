@@ -15,13 +15,30 @@
       "title": "EIP-8288 ↔ leanVM adapter specification: fixed message semantics, an exact codec, and the digest-agreement condition",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "58700",
+        "total_awarded": "58500",
+        "total_impact_points": "1768",
+        "total_initial_points": "56732",
+        "total_note_points": "9600",
+        "total_reserved_points": "200",
+        "total_returned_points": "7852",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-276-cdbdf7f48e89-056beb15e75d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47781993453",
-      "updatedAt": "2026-12-07T11:10:50.171Z",
+      "updatedAt": "2026-12-07T11:10:55.619Z",
       "commentId": 7476463426,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-265-a9be1eda8b24-04cb4885947f",
