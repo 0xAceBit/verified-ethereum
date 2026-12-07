@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-265-a9be1eda8b24-04cb4885947f",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-99-bd357176b6e7-d8b18ba4b2d9",
+            "points": "40",
+            "reason": "The downstream proof applies the earlier certificate's root and path equalities after establishing agreement with the recursive tree. This substantively reuses the specialized flat-array refinement, including row padding, level offsets and the 7+5 sibling ordering, to connect the streaming evaluator to the modeled producer. Replacing it would require re-establishing that refinement, not merely substituting a generic library lemma. This is formalization impact, not discovery credit for known Merkle-tree mathematics."
+          }
+        ],
+        "reason": "Award two bands, totaling 40 points from the existing 60-point reserve. The earlier producer refinement and the later streaming traversal with resource accounting have distinct mathematical content; the supplied proofs do not show artificial splitting, circular attribution or duplicate impact claims. The dependency does not establish the new traversal or its resource bounds, so unusually strong impact warranting band3 is not demonstrated. The remaining 20 points return to the downstream contributor; the upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-99-bd357176b6e7-d8b18ba4b2d9"
       ],
       "report": "reports/pr-265-a9be1eda8b24-04cb4885947f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47780952087",
-      "updatedAt": "2026-12-07T10:36:36.840Z",
+      "updatedAt": "2026-12-07T10:36:43.010Z",
       "commentId": 7472401366,
       "needsResume": true
     },
