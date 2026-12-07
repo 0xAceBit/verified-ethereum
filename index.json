@@ -15,6 +15,23 @@
       "title": "leanVM pcs/tensor_algebra.rs rectangular K tensor E bit-transpose specification, involution, and GF(2) linearity",
       "status": "credited",
       "points": "700",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3600",
+        "problem": "verified-ethereum",
+        "returned_points": "720",
+        "total_award_budgets": "70500",
+        "total_awarded": "70300",
+        "total_impact_points": "1908",
+        "total_initial_points": "68392",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9712",
+        "transferable": false
+      },
       "awardBudget": "700",
       "initialPaid": "560",
       "impactReserve": "140",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-183-2ad9986b14b9-870b6b5844be.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47863441228",
-      "updatedAt": "2026-12-07T21:51:21.378Z",
+      "updatedAt": "2026-12-07T21:51:28.317Z",
       "commentId": 7493700500,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-181-378fa0f2b633-d71f09833b50",
