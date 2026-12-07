@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's push_coord_terms algebraic C2R ring equivalence and non-virtual term tag purity (claim_pool.rs)",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-171-1807c846ae9b-4ab788f38549.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47862085185",
-      "updatedAt": "2026-12-07T20:27:43.259Z",
+      "updatedAt": "2026-12-07T20:27:47.727Z",
       "commentId": 7493677762,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-170-052e87f491c9-aee5e94423c5",
