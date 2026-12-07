@@ -15,6 +15,23 @@
       "title": "leanVM verifier linear_transpose is the adjoint of the Keccak bit view's linear: <w, L(a)> = <L^T w, a> for every input and weight",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "900",
+        "points": "3800",
+        "problem": "verified-ethereum",
+        "returned_points": "580",
+        "total_award_budgets": "71100",
+        "total_awarded": "70900",
+        "total_impact_points": "1908",
+        "total_initial_points": "68992",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "9832",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-148-77dfb378552c-badcf5c85339.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47863441228",
-      "updatedAt": "2026-12-07T22:07:03.671Z",
+      "updatedAt": "2026-12-07T22:07:09.641Z",
       "commentId": 7497095555,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-183-2ad9986b14b9-870b6b5844be",
