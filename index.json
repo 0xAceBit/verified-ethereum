@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM aggregation node.rs child_claim_gap delta codec and daPick zero-digest resolution bounds",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-177-7768caf7555b-8a219d256d5d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47862085185",
-      "updatedAt": "2026-12-07T20:33:31.619Z",
+      "updatedAt": "2026-12-07T20:33:35.602Z",
       "commentId": 7493685993,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-173-704755b3e262-5cdc41719729",
