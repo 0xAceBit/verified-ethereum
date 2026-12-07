@@ -15,6 +15,23 @@
       "title": "leanVM Rust bus Form accumulation preserves the direct weighted fingerprint",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1200",
+        "problem": "verified-ethereum",
+        "returned_points": "180",
+        "total_award_budgets": "54500",
+        "total_awarded": "54240",
+        "total_impact_points": "1475",
+        "total_initial_points": "52765",
+        "total_note_points": "9600",
+        "total_reserved_points": "260",
+        "total_returned_points": "7245",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-262-04df244af5f3-6c58165840eb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47746299335",
-      "updatedAt": "2026-12-07T06:32:28.790Z",
+      "updatedAt": "2026-12-07T06:32:35.573Z",
       "commentId": 7471334072,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-261-23f6b9d61447-360d7a7e69e0",
