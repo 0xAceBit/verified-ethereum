@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust verify_whir level loop refines Whir.lean's whirLevels and verifyWhir, given simulating transcript steps and simulating level tails",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-115-2e37a4993dcc-1d7ba5908b00"
+      ],
       "report": "reports/pr-200-f4755d634222-9c999446a0f6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47748544314",
-      "updatedAt": "2026-12-07T06:55:09.693Z",
+      "updatedAt": "2026-12-07T06:55:14.739Z",
       "commentId": 7471647015,
       "needsResume": true
     },
