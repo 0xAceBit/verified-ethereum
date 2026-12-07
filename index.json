@@ -15,6 +15,23 @@
       "title": "EIP-8141 FRAMEDATALOAD observation equivalence and sharp word-read bounds",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "60",
+        "total_award_budgets": "58700",
+        "total_awarded": "58440",
+        "total_impact_points": "1728",
+        "total_initial_points": "56712",
+        "total_note_points": "9600",
+        "total_reserved_points": "260",
+        "total_returned_points": "7832",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-275-6ec814ff105a-86d44014c641.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47781394070",
-      "updatedAt": "2026-12-07T10:56:09.161Z",
+      "updatedAt": "2026-12-07T10:56:16.083Z",
       "commentId": 7476379572,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-265-a9be1eda8b24-04cb4885947f",
