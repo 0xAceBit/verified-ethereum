@@ -13,15 +13,16 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Research note: exhaustive boundary-state audit of normalize 0 false splice ambiguity and minimal stage barriers",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-261-23f6b9d61447-e9bec59f2524.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47743971832",
-      "updatedAt": "2026-12-07T05:32:58.686Z",
+      "updatedAt": "2026-12-07T05:33:03.092Z",
       "commentId": 7471005088,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-255-c0f70a256276-9606f9b2d44d",
