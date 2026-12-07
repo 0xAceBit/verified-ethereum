@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust verifier transcript, run through any program of next_scalar, grind_check and sample calls, refines run's read, grind and sample arms",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-158-1f43c46e5f9c-5e4e17eeda6e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47782306538",
-      "updatedAt": "2026-12-07T11:17:16.257Z",
+      "updatedAt": "2026-12-07T11:17:23.109Z",
       "commentId": 7476508052,
       "needsResume": true
     },
