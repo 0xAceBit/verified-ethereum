@@ -36,13 +36,13 @@
       "initialPaid": "480",
       "impactReserve": "120",
       "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-271-b64496d6109f-5434c9cc5bb4",
-        "status": "provisional",
+        "status": "settled",
         "budget": 120,
         "band_points": 40,
-        "paid_points": "0",
+        "paid_points": "120",
         "returned_points": "0",
         "allocations": [
           {
@@ -66,7 +66,7 @@
       ],
       "report": "reports/pr-271-b64496d6109f-5434c9cc5bb4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47773688193",
-      "updatedAt": "2026-12-07T09:38:55.999Z",
+      "updatedAt": "2026-12-07T09:39:02.884Z",
       "commentId": 7475220454,
       "needsResume": true
     },
