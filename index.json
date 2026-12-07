@@ -15,6 +15,23 @@
       "title": "Prove leanVM's grouped Rust bytecode evaluation equals the pinned flat multilinear evaluator",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "120",
+        "total_award_budgets": "66000",
+        "total_awarded": "65800",
+        "total_impact_points": "1908",
+        "total_initial_points": "63892",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "8812",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-228-4ddef9032c4f-e06ee16d3c01.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47854646644",
-      "updatedAt": "2026-12-07T18:27:50.699Z",
+      "updatedAt": "2026-12-07T18:27:57.610Z",
       "commentId": 7461733646,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-302-4bf69bbff3ce-13f99d28ef86",
