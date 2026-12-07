@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The leanVM duplex (n,g) state is invariant under normalize: nxtFold composition and normalization stability",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-160-61f16f42c196-31ce990e63d2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47748317783",
-      "updatedAt": "2026-12-07T06:47:07.908Z",
+      "updatedAt": "2026-12-07T06:47:13.323Z",
       "commentId": 7473976346,
       "needsResume": true
     },
