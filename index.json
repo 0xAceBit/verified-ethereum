@@ -15,6 +15,23 @@
       "title": "leanVM's Rust deferred bytecode sumcheck (crates/aggregation deferred.rs) refines multilinear MLE evaluation across live-row splits and two-phase handoff",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2300",
+        "problem": "verified-ethereum",
+        "returned_points": "460",
+        "total_award_budgets": "66600",
+        "total_awarded": "66400",
+        "total_impact_points": "1908",
+        "total_initial_points": "64492",
+        "total_note_points": "11400",
+        "total_reserved_points": "200",
+        "total_returned_points": "8932",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-163-f78c6619e5e4-66302d03ecb4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47858176808",
-      "updatedAt": "2026-12-07T19:01:45.317Z",
+      "updatedAt": "2026-12-07T19:01:53.446Z",
       "commentId": 7491942092,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-215-9a0ada8c5e49-b238a9813cc5",
