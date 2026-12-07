@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Prove leanVM’s six-bit fixed-scalar table computes the binary tower-field product",
       "status": "credited",
-      "points": "640",
+      "points": "694",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1540",
@@ -35,15 +35,15 @@
       "awardBudget": "800",
       "initialPaid": "640",
       "impactReserve": "160",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "54",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-97-571fa90e819c-7ee78585314e",
-        "status": "provisional",
+        "status": "settled",
         "budget": 160,
         "band_points": 53,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "106",
+        "returned_points": "54",
         "allocations": [
           {
             "band": 2,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-97-571fa90e819c-7ee78585314e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47718001347",
-      "updatedAt": "2026-12-07T01:06:13.063Z",
+      "updatedAt": "2026-12-07T01:06:19.139Z",
       "commentId": 7448248128,
       "needsResume": true
     },
