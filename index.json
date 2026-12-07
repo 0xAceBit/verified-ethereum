@@ -15,6 +15,23 @@
       "title": "LeanVM WHIR query weights refine a folded novel-basis table",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "800",
+        "problem": "verified-ethereum",
+        "returned_points": "100",
+        "total_award_budgets": "49500",
+        "total_awarded": "49300",
+        "total_impact_points": "1316",
+        "total_initial_points": "47984",
+        "total_note_points": "8400",
+        "total_reserved_points": "200",
+        "total_returned_points": "6704",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-156-147e0a87201c-0d4e116d98b6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47718014557",
-      "updatedAt": "2026-12-07T01:53:10.590Z",
+      "updatedAt": "2026-12-07T01:53:16.660Z",
       "commentId": 7460465305,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-155-9bc5372887a6-db0ddcadaf5a",
