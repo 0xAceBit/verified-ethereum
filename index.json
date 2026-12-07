@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Kernel-checked non-malleability of the pinned leanVM proof wire reader",
       "status": "credited",
-      "points": "480",
+      "points": "560",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "880",
@@ -35,15 +35,15 @@
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "80",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-68-72ee3db2624a-cdcdb57f97c6",
-        "status": "provisional",
+        "status": "settled",
         "budget": 120,
         "band_points": 40,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "40",
+        "returned_points": "80",
         "allocations": [
           {
             "band": 1,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-68-72ee3db2624a-cdcdb57f97c6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47825295537",
-      "updatedAt": "2026-12-07T16:26:04.287Z",
+      "updatedAt": "2026-12-07T16:26:10.811Z",
       "commentId": 7482570485,
       "needsResume": true
     },
