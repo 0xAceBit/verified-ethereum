@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust digit_hints packs each WOTS+C digit group to its little-endian base-CHAIN_LEN value; a group is fixed only with its length",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-123-5b8cd346d10d-2b908c778494.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47718004679",
-      "updatedAt": "2026-12-07T01:08:44.738Z",
+      "updatedAt": "2026-12-07T01:08:48.479Z",
       "commentId": 7455796538,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-97-571fa90e819c-7ee78585314e",
