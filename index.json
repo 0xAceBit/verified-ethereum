@@ -17,19 +17,19 @@
       "points": "600",
       "walletTotalPoints": {
         "impact_points": "512",
-        "initial_points": "6227",
+        "initial_points": "6347",
         "mode": "contribution points on this Intelligent Contract",
         "note_points": "0",
-        "points": "6739",
+        "points": "6859",
         "problem": "verified-ethereum",
-        "returned_points": "867",
+        "returned_points": "987",
         "total_award_budgets": "55600",
-        "total_awarded": "55280",
+        "total_awarded": "55400",
         "total_impact_points": "1548",
-        "total_initial_points": "53732",
+        "total_initial_points": "53852",
         "total_note_points": "9600",
-        "total_reserved_points": "320",
-        "total_returned_points": "7332",
+        "total_reserved_points": "200",
+        "total_returned_points": "7452",
         "transferable": false
       },
       "awardBudget": "600",
@@ -52,9 +52,9 @@
       ],
       "report": "reports/pr-190-fbeed7a38ce4-d63eb14bf844.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47769553035",
-      "updatedAt": "2026-12-07T08:42:19.128Z",
+      "updatedAt": "2026-12-07T08:42:25.491Z",
       "commentId": 7474650246,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-160-3c07b9a8b778-ceebbe5a5e67",
