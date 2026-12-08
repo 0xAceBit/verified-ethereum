@@ -501,7 +501,7 @@ Written research notes (`research/notes/<slug>.md`, capped at 300 points, `verif
 ### Toolchain & Policy Pins (`Policy v7` · `ResearchV6`)
 
 - **Track policy**: `.open-math/open-policy.json` (version `7`, SHA-256 `897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698`)
-- **Protocol commit**: `2c5757d56679c854ff560777f010df28d1065246` (`ResearchV6` with paged `ResearchV5` inheritance)
+- **Protocol commit**: `bbc8ea8ac7a7b9c856eaedb01a9b18baa63c4c0a` (`ResearchV6` with paged `ResearchV5` inheritance)
 - **Lean toolchain**: `lean4:4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
 - **Mathlib**: `leanprover-community/mathlib4` @ `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`
 - **Reviewed `Policy v7` upstream libraries (`8`)**:
