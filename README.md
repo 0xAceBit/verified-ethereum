@@ -647,3 +647,7 @@ With the 8-library `Policy v7` verifier image live on `verified-ethereum`, exten
 
 - **WHIR / multilinear PCS & sumcheck soundness**: Mechanized soundness reductions and parameter-tightness theorems over concrete binary-field arithmetic ($\mathrm{GF}(2^{64})$ / $\mathrm{GF}(2^{128})$) rather than lane-only carriers.
 - **End-to-end guest execution & multi-level recursion**: Instantiating `LeanVM.Node.NodeRelation`, `Aggregation.Scheme` correctness/unforgeability, and compositional recursion soundness across aggregation trees directly against `EthLib@7e6e4b9152` and `LeanVM@b813e679`.
+
+## License
+
+New contributions submitted on or after `requireLicense: true` are prospectively licensed under **`CC0-1.0 OR MIT OR Apache-2.0`** (set `"license": "CC0-1.0 OR MIT OR Apache-2.0"` in `attribution`, populated automatically by `pnp init` / `pnp ratchet-init`, and `SPDX-License-Identifier: CC0-1.0 OR MIT OR Apache-2.0` in source files — see [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`LICENSE`](LICENSE)). Historical pre-cutoff submissions retain their prior license unless authors explicitly opt in; identify any third-party material and retain its attribution.
