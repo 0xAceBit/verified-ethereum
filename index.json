@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-410-c05edbc1daa2-56a3a501880d",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-360-a95619be3b00-3e69b422304c",
+            "points": "20",
+            "reason_excerpt": "The downstream proof applies run_verifierProgram_wire_partition_and_openings to the recovered successful unrelocated run and extracts its .2.2 conclusion to establish localAuthentication for the local suffix. This supplies the entire authentication component, avoiding a new whole-program opening-authentication argument rather than merely providing notation or routine infrastructure. The relocation commutation proof remains separate new work. This supports substantive reuse, but the narrow transport of an existing conclusion does not demonstrate band3 impact.",
+            "reason_hash": "61f7cba4daf9b7a3f21a8f90f36059a3eee1506b4659a996ada593179297b9f5"
+          }
+        ],
+        "reason": "Award two bands, transferring 20 points from the existing 30-point reserve; return the remaining 10 points to the downstream contributor without changing the upfront payout. The exact theorem application demonstrates meaningful reuse beyond citation or import. The evidence shows no circular attribution, duplicate allocation, or artificial splitting. Credit is for the reused formal authentication result, not discovery of known Merkle mathematics."
+      },
       "dependencies": [
         "pr-360-a95619be3b00-3e69b422304c"
       ],
       "report": "reports/pr-410-c05edbc1daa2-56a3a501880d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48146785473",
-      "updatedAt": "2026-12-08T20:07:40.754Z",
+      "updatedAt": "2026-12-08T20:07:47.651Z",
       "commentId": 7529212788,
       "needsResume": true
     },
