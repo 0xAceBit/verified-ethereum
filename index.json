@@ -15,6 +15,23 @@
       "title": "leanVM WHIR affine row folding is a tensor inner product, and the Annex D novel-basis evaluation splits off the high lane in characteristic two",
       "status": "credited",
       "points": "4000",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "13000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13000",
+        "problem": "verified-ethereum",
+        "returned_points": "4640",
+        "total_award_budgets": "96575",
+        "total_awarded": "96375",
+        "total_impact_points": "2105",
+        "total_initial_points": "94270",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "17450",
+        "transferable": false
+      },
       "awardBudget": "4000",
       "initialPaid": "2500",
       "impactReserve": "1500",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-388-b8448bb62675-93672c05f6ad.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48081055585",
-      "updatedAt": "2026-12-08T14:41:57.512Z",
+      "updatedAt": "2026-12-08T14:42:04.351Z",
       "commentId": 7519980881,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-387-94ce8598e699-98f305a8be33",
