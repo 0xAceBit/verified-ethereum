@@ -15,6 +15,23 @@
       "title": "Milestone ve-leanpcs-ood-multilinear-consistency: leanPCS GF(2^128) multilinear extension Lagrange kernel, hypercube uniqueness and OOD eqEval symmetry",
       "status": "credited",
       "points": "2825",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "15825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15825",
+        "problem": "verified-ethereum",
+        "returned_points": "5705",
+        "total_award_budgets": "99550",
+        "total_awarded": "99350",
+        "total_impact_points": "2105",
+        "total_initial_points": "97245",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "18545",
+        "transferable": false
+      },
       "awardBudget": "2825",
       "initialPaid": "1760",
       "impactReserve": "1065",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-391-ff0054499c57-824cd2aa2acf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48087189480",
-      "updatedAt": "2026-12-08T15:30:07.027Z",
+      "updatedAt": "2026-12-08T15:30:14.883Z",
       "commentId": 7521373638,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-390-69976346c781-14c976395449",
