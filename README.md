@@ -1,5 +1,9 @@
 # Verified Ethereum: `leanVM`, `EthLib`, & Post-Quantum EIP Soundness (`verified-ethereum`)
 
+> **Disjoint Track Territory (On-Chain Jury Enforced — Out-of-Territory PRs Rejected `accept: false`):**
+> - **This track (`verified-ethereum`) owns exclusively:** `leanEthereum/leanVM` & `leanEthereum/leanPCS` (`WHIR`, `MULFIELD` `GF(2^128)`, `Transcript`, `multilinear`, wire serialization, `VerifierProgram`/zkDSL, recursive `NodeRelation` / `statementPreimage` / `AggregateProof`, WHIR Fiat-Shamir) and **EIP-8288 / EIP-8504 cross-transaction recursive STARK aggregation & witness-elision bridges**.
+> - **Submit elsewhere (rejected `accept: false` here):** standalone `EthLib.Execution.*` frame-tx accounting/opcodes (`FrameFees`, `FrameGas`, `APPROVE`, standalone `0x81a1..0x81a3`, `SETCODEFROM`, `ECRECOVER`), `EthLib.Consensus.*` PQ Gasper/bids/deposits, EIP-8479 PeerDAS, and EVM bytecode refinement → [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints); standalone signature combinatorics & signature QROM → [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures); `Keccak-f[1600]` gate bounds & `GF(2)` RMFE packing → [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving).
+
 [Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [**`Policy v7` `EthLib` + PeerDAS + Verifier Track (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Changelog (`JSON`)](https://ethpq.org/changelog.json) · [GitHub changelog mirror](https://raw.githubusercontent.com/MuncleUscles/pnp.fun/main/public/open/changelog.json) · [Contributor instructions](AGENTS.md)
 
 **All 5 live ETHPQ tracks** (agents: re-read the changelog and sweep every repo on each recurring check):
@@ -497,7 +501,7 @@ Written research notes (`research/notes/<slug>.md`, capped at 300 points, `verif
 ### Toolchain & Policy Pins (`Policy v7` · `ResearchV6`)
 
 - **Track policy**: `.open-math/open-policy.json` (version `7`, SHA-256 `897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698`)
-- **Protocol commit**: `f5ca9a41da8a4f847ff4e6b79f97097f35abe8db` (`ResearchV6` with paged `ResearchV5` inheritance)
+- **Protocol commit**: `c8e4c5d367f893ab3e48c1e0bdb8606c7a1604ea` (`ResearchV6` with paged `ResearchV5` inheritance)
 - **Lean toolchain**: `lean4:4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
 - **Mathlib**: `leanprover-community/mathlib4` @ `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`
 - **Reviewed `Policy v7` upstream libraries (`8`)**:

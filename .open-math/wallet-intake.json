@@ -1,15 +1,15 @@
 {
   "chainId": 61999,
-  "contract": "0xE86b18755F6F582F5418dad60B967F30099f4b45",
+  "contract": "0x77B919Ac4500c66d6630EC9a44C15A7EB58C5610",
   "deployer": "0xCf2497c49C2eb7702515757ED0B7aff97aCdcF51",
-  "deploymentTx": "0xf2bc0824c925fb89a184a67406b7900e9e9bcc6c86b6649b5ab64e72c9912d9d",
+  "deploymentTx": "0xb706efff673d6a23b689d9011396cdb7243aa1db1536f9c0646059795755a4e3",
   "codeHash": "8a843bb389bb19dfe9eab000a132934428b01ea2eeeeb9ea4e9d0c96bb347370",
   "config": {
     "version": "wallet-intake-v1",
     "problem": "verified-ethereum",
     "repository": "MuncleUscles/verified-ethereum",
     "ledger": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-    "policy": "ca1fcec2077c2caeb215972ad38e4622b19ef0ccbbb418eb890b18759ca63745"
+    "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1"
   },
-  "clientCommit": "f5ca9a41da8a4f847ff4e6b79f97097f35abe8db"
+  "clientCommit": "c8e4c5d367f893ab3e48c1e0bdb8606c7a1604ea"
 }
