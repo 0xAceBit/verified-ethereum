@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-407-ed69485976d0-46d0b89e086f",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-17-05e2b648fc4d-e4b0eb1322ed",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof applies digest_binds at child-decoding boundaries to transfer DA-digest inheritance and again at the root. It also converts NodeTree to the earlier Aggregated model and applies the earlier signature-binding results. These uses supply mathematical conclusions needed for the combined root theorem, not merely definitions or imports. Replacing them would require rebuilding statement-digest binding and recursive signature conformance. The DA provenance induction and DA-claim uniqueness remain downstream contributions; the evidenc",
+            "reason_hash": "70408dab9e2d4f904beeab5878944f3ad311ddaee0088dd35b4f14a0934b3d5a"
+          }
+        ],
+        "reason": "Award two bands, totaling 20 points from the existing 30-point reserve. The concrete proof uses support a single substantive dependency award, with no demonstrated circular attribution or artificial splitting. Repeated applications are not counted as separate awards, and reused signature conclusions are not treated as new downstream discoveries. The remaining 10 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-17-05e2b648fc4d-e4b0eb1322ed"
       ],
       "report": "reports/pr-407-ed69485976d0-46d0b89e086f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48133313764",
-      "updatedAt": "2026-12-08T19:08:11.794Z",
+      "updatedAt": "2026-12-08T19:08:18.647Z",
       "commentId": 7527418014,
       "needsResume": true
     },
