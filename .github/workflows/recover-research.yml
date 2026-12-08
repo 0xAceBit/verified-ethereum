@@ -36,5 +36,13 @@ jobs:
               exit 0
             fi
           fi
+          ALREADY_PENDING=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/research.yml/runs?status=pending&per_page=100" \
+            --jq '[.workflow_runs[] | select(.event == "schedule" or (.event == "workflow_dispatch" and .display_title == "Automatic research recovery"))] | length')
+          ALREADY_QUEUED=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/research.yml/runs?status=queued&per_page=100" \
+            --jq '[.workflow_runs[] | select(.event == "schedule" or (.event == "workflow_dispatch" and .display_title == "Automatic research recovery"))] | length')
+          if [ "$(( ${ALREADY_PENDING:-0} + ${ALREADY_QUEUED:-0} ))" -gt 0 ]; then
+            echo "Skipping duplicate recovery dispatch: an unpinned recovery or schedule sweep is already pending in research.yml."
+            exit 0
+          fi
           gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/research.yml/dispatches" \
             -f ref=main -f "inputs[recover_run]=${ORIGINATING_RUN:-deployment}"
