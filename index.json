@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-370-f08c59128885-5f0eee6e2990",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 370,
+      "head": "f08c591288859fe55d9762f81c54054312bffd49",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698",
+      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM Rust transcript API (next_scalar, sample, grind_check, commitment read, merkle, new, finish) simulates the imported run on all five constructors",
+      "status": "credited",
+      "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "2713",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2793",
+        "problem": "verified-ethereum",
+        "returned_points": "193",
+        "total_award_budgets": "88575",
+        "total_awarded": "88310",
+        "total_impact_points": "2063",
+        "total_initial_points": "86247",
+        "total_note_points": "11700",
+        "total_reserved_points": "265",
+        "total_returned_points": "14827",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-370-f08c59128885-5f0eee6e2990",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-366-aa3ce3f8c5df-9ba12275c7f5",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream merkle implementation delegates opening verification to Mk.merkle, and the query-case proof applies Mk.result to replace that Rust-model computation with imported openWith. This establishes the opening-verification component needed to simulate query dispatch, returned rows and opening logs, rather than merely citing or importing an earlier theorem. Replacing it would require reproving the opening algorithm's conformance. The bounded dependency excerpt supports precisely this equality. The opening algorithm and the downstream trans",
+            "reason_hash": "34421e72fba4207a19358f793e182a0821c006b3548a57a5dd3a750dd17f2215"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve. The demonstrated query-case dependency warrants band2, but does not establish unusually strong impact warranting band3. No separate award is made for the auxiliary byte-conversion lemma or duplicated sponge facts. The remaining 23 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
+      "dependencies": [
+        "pr-366-aa3ce3f8c5df-9ba12275c7f5"
+      ],
+      "report": "reports/pr-370-f08c59128885-5f0eee6e2990.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48015787203",
+      "updatedAt": "2026-12-08T10:16:31.551Z",
+      "commentId": 7510300970,
+      "needsResume": true
+    },
+    {
       "id": "pr-221-46660ec0de71-763e723d24fc",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -79,70 +143,6 @@
       "updatedAt": "2026-12-08T10:07:31.429Z",
       "commentId": 7513135898,
       "needsResume": false
-    },
-    {
-      "id": "pr-370-f08c59128885-5f0eee6e2990",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 370,
-      "head": "f08c591288859fe55d9762f81c54054312bffd49",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698",
-      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM Rust transcript API (next_scalar, sample, grind_check, commitment read, merkle, new, finish) simulates the imported run on all five constructors",
-      "status": "credited",
-      "points": "260",
-      "walletTotalPoints": {
-        "impact_points": "80",
-        "initial_points": "2713",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2793",
-        "problem": "verified-ethereum",
-        "returned_points": "193",
-        "total_award_budgets": "88575",
-        "total_awarded": "88310",
-        "total_impact_points": "2063",
-        "total_initial_points": "86247",
-        "total_note_points": "11700",
-        "total_reserved_points": "265",
-        "total_returned_points": "14827",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-370-f08c59128885-5f0eee6e2990",
-        "status": "provisional",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-366-aa3ce3f8c5df-9ba12275c7f5",
-            "points": "42",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream merkle implementation delegates opening verification to Mk.merkle, and the query-case proof applies Mk.result to replace that Rust-model computation with imported openWith. This establishes the opening-verification component needed to simulate query dispatch, returned rows and opening logs, rather than merely citing or importing an earlier theorem. Replacing it would require reproving the opening algorithm's conformance. The bounded dependency excerpt supports precisely this equality. The opening algorithm and the downstream trans",
-            "reason_hash": "34421e72fba4207a19358f793e182a0821c006b3548a57a5dd3a750dd17f2215"
-          }
-        ],
-        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve. The demonstrated query-case dependency warrants band2, but does not establish unusually strong impact warranting band3. No separate award is made for the auxiliary byte-conversion lemma or duplicated sponge facts. The remaining 23 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
-      },
-      "dependencies": [
-        "pr-366-aa3ce3f8c5df-9ba12275c7f5"
-      ],
-      "report": "reports/pr-370-f08c59128885-5f0eee6e2990.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48015646724",
-      "updatedAt": "2026-12-08T09:59:12.390Z",
-      "commentId": 7510300970,
-      "needsResume": true
     },
     {
       "id": "pr-205-634f28ee8f4d-e8ae44f2c5f7",
