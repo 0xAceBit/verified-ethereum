@@ -15,13 +15,30 @@
       "title": "Exact preimage counts for a 128-bit leanVM WHIR query chunk",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "verified-ethereum",
+        "returned_points": "120",
+        "total_award_budgets": "96725",
+        "total_awarded": "96525",
+        "total_impact_points": "2105",
+        "total_initial_points": "94420",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "17480",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-390-69976346c781-14c976395449.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48087189480",
-      "updatedAt": "2026-12-08T15:20:27.642Z",
+      "updatedAt": "2026-12-08T15:20:34.659Z",
       "commentId": 7521011488,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-389-d5bd23743d0a-5e5784f978ee",
