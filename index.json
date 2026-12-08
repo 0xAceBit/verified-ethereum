@@ -15,6 +15,23 @@
       "title": "Compose EthLib proof-frame execution with leanSPHINCS verification and its exact Keccak permutation count",
       "status": "credited",
       "points": "2850",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4050",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4050",
+        "problem": "verified-ethereum",
+        "returned_points": "1190",
+        "total_award_budgets": "78150",
+        "total_awarded": "77950",
+        "total_impact_points": "1908",
+        "total_initial_points": "76042",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "12062",
+        "transferable": false
+      },
       "awardBudget": "2850",
       "initialPaid": "1840",
       "impactReserve": "1010",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-352-54d9890bd179-d38150a94603.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47965160885",
-      "updatedAt": "2026-12-08T02:26:20.786Z",
+      "updatedAt": "2026-12-08T02:26:25.612Z",
       "commentId": 7502814590,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-339-2804bc22c357-bfd9f89dadb8",
