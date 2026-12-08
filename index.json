@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust sumcheck, sample_queries, read_ood and ring_switch simulate the imported sumcheck, sampleQueries, readOod and ringSwitch under run",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-409-5bee9ce2526d-91e67837619a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48139728757",
-      "updatedAt": "2026-12-08T19:29:01.141Z",
+      "updatedAt": "2026-12-08T19:29:08.399Z",
       "commentId": 7528198502,
       "needsResume": true
     },
