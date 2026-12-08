@@ -15,6 +15,23 @@
       "title": "leanVM's verify_bus_balance side loop (bus.rs L221-246), hand-transcribed, returns the forms and totals of a copy of accumulateSide, given in-range indices",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "652",
+        "initial_points": "7772",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8424",
+        "problem": "verified-ethereum",
+        "returned_points": "1192",
+        "total_award_budgets": "87300",
+        "total_awarded": "87100",
+        "total_impact_points": "2001",
+        "total_initial_points": "85099",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14699",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-296-9b55a0987ad3-13f8cbd1c78f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48012485404",
-      "updatedAt": "2026-12-08T09:05:19.580Z",
+      "updatedAt": "2026-12-08T09:05:26.380Z",
       "commentId": 7511407525,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-368-41a1ba35196a-8bb8befa3063",
