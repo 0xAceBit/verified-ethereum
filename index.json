@@ -15,13 +15,30 @@
       "title": "Exact Keccak-256 work of leanVM VRF proofs, the unique optimal cache level, and the depth-9 threshold for 3√R",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3200",
+        "problem": "verified-ethereum",
+        "returned_points": "640",
+        "total_award_budgets": "75300",
+        "total_awarded": "75100",
+        "total_impact_points": "1908",
+        "total_initial_points": "73192",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "11052",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-339-2804bc22c357-bfd9f89dadb8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47965160885",
-      "updatedAt": "2026-12-08T02:17:24.684Z",
+      "updatedAt": "2026-12-08T02:17:31.741Z",
       "commentId": 7502327362,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-350-f2cfd3f2909f-3369403ea372",
