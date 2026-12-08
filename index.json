@@ -15,6 +15,23 @@
       "title": "Ordered and lossless table-column claim enumeration in leanVM",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4825",
+        "problem": "verified-ethereum",
+        "returned_points": "1345",
+        "total_award_budgets": "99700",
+        "total_awarded": "99500",
+        "total_impact_points": "2105",
+        "total_initial_points": "97395",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "18575",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-394-da7176f68ba4-c09c2bc07239.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48098383692",
-      "updatedAt": "2026-12-08T16:05:50.312Z",
+      "updatedAt": "2026-12-08T16:05:55.962Z",
       "commentId": 7522417024,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-391-ff0054499c57-824cd2aa2acf",
