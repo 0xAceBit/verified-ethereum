@@ -15,6 +15,23 @@
       "title": "leanVM's zkDSL optimizer compact renumbers a frame soundly: kept cells stay put, named cells never merge, and runs stay consecutive",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "117",
+        "initial_points": "9964",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "10081",
+        "problem": "verified-ethereum",
+        "returned_points": "1924",
+        "total_award_budgets": "89725",
+        "total_awarded": "89525",
+        "total_impact_points": "2105",
+        "total_initial_points": "87420",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "15080",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-231-329154a82797-39380b40a47f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48021514461",
-      "updatedAt": "2026-12-08T11:13:55.584Z",
+      "updatedAt": "2026-12-08T11:14:01.670Z",
       "commentId": 7514563695,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-246-a351eed0c4ee-f7dc7a7361fd",
