@@ -15,6 +15,23 @@
       "title": "EIP-8052 FALCON_CORE rejects squared norm 34034726, which Falcon accepts; EIP-8051's 32-byte tr and 20512-byte key cannot hold FIPS 204's 64-byte tr",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1150",
+        "problem": "verified-ethereum",
+        "returned_points": "230",
+        "total_award_budgets": "84875",
+        "total_awarded": "84675",
+        "total_impact_points": "1908",
+        "total_initial_points": "82767",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14307",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-285-f82d9f2692e6-2043e775ee13.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47985069016",
-      "updatedAt": "2026-12-08T04:45:52.433Z",
+      "updatedAt": "2026-12-08T04:45:58.171Z",
       "commentId": 7505689121,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-272-866f6863f5b0-9e8d15526f94",
