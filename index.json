@@ -15,6 +15,23 @@
       "title": "leanVM multilinear.rs: exact UInt64 log2_ceil/log2_strict, lem:suffix padding_weight, Horner poly_eval, and Placement eq_eval refinement",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "verified-ethereum",
+        "returned_points": "65",
+        "total_award_budgets": "87150",
+        "total_awarded": "86950",
+        "total_impact_points": "2001",
+        "total_initial_points": "84949",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14669",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-345-0f1d3f4be1e6-2833c58e712f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48006448495",
-      "updatedAt": "2026-12-08T08:18:54.663Z",
+      "updatedAt": "2026-12-08T08:19:02.436Z",
       "commentId": 7508895781,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-363-673d7a26d2d2-df4fcac8331d",
