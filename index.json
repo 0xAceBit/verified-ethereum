@@ -15,6 +15,23 @@
       "title": "Prove least-hit semantics of leanVM’s batched first_nonce search",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1810",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1810",
+        "problem": "verified-ethereum",
+        "returned_points": "270",
+        "total_award_budgets": "85025",
+        "total_awarded": "84825",
+        "total_impact_points": "1908",
+        "total_initial_points": "82917",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14337",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-342-844e7c2d2b5b-7b48e7f2f17e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47985069016",
-      "updatedAt": "2026-12-08T04:54:47.653Z",
+      "updatedAt": "2026-12-08T04:54:52.870Z",
       "commentId": 7505900369,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-285-f82d9f2692e6-2043e775ee13",
