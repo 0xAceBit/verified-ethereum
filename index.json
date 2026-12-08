@@ -15,6 +15,23 @@
       "title": "EIP-8298 SETCODEFROM: a step that pushes 1, once writePendingCode runs, retires the account as an EIP-3607 sender and as an EIP-7702 authority",
       "status": "credited",
       "points": "3400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5825",
+        "problem": "verified-ethereum",
+        "returned_points": "2105",
+        "total_award_budgets": "81550",
+        "total_awarded": "81350",
+        "total_impact_points": "1908",
+        "total_initial_points": "79442",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "13242",
+        "transferable": false
+      },
       "awardBudget": "3400",
       "initialPaid": "2220",
       "impactReserve": "1180",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-353-9325c41e77f6-6946cfd82ccf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47966273554",
-      "updatedAt": "2026-12-08T02:46:32.678Z",
+      "updatedAt": "2026-12-08T02:46:37.998Z",
       "commentId": 7502704526,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-347-13d7c2ebc184-7ceeb71f0686",
