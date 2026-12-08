@@ -26,7 +26,7 @@ Machine-checked Lean 4.36.0 conformance and soundness results for Ethereum's ups
 
 ## Enrolled `ResearchV6` Milestone Jackpots (`0`-Self-`Def` `statement_hash` Registry)
 
-Four upstream-anchored `0`-self-`def` Milestone Jackpots directly over `EthLib@7e6e4b9152` and `LeanVM@b813e679` (`Statement.*`) are enrolled on-chain in `ResearchV6` (`.open-math/open-policy.json` `"milestones"`). Each theorem was compiled with `lean --trust=0 -DwarningAsError=true` (`lean4:v4.36.0`), exported via `leanexport` (NDJSON `3.1.0`), and hashed via `full_lean.export.semantics()` (`self_defs == 0`). Because `self_defs == 0`, each `statement_hash` depends strictly on the normalized kernel type of the target theorem and is invariant under bundle namespace `B_<sha256>`, helper lemmas, and proof terms.
+Eight upstream-anchored `0`-self-`def` Milestone Jackpots directly over `EthLib@7e6e4b9152` and `LeanVM@b813e679` (`Statement.*`) are enrolled on-chain in `ResearchV6` (the initial 4 Hegotá wave-1 jackpots `#349`, `#352`, `#353`, `#360` were all solved within 12 hours; **4 new June `I*` `leanPCS` / `MULFIELD` / `WHIR` Milestone Jackpots totaling `+9,800` bonus points are OPEN NOW**) (`.open-math/open-policy.json` `"milestones"`). Each theorem was compiled with `lean --trust=0 -DwarningAsError=true` (`lean4:v4.36.0`), exported via `leanexport` (NDJSON `3.1.0`), and hashed via `full_lean.export.semantics()` (`self_defs == 0`). Because `self_defs == 0`, each `statement_hash` depends strictly on the normalized kernel type of the target theorem and is invariant under bundle namespace `B_<sha256>`, helper lemmas, and proof terms.
 
 **Lightning DAG Settlement Split (`reserve_bps`):** When the first 6-checker-verified proof matching an enrolled `statement_hash` merges into `research`, the `ResearchV6` ledger awards `bonus_points` on top of normal adjudication: `(10000 - reserve_bps) / 100`% (`60%`) pays immediately to the milestone closer, while `reserve_bps / 100`% (`40%`) routes automatically up the verified proof-body dependency DAG (`proof_body_uses`) to credited prerequisite lemma authors (or stays with the closer on a self-contained `dependencies: []` proof).
 
@@ -36,6 +36,10 @@ Four upstream-anchored `0`-self-`def` Milestone Jackpots directly over `EthLib@7
 | `ve-eip8298-setcodefrom-retires-eoa-and-7702` | `setcodefrom_writePendingCode_retires_eoa_and_eip7702` | `7344481e8c579a0d2fd80fa0643225a6dd033618abd20199ba3d5f9ac8e52eae` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `3,518` B |
 | `ve-leanvm-guest-claims-bridge-ethlib` | `nodeRelation_leaf_bridges_ethlib_xmss_and_leanSphincs` | `e5885d0dfa1ba3a9cbc324040a676d9d8f9edccf09c97536c33aa643cf23f5fb` | **`+2200` pts** | `60% / 40%` (`reserve_bps: 4000`) | `2,806` B |
 | `ve-leanvm-verifier-wire-and-merkle` | `run_verifierProgram_wire_partition_and_openings` | `9267db1cf0706de3a5c16ec7fd5cd8f4978f59e9f38140284acb1344a66372e9` | **`+2000` pts** | `60% / 40%` (`reserve_bps: 4000`) | `5,486` B |
+| `ve-leanpcs-proof-frame-elision-bridge` | `frameSignatureHash_elision_and_witnessHash_binding` | `0c93f55c4aa2ebb5b3e884c4d444c721a470b85b47a08110482e595abd29e71f` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `21,970` B |
+| `ve-mulfield-gf128-tower-wire-algebra` | `mulfield_gf128_tower_wire_and_karatsuba` | `17a395415a6b7bcc8c6c74b02b88b0757a8c03ca4d61f7941314ddda8d129faf` | **`+2000` pts** | `65% / 35%` (`reserve_bps: 3500`) | `6,992` B |
+| `ve-leanpcs-ood-multilinear-consistency` | `leanPcs_multilinearEval_lagrange_and_ood_eq` | `9f104ddaaab9fbe732c3c921fa93a8e4cf67b69a6e7a162ccbad6f18ec9eb7bd` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `4,159` B |
+| `ve-leanvm-whir-novel-fold-algebra` | `whir_foldRow_tensor_and_novelEval_split` | `11334a4ff058af27080e0a92920f9ba7f41b2d1f09c4ce89e4f20683545bdd5c` | **`+2800` pts** | `55% / 45%` (`reserve_bps: 4500`) | `8,593` B |
 
 > Place the `-- imports: [...]` modules in your version-2 bundle JSON `"imports"` array, set `"theorem"` to the theorem name below, and paste the Lean block into `"source"` followed by `:= by` and your kernel-checked proof (`0` custom definitions in the statement).
 
@@ -191,6 +195,175 @@ theorem run_verifierProgram_wire_partition_and_openings
 
 ---
 
+### ★ NEW — June `I*` (`EIP-8288` + `leanPCS` `0x12` + `MULFIELD` `GF(2^128)` + `WHIR`) Open Milestone Jackpots (`+9,800` Bonus Points)
+
+> **Critical-Path Context (Dec 2026 Hegotá → June `I*` Sprint):** With March–April **Hegotá (`H*`)** locked to hash-based PQ (`144`-bit / `5.7 KB` `leanSPHINCS` + `leanXMSS` + `EIP-8141` `mode = 3` `PROOF` frames) and June **`I*`** targeting **`EIP-8288` + `leanPCS` (`PCS_SCHEME = 0x12`) + `MULFIELD` (`GF(2^128)`)** to restore trustless hash-based STARK privacy after BN254 classical margin erosion, note that `leanEthereum/leanPCS` (`eip-draft_leanPCS.md`) still references deleted mode-5 `DEP_VERIFY` + `SIGDATACOPY`, whereas `ethereum/EIPs#12787` and `ethereum/EthLib#5734` moved `EIP-8288` onto `EIP-8141` `mode = 3` `PROOF` frames (`[claim, proof.size]` signature-hash elision). The 4 open `0`-self-`def` Milestone Jackpots below formalize the exact `EIP-8141` `PROOF`-frame witness-elision bridge, the `GF(2^64) -> GF(2^128)` `MULFIELD` binary-tower wire codec & Karatsuba product laws, `leanPCS` out-of-domain multilinear evaluation consistency, and `Statement.Verifier.Whir` CWYZ26 affine row folding + binary-subspace novel-basis splitting.
+
+#### `ve-leanpcs-proof-frame-elision-bridge` — EIP-8141/8288 Proof-Frame Signature-Hash Witness Elision Invariance & Anchored TxHash Binding
+- **Enrolled `statement_hash`:** `0c93f55c4aa2ebb5b3e884c4d444c721a470b85b47a08110482e595abd29e71f` (`self_defs = 0`, `21,970` B canonical)
+- **Milestone Jackpot:** **`+2500` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports:
+--   EthLib.Execution.Transactions.FrameValidity
+--   EthLib.Execution.Proofs.FrameTransactions.Codec
+
+open EthLib.Base
+open EthLib.Cryptography.Hash.Keccak
+open EthLib.Execution.FrameTransactions
+open EthLib.Execution.Transactions
+open EthLib.Serialization.Rlp
+
+theorem frameSignatureHash_elision_and_witnessHash_binding
+    {fork : Fork} {tx1 tx2 : FrameTransaction}
+    {v1 v2 : FrameValidation}
+    (hv1 : validateFrameTransaction fork tx1 = .ok v1)
+    (hv2 : validateFrameTransaction fork tx2 = .ok v2)
+    (hchain : tx1.chainId = tx2.chainId)
+    (hkeys : tx1.nonceKeys = tx2.nonceKeys)
+    (hseq : tx1.nonceSeq = tx2.nonceSeq)
+    (hsender : tx1.sender = tx2.sender)
+    (hfees : tx1.fees = tx2.fees)
+    (hblobs : tx1.blobVersionedHashes = tx2.blobVersionedHashes)
+    (hlen : tx1.frames.length = tx2.frames.length)
+    (hframes : ∀ p ∈ List.zip tx1.frames tx2.frames,
+      (p.1.mode = .proof →
+        p.2.mode = .proof ∧
+        p.1.flags = p.2.flags ∧
+        p.1.flags.proofCommit = false ∧
+        p.1.target = p.2.target ∧
+        p.1.limits = p.2.limits ∧
+        p.1.value = p.2.value ∧
+        p.1.data.extract 0 PROOF_CLAIM_LENGTH =
+          p.2.data.extract 0 PROOF_CLAIM_LENGTH ∧
+        p.1.data.size = p.2.data.size) ∧
+      (p.1.mode ≠ .proof → p.1 = p.2)) :
+    frameSignatureHash tx1 = .ok v1.signatureHash ∧
+      frameSignatureHash tx2 = .ok v2.signatureHash ∧
+      v1.signatureHash = v2.signatureHash ∧
+      (∀ p ∈ List.zip tx1.frames tx2.frames,
+        p.1.mode = .proof →
+          (p.1.resolveClaim (U256.fromBeBytes v1.signatureHash)).1 =
+            (p.2.resolveClaim (U256.fromBeBytes v2.signatureHash)).1 ∧
+          (p.1.resolveClaim (U256.fromBeBytes v1.signatureHash)).2.1 =
+            (p.2.resolveClaim (U256.fromBeBytes v2.signatureHash)).2.1) ∧
+      (∀ digest : Hash32,
+        frameTransactionHash tx1 = .ok digest →
+        frameTransactionHash tx2 = .ok digest →
+          tx1 = tx2 ∨
+          (∃ p ∈ List.zip tx1.frames tx2.frames,
+            p.1.mode = .proof ∧
+            p.1.data.extract PROOF_CLAIM_LENGTH p.1.data.size ≠
+              p.2.data.extract PROOF_CLAIM_LENGTH p.2.data.size ∧
+            keccak256 (p.1.data.extract PROOF_CLAIM_LENGTH p.1.data.size) =
+              keccak256 (p.2.data.extract PROOF_CLAIM_LENGTH p.2.data.size)) ∨
+          (let d1 := (tx1.frames.filter (·.mode = .proof)).map fun f =>
+            keccak256 (f.data.extract PROOF_CLAIM_LENGTH f.data.size)
+           let d2 := (tx2.frames.filter (·.mode = .proof)).map fun f =>
+            keccak256 (f.data.extract PROOF_CLAIM_LENGTH f.data.size)
+           let b1 := d1.foldl (fun acc d => acc ++ ⟨d.toArray⟩) ByteArray.empty
+           let b2 := d2.foldl (fun acc d => acc ++ ⟨d.toArray⟩) ByteArray.empty
+           b1 ≠ b2 ∧ keccak256 b1 = keccak256 b2) ∨
+          (∃ r1 r2 : ByteArray,
+            encode (.list [Codec.toItem v1.signatureHash,
+              Codec.toItem (frameWitnessHash tx1)]) = .ok r1 ∧
+            encode (.list [Codec.toItem v2.signatureHash,
+              Codec.toItem (frameWitnessHash tx2)]) = .ok r2 ∧
+            typedBytes FRAME_TX_TYPE r1 ≠ typedBytes FRAME_TX_TYPE r2 ∧
+            keccak256 (typedBytes FRAME_TX_TYPE r1) =
+              keccak256 (typedBytes FRAME_TX_TYPE r2)))
+```
+
+#### `ve-mulfield-gf128-tower-wire-algebra` — MULFIELD / leanPCS GF(2^64) -> GF(2^128) Binary Tower Wire Codec, XOR Addition & Karatsuba Product Laws
+- **Enrolled `statement_hash`:** `17a395415a6b7bcc8c6c74b02b88b0757a8c03ca4d61f7941314ddda8d129faf` (`self_defs = 0`, `6,992` B canonical)
+- **Milestone Jackpot:** **`+2000` bonus points** (`65%` closer / `35%` verified DAG dependencies, `reserve_bps = 3500`)
+
+```lean
+-- imports:
+--   Statement.Field
+--   Statement.Verifier.Multilinear
+
+open LeanVM.Parameters
+open LeanVM.Protocol.Verifier
+
+theorem mulfield_gf128_tower_wire_and_karatsuba
+    (z1 z2 : E) (a0 a1 b0 b1 : K) :
+    (E.toBytes z1).length = 16 ∧
+      eToNat z1 < 2 ^ 128 ∧
+      (E.toBytes z1 = E.toBytes z2 ↔ z1 = z2) ∧
+      (eToNat z1 = eToNat z2 ↔ z1 = z2) ∧
+      E.ofLimbs (z1.limb 0) (z1.limb 1) = z1 ∧
+      eToNat (z1 + z2) = Nat.xor (eToNat z1) (eToNat z2) ∧
+      z1 + z1 = 0 ∧
+      E.ofLimbs a0 a1 * E.ofLimbs b0 b1 =
+        E.ofLimbs (a0 * b0 + a1 * b1) (a0 * b1 + a1 * b0 + g * (a1 * b1)) ∧
+      (z1 ≠ 0 → z1 * z1⁻¹ = 1)
+```
+
+#### `ve-leanpcs-ood-multilinear-consistency` — leanPCS GF(2^128) Multilinear Extension Lagrange Kernel, Hypercube Uniqueness & OOD eqEval Symmetry
+- **Enrolled `statement_hash`:** `9f104ddaaab9fbe732c3c921fa93a8e4cf67b69a6e7a162ccbad6f18ec9eb7bd` (`self_defs = 0`, `4,159` B canonical)
+- **Milestone Jackpot:** **`+2500` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports:
+--   Statement.Verifier.Multilinear
+
+open LeanVM.Parameters
+open LeanVM.Protocol.Verifier
+
+theorem leanPcs_multilinearEval_lagrange_and_ood_eq
+    (n : Nat) (point other : List E) (table alt : List E)
+    (hp : point.length = n)
+    (ho : other.length = n)
+    (ht : table.length = 2 ^ n)
+    (ha : alt.length = 2 ^ n) :
+    (eqKernel point).length = 2 ^ n ∧
+      sumE (eqKernel point) = 1 ∧
+      multilinearEval table point = dot table (eqKernel point) ∧
+      (∀ idx : Nat, idx < 2 ^ n →
+        multilinearEval table (selectorPoint idx n) = table.getD idx 0) ∧
+      ((∀ idx : Nat, idx < 2 ^ n →
+          multilinearEval table (selectorPoint idx n) =
+            multilinearEval alt (selectorPoint idx n)) ↔
+        table = alt) ∧
+      multilinearEval (eqKernel point) other = eqEval point other ∧
+      eqEval point other = eqEval other point
+```
+
+#### `ve-leanvm-whir-novel-fold-algebra` — WHIR / leanPCS CWYZ26 Multi-Round Affine Row Folding & Binary-Subspace Novel-Basis Split Consistency
+- **Enrolled `statement_hash`:** `11334a4ff058af27080e0a92920f9ba7f41b2d1f09c4ce89e4f20683545bdd5c` (`self_defs = 0`, `8,593` B canonical)
+- **Milestone Jackpot:** **`+2800` bonus points** (`55%` closer / `45%` verified DAG dependencies, `reserve_bps = 4500`)
+
+```lean
+-- imports:
+--   Statement.Verifier.Whir
+
+open LeanVM.Parameters
+open LeanVM.Protocol.Verifier
+
+theorem whir_foldRow_tensor_and_novelEval_split
+    (mu : Nat) (x : K) (rounds : List FoldRound)
+    (values : List E) (row : List K) (low high : List E)
+    (hv : values.length = 2 ^ rounds.length)
+    (hr : row.length = 2 ^ rounds.length)
+    (hlow : low.length = 2 ^ mu)
+    (hhigh : high.length ≤ 2 ^ mu) :
+    let weights := rounds.foldl
+      (fun out r => out.map (· * (r.alpha + r.beta * ofK x)) ++ out) [1]
+    let what := subspaceAt mu x
+    weights.length = 2 ^ rounds.length ∧
+      what.length = mu + 1 ∧
+      foldRow values x rounds = dot values weights ∧
+      foldRow (row.reverse.map ofK) x rounds =
+        dot (row.map ofK) weights.reverse ∧
+      novelEval (low ++ high) what =
+        novelEval low what + novelEval high what * ofK (what.getD mu 0) ∧
+      novelEval (low ++ high) what +
+        novelEval high what * ofK (what.getD mu 0) = novelEval low what
+```
+
+---
+
 ## Open Upstream Conformance & Draft-EIP Soundness Goals (OPEN NOW)
 
 Initial `leanVM` duplex-transcript goals (`GoalS1` & `¬GoalT2` in [`pr-2`](https://github.com/MuncleUscles/verified-ethereum/pull/2), `GoalT1` in [`pr-7`](https://github.com/MuncleUscles/verified-ethereum/pull/7), `GoalT3` in [`pr-9`](https://github.com/MuncleUscles/verified-ethereum/pull/9)) and recursive `NodeStatement` leaf-binding ([`pr-17`](https://github.com/MuncleUscles/verified-ethereum/pull/17)) are credited on-chain. **Six high-impact upstream problems are open now:**
@@ -324,7 +497,7 @@ Written research notes (`research/notes/<slug>.md`, capped at 300 points, `verif
 ### Toolchain & Policy Pins (`Policy v7` · `ResearchV6`)
 
 - **Track policy**: `.open-math/open-policy.json` (version `7`, SHA-256 `897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698`)
-- **Protocol commit**: `0eaa55ef6a9763a762c6997af95dd5997a31b8ca` (`ResearchV6` with paged `ResearchV5` inheritance)
+- **Protocol commit**: `f5ca9a41da8a4f847ff4e6b79f97097f35abe8db` (`ResearchV6` with paged `ResearchV5` inheritance)
 - **Lean toolchain**: `lean4:4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
 - **Mathlib**: `leanprover-community/mathlib4` @ `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`
 - **Reviewed `Policy v7` upstream libraries (`8`)**:
