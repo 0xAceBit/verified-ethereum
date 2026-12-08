@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust statement_digest hashes the imported statementPreimage; AggregateProof::verify is true iff lists sorted, verifier accepts, deferred claim Holds",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "80",
         "initial_points": "2451",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-363-673d7a26d2d2-df4fcac8331d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-363-673d7a26d2d2-df4fcac8331d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48005932451",
-      "updatedAt": "2026-12-08T08:02:07.734Z",
+      "updatedAt": "2026-12-08T08:02:15.649Z",
       "commentId": 7506955538,
       "needsResume": true
     },
