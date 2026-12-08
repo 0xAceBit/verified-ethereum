@@ -15,6 +15,23 @@
       "title": "leanVM guest claims bridge to EthLib: injective claim-list preimages, and a leaf NodeRelation holds its claims under XMSSChecks.leanVM and 0x81a3",
       "status": "credited",
       "points": "2425",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2425",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2425",
+        "problem": "verified-ethereum",
+        "returned_points": "925",
+        "total_award_budgets": "74825",
+        "total_awarded": "74625",
+        "total_impact_points": "1908",
+        "total_initial_points": "72717",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "10957",
+        "transferable": false
+      },
       "awardBudget": "2425",
       "initialPaid": "1500",
       "impactReserve": "925",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-349-85afe2d0848b-609bb9d7fd9f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47963897020",
-      "updatedAt": "2026-12-08T01:53:41.194Z",
+      "updatedAt": "2026-12-08T01:53:46.617Z",
       "commentId": 7502125242,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-340-4d34e278fd5e-73e308ff66ab",
