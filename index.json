@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-205-634f28ee8f4d-e8ae44f2c5f7",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-200-f4755d634222-9c999446a0f6",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof applies the earlier loop refinement theorem with its final-tail hypothesis supplied by the newly proved final-level simulation. The earlier artifact supplies the loop argument, configuration handling, level indexing, fold-round reasoning and precondition framework; replacing it would require reconstructing that mathematical argument, not merely substituting a standard lemma. The bounded dependency excerpt establishes the conditional loop-refinement scope, and the downstream proof concretely demonstrates its use. Proving a pr",
+            "reason_hash": "28ed774dbf1aeb886bb26d18b12a398545a35d0f9c65a5e249c32723e0806309"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the downstream result's existing 95-point reserve. Return the remaining 33 points to the downstream contributor; the upfront payout and fixed total budget remain unchanged. Credit is for the demonstrated reuse of the loop proof, not citations, copied vocabulary, account arrangements or helper results that remain assumptions. No recursive attribution is made."
+      },
       "dependencies": [
         "pr-200-f4755d634222-9c999446a0f6"
       ],
       "report": "reports/pr-205-634f28ee8f4d-e8ae44f2c5f7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48014761560",
-      "updatedAt": "2026-12-08T09:31:59.231Z",
+      "updatedAt": "2026-12-08T09:32:06.163Z",
       "commentId": 7512091406,
       "needsResume": true
     },
