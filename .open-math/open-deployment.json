@@ -1,5 +1,5 @@
 {
-  "protocolVersion": 5,
+  "protocolVersion": 6,
   "problem": "verified-ethereum",
   "repository": "MuncleUscles/verified-ethereum",
   "branch": "research",
@@ -7,14 +7,22 @@
   "origin": "https://pnp.fun",
   "verifier": "0x37b599ba13Edd19C1436B48AB15f382De5a32Db7",
   "executor": "0x84c4Eb3D880C5091b19aE55Cd0e24f994dD65EFe",
+  "upgrader": "0xCf2497c49C2eb7702515757ED0B7aff97aCdcF51",
   "windowSeconds": 300,
   "minimumGitHubAccountAgeDays": 30,
   "appId": 15368,
   "verifierAppId": 15368,
-  "policyHash": "a1caf2bcbd789eb796166c64dc213152786c9abe7b344162778ce2fe3a91bfca",
-  "contract": "0xB0252576Fdd4af7d0b33Ee51242ab8aAe8Fc9CC1",
-  "codeHash": "3909a5cb38c3c5ab17c25c6d0a67b598ee7ad7c65c0653917139cf58cf8fa335",
-  "protocolCommit": "a2a28236abd2f4f91cd637333a4c75b36e625b31",
-  "deploymentTx": "0xae1d0245bcbb5e0113e7fc6833608154e7709040db983ac4d30d6ea77577e1af",
-  "legacyLedgers": []
+  "policyHash": "897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698",
+  "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+  "codeHash": "48babbecb17047a70a01d5198f40bad2c77256cd2d8b8c3dca3803ed429b4e56",
+  "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
+  "deploymentTx": "0x0b2edd13e831f3a327fd74b7250a4cc85ad6dde2955f5db8cb49c2fcb27a3691",
+  "legacyLedgers": [],
+  "pagedPredecessor": {
+    "chain_id": 61999,
+    "address": "0xB0252576Fdd4af7d0b33Ee51242ab8aAe8Fc9CC1",
+    "count": 200,
+    "pages": 13,
+    "root": "9d1924a5f54329d28e8b95daca113f2b75546f684e579395e26ccf6f8935cf2a"
+  }
 }

@@ -15,6 +15,7 @@ on:
 permissions:
   actions: read
   contents: read
+  packages: read
 jobs:
   preverify:
     if: >-
@@ -26,7 +27,7 @@ jobs:
       group: open-preverify-${{ github.event.issue.number || inputs.comment_id || format('batch-{0}-{1}', inputs.preverify_offset, github.run_id) }}
       cancel-in-progress: false
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 55
     defaults:
       run:
         working-directory: protocol
@@ -40,42 +41,40 @@ jobs:
           ref: ${{ github.sha }}
           path: problem
           persist-credentials: false
-      - name: Read the pinned protocol verifier
+      - name: Read the pinned protocol implementation
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: a2a28236abd2f4f91cd637333a4c75b36e625b31
+          ref: 0eaa55ef6a9763a762c6997af95dd5997a31b8ca
           path: protocol
-          persist-credentials: false
-      - name: Read the reviewed pre-verification runner
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          repository: MuncleUscles/pnp.fun
-          ref: 47db91f27e8b8b750ddd44c251fd1539e3932a6a
-          path: review
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 22.22.0
           cache: npm
-          cache-dependency-path: review/package-lock.json
-      - name: Install the review runner’s pinned dependencies
-        run: npm ci --ignore-scripts
-        working-directory: review
+          cache-dependency-path: protocol/package-lock.json
+      - run: npm ci --ignore-scripts
       - name: Select a funded claim for pre-verification
         id: prepare
-        run: node ../review/github/open-preverify.mjs --prepare
+        run: node github/open-preverify.mjs --prepare
         env:
           GITHUB_TOKEN: ${{ github.token }}
           STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
           COMMENT_ID: ${{ inputs.comment_id || '' }}
           PREVERIFY_OFFSET: ${{ inputs.preverify_offset || '' }}
-      - name: Build pinned isolated Lean image
+      - name: Free runner disk space
         if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
-        run: bash github/build-full-lean.sh
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+      - name: Build or pull pinned isolated Lean image
+        if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
+        run: bash github/build-full-lean-v7.sh
+        env:
+          FULL_LEAN_V7_IMAGE: ${{ vars.FULL_LEAN_V7_IMAGE || '' }}
       - name: Run isolated pre-verification
         if: steps.prepare.outputs.ready == 'true'
-        run: node ../review/github/open-preverify.mjs --verify
+        run: node github/open-preverify.mjs --verify
         env:
           GITHUB_TOKEN: ${{ github.token }}
           STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}

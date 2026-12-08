@@ -14,12 +14,13 @@ on:
         required: false
         type: string
   schedule:
-    - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
+    - cron: '9,24,39,54 * * * *'
 permissions:
-  actions: read
   contents: write
   pull-requests: write
   checks: write
+  actions: read
+  packages: read
 jobs:
   process:
     if: >-
@@ -32,7 +33,7 @@ jobs:
       cancel-in-progress: false
       queue: max
     runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    timeout-minutes: 65
     defaults:
       run:
         working-directory: protocol
@@ -49,8 +50,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: a2a28236abd2f4f91cd637333a4c75b36e625b31
-          fetch-depth: 2
+          ref: 0eaa55ef6a9763a762c6997af95dd5997a31b8ca
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -59,48 +59,26 @@ jobs:
           cache: npm
           cache-dependency-path: protocol/package-lock.json
       - run: npm ci --ignore-scripts
-      - name: Verify protected signing roles and finalized problem configuration
-        if: github.event_name == 'workflow_dispatch' && inputs.comment_id == '' && inputs.recover_run == ''
-        env:
-          VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
-          EXECUTOR_SIGNING_KEY: ${{ secrets.EXECUTOR_SIGNING_KEY }}
-        run: |
-          node --input-type=module <<'JS'
-          import assert from 'node:assert/strict';
-          import {privateKeyToAccount} from 'viem/accounts';
-          import {loadOpenProblem} from './src/open-research.mjs';
-          const {deployment} = loadOpenProblem(process.env.OPEN_MATH_PROBLEM_DIR);
-          for (const role of ['verifier', 'executor']) {
-            const key = process.env[role.toUpperCase() + '_SIGNING_KEY'];
-            assert.equal(privateKeyToAccount(key).address.toLowerCase(), deployment[role].toLowerCase());
-          }
-          JS
-          node scripts/open-agent.mjs inspect
-      - name: Read the reviewed Studio wallet, appeal, and status worker
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          repository: MuncleUscles/pnp.fun
-          ref: 47db91f27e8b8b750ddd44c251fd1539e3932a6a
-          path: review
-          persist-credentials: false
-      - name: Install the review worker’s pinned dependencies
-        run: npm ci --ignore-scripts
-        working-directory: review
       - name: Select a valid signed claim
         id: claim
-        run: node ../review/github/open-select.mjs
+        run: node github/open-select.mjs
         env:
-          OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
           GITHUB_TOKEN: ${{ github.token }}
           STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+      - name: Free runner disk space
+        if: steps.claim.outputs.comment_id != '' && steps.claim.outputs.needs_lean != 'false'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
       - name: Build pinned isolated Lean
         if: steps.claim.outputs.comment_id != '' && steps.claim.outputs.needs_lean != 'false'
-        run: bash github/build-full-lean.sh
+        run: bash github/build-full-lean-v7.sh
+        env:
+          FULL_LEAN_V7_IMAGE: ${{ vars.FULL_LEAN_V7_IMAGE || '' }}
       - name: Verify and implement GenLayer's final decision
         if: steps.claim.outputs.comment_id != ''
-        run: node ../review/github/open-worker.mjs
+        run: node github/open-worker.mjs
         env:
-          OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
           REVIEW_RETRY_HASH: ${{ steps.claim.outputs.retry_hash }}
           CLAIM_COMMENT_ID: ${{ steps.claim.outputs.comment_id }}
           GITHUB_TOKEN: ${{ github.token }}
@@ -108,9 +86,8 @@ jobs:
           EXECUTOR_SIGNING_KEY: ${{ secrets.EXECUTOR_SIGNING_KEY }}
           STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
       - name: Batch-drain pre-verified claims
-        run: node ../review/github/open-batch-drain.mjs
+        run: node github/open-batch-drain.mjs
         env:
-          OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
           PRIMARY_COMMENT_ID: ${{ steps.claim.outputs.comment_id }}
           GITHUB_TOKEN: ${{ github.token }}
           VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}

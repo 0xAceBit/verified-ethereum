@@ -13,6 +13,7 @@ permissions:
   contents: read
   pull-requests: write
   checks: write
+  packages: read
 jobs:
   preflight:
     if: >-
@@ -23,7 +24,7 @@ jobs:
       group: preflight-pr-${{ github.event.issue.number || inputs.pr_number }}
       cancel-in-progress: true
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 55
     defaults:
       run:
         working-directory: protocol
@@ -37,39 +38,37 @@ jobs:
           ref: ${{ github.sha }}
           path: problem
           persist-credentials: false
-      - name: Read the pinned protocol verifier
+      - name: Read the pinned protocol implementation
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: a2a28236abd2f4f91cd637333a4c75b36e625b31
+          ref: 0eaa55ef6a9763a762c6997af95dd5997a31b8ca
           path: protocol
-          persist-credentials: false
-      - name: Read the reviewed preflight runner
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          repository: MuncleUscles/pnp.fun
-          ref: 47db91f27e8b8b750ddd44c251fd1539e3932a6a
-          path: review
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 22.22.0
           cache: npm
-          cache-dependency-path: review/package-lock.json
-      - name: Install preflight dependencies
-        run: npm ci --ignore-scripts
-        working-directory: review
-      - name: Validate PR, rate limit, and bundle inputs before starting Docker
+          cache-dependency-path: protocol/package-lock.json
+      - run: npm ci --ignore-scripts
+      - name: Validate PR, rate limit, and artifact inputs before starting Docker
         id: prepare
-        run: node ../review/github/open-preflight.mjs --prepare
+        run: node github/open-preflight.mjs --prepare
         env:
           GITHUB_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ inputs.pr_number || '' }}
+      - name: Free runner disk space
+        if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
       - name: Build or pull pinned isolated Lean image
         if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
-        run: bash github/build-full-lean.sh
+        run: bash github/build-full-lean-v7.sh
+        env:
+          FULL_LEAN_V7_IMAGE: ${{ vars.FULL_LEAN_V7_IMAGE || '' }}
       - name: Run isolated 6-kernel and 32 KB statement preflight
         if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
-        run: node ../review/github/open-preflight.mjs --verify
+        run: node github/open-preflight.mjs --verify
         env:
           GITHUB_TOKEN: ${{ github.token }}
