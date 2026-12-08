@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM aggregation trees bind the DA digest to zero or an opened DaClaim, up to bounded candidate collisions",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "120",
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-17-05e2b648fc4d-e4b0eb1322ed"
       ],
       "report": "reports/pr-407-ed69485976d0-46d0b89e086f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48133313764",
-      "updatedAt": "2026-12-08T19:06:38.149Z",
+      "updatedAt": "2026-12-08T19:06:44.451Z",
       "commentId": 7527418014,
       "needsResume": true
     },
