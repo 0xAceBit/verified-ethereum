@@ -13,15 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's serial equality table: the level invariant of eq_table_serial and its indicator form at Boolean challenges",
-      "status": "provisional",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-253-46c1980fe153-cbe30940e5b0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48051863825",
-      "updatedAt": "2026-12-08T12:39:29.240Z",
+      "updatedAt": "2026-12-08T12:39:34.467Z",
       "commentId": 7516310047,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-364-2de0b193a20a-3a57610bd098",
