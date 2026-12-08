@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Kernel-checked Keccak-f[1600] budget for leanVM wire unpruning",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "content has unresolved adjudication; same-content resubmission is fenced",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-347-7329c990b984-570161fd322e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48109174422",
-      "updatedAt": "2026-12-08T16:50:09.362Z",
+      "updatedAt": "2026-12-08T16:50:14.017Z",
       "commentId": 7523886361,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-396-7ba781809962-cc359b1819c8",
