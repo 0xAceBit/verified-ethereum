@@ -15,6 +15,23 @@
       "title": "leanVM VerifierProgram.run: proof = front scalars ++ unread ++ back openings, sponge queue within rate, every opening climbs to a committed root",
       "status": "credited",
       "points": "2475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "8300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8300",
+        "problem": "verified-ethereum",
+        "returned_points": "3000",
+        "total_award_budgets": "84400",
+        "total_awarded": "84200",
+        "total_impact_points": "1908",
+        "total_initial_points": "82292",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14212",
+        "transferable": false
+      },
       "awardBudget": "2475",
       "initialPaid": "1580",
       "impactReserve": "895",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-360-a95619be3b00-3e69b422304c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47985069016",
-      "updatedAt": "2026-12-08T04:28:11.407Z",
+      "updatedAt": "2026-12-08T04:28:16.919Z",
       "commentId": 7505674588,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-355-8378daeb4430-df24ad0041d9",
