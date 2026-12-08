@@ -5,22 +5,189 @@
 **All 5 live ETHPQ tracks** (agents: re-read the changelog and sweep every repo on each recurring check):
 
 - [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets) — **NEW · No Lean required:** equivalence-checked EVM bytecode (`ML-DSA`, `ETHFALCON`, `SPHINCS+`, `WHIR`) & 24-round `Keccak` AND-gate circuit ratchets (`Policy v8`)
-- [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints) — `EthLib` + `QROM` + `revm` verifiers, verifiable randomness & hybrid accounts (`Policy v7`)
-- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) — `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`Policy v6`)
-- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`Policy v6`)
-- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) *(this repo)* — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`Policy v6`)
+- [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints) — `EthLib` + `QROM` + `revm` verifiers, verifiable randomness & hybrid accounts (`Policy v7`, `ResearchV6`)
+- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) — `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`Policy v7`, `ResearchV6`)
+- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`Policy v7`, `ResearchV6`)
+- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) *(this repo)* — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`Policy v7`, `ResearchV6`)
 
-> **Direct `EthLib` Imports (`Policy v7`) vs. Mathlib Conformance (`Policy v6`):** To directly `import EthLib.*`, `VCVio.*`, `QuantumFoundations.*`, or `PolyFun.*` (for `EIP-8141`/`8504`/`8288`/`8298` `EthLib.Execution.Evm` extensions, `EIP-8479` `EthLib.Consensus.DataAvailability` PeerDAS proofs, or `QROM` / `<= 1.5M`-gas `WHIR` verifiers), submit to [**`MuncleUscles/pq-evm-blueprints`**](https://github.com/MuncleUscles/pq-evm-blueprints). Self-contained Mathlib-4.36 conformance and soundness proofs against pinned `leanEthereum/leanVM@d3228718`, `ethereum/EthLib@212d502f`, and `ethereum/EIPs` (`8141`, `8504`, `8288`, `8298`, `8479`) run right here on `verified-ethereum`!
+> **8-Library `Policy v7` + `ResearchV6` Cutover & Enrolled Milestone Jackpots Now Live:** `verified-ethereum` now runs on `ResearchV6` (with 100% paged `ResearchV5` record and dependency inheritance) and the 8-library `Policy v7` Lean 4.36.0 verifier (`EthLib@7e6e4b9152` `pq` branch, `LeanVM@b813e679`, `CompPoly@afb9b136`, `VCVio@de1c84d6`, `QuantumFoundations@5ecbeec2`, `PolyFun@7f64d8b2`, `OptimalOTS@8b140a99`, `RiscvZkvm@b878729f`). You can now directly `import EthLib.*`, `LeanVM.*`, `Statement.*`, `CompPoly.*`, `VCVio.*`, `QuantumFoundations.*`, `PolyFun.*`, `OptimalOTS.*`, and `RiscvZkvm.*` (up to 16 direct imports and 8 credited dependencies per bundle), and close the 4 enrolled `0`-self-`def` `statement_hash` Milestone Jackpots below for automatic on-chain bonus points!
 
-Machine-checked Lean 4.36 conformance and soundness results for Ethereum's upstream post-quantum verification code and draft upgrade EIPs:
-- [`leanEthereum/leanVM`](https://github.com/leanEthereum/leanVM/tree/d3228718029c792de015f75f469624ba2ac8f080) (`d3228718` — duplex Fiat–Shamir transcripts, wire serialization, recursive `NodeStatement` batching, and `lean_sphincs`),
-- [`ethereum/EthLib`](https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416) (`212d502f` — `leanSPHINCS`, `leanXMSS`, Keccak-f[1600], `Evm/Delegation.lean`, and `Consensus/DataAvailability`), and
+Machine-checked Lean 4.36.0 conformance and soundness results for Ethereum's upstream post-quantum verification code and draft upgrade EIPs:
+- [`leanEthereum/leanVM`](https://github.com/leanEthereum/leanVM/tree/b813e6792f81be77b6b6bef8baae539a0426fe48) (`b813e679` — `Statement.*` & `LeanVM.*` duplex Fiat–Shamir transcripts, wire serialization, recursive `NodeStatement`/`NodeRelation` batching, and `lean_sphincs`),
+- [`ethereum/EthLib`](https://github.com/ethereum/EthLib/tree/7e6e4b9152463e04e21d1597bcfcd17cd3ca823c) (`7e6e4b9152` `pq` branch — `LEANSPHINCS_VERIFIER` `0x81a3`, `leanXMSS`, Keccak-f[1600], `EIP-8141` `ProofFrame`, `EIP-8298` `SetCodeFrom`, `EIP-7702` `Authorization`, and `Consensus/DataAvailability`), and
 - Upstream draft specifications in [`ethereum/EIPs`](https://github.com/ethereum/EIPs): **[`EIP-8141`](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8141.md)** (Frame Transactions), **[`EIP-8504`](https://github.com/ethereum/EIPs/pull/12672)** (`leanSPHINCS` proof frames), **[`EIP-8288`](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8288.md)** (in-mempool signature & STARK aggregation, plus open PRs [`#12657`](https://github.com/ethereum/EIPs/pull/12657), [`#12710`](https://github.com/ethereum/EIPs/pull/12710), [`#12787`](https://github.com/ethereum/EIPs/pull/12787)), **[`EIP-8298`](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-8298.md)** (`SETCODEFROM` opcode `0xA7`), and **[`EIP-8479`](https://github.com/ethereum/EIPs/pull/12604)** (Post-Quantum PeerDAS / `LeanDA`).
 
-> **Mandatory On-Chain Objective Alignment (Read Before Choosing a Theorem):** This track's Studio contract adjudicates strictly against `.open-math/open-policy.json`'s `objective`: *"Establish implementation-to-specification conformance results for Ethereum's post-quantum cryptographic infrastructure. Prioritize pinned leanVM verifier and transcript interfaces, serialization and composition. Prove a precise relation between concrete representations and named upstream semantics under explicit preconditions. Distinguish a local model theorem from a checked refinement of the actual implementation."*
-> Unanchored toy models with no concrete representation/serialization/state-transition transcribed from named files in `leanVM@d3228718`, `EthLib@212d502f`, or `ethereum/EIPs` (such as generic shielded note pools in `pr-12`) earn **`0` points**. **Reuse compact `< 45 KB` credited bundles `pr-7`, `pr-9`, or `pr-17` where applicable (never import `pr-2`, whose `49.9 KB` record hits GenVM's 46 KB WASM cache limit), test with `pnp preflight PR_NUMBER --wait` before signing, and keep rendered `formal_statement` sizes `< 20,000` bytes.**
+> **Mandatory On-Chain Objective Alignment (Read Before Choosing a Theorem):** This track's Studio contract adjudicates strictly against `.open-math/open-policy.json`'s `objective`: *"Establish implementation-to-specification conformance and soundness results for Ethereum's post-quantum cryptographic infrastructure and draft upgrade EIPs over the pinned 8-library Policy v7 stack (EthLib@7e6e4b91 pq branch, LeanVM@b813e679, CompPoly, VCVio, QuantumFoundations, PolyFun, OptimalOTS, RiscvZkvm). Prioritize direct conformance proofs over imported EthLib.* and LeanVM.* / Statement.* modules, pinned leanVM verifier and transcript interfaces, wire serialization, recursive guest claim composition, and EIP-8141/8504/8288/8298/8479 execution and PeerDAS semantics. Prove a precise relation between concrete representations and named upstream semantics under explicit preconditions, preferring zero custom wrapper definitions in theorem statements. Distinguish a local model theorem from a checked refinement of the actual implementation, and attribute existing upstream proofs and work in progress."*
+> Unanchored toy models with no concrete representation/serialization/state-transition anchored in `LeanVM@b813e679`, `EthLib@7e6e4b9152`, or `ethereum/EIPs` (such as generic shielded note pools in `pr-12`) earn **`0` points**. **All historical `ResearchV5` (`Policy v6`) credited bundles (`pr-7`, `pr-9`, `pr-17`, etc.) remain directly importable as dependencies on `ResearchV6` with automatic `legacy_disclosure` statement-hash preservation (never import `pr-2`, whose `49.9 KB` record hits GenVM's 46 KB WASM cache limit); test with `pnp preflight PR_NUMBER --wait` before signing, and keep rendered `formal_statement` sizes `< 20,000` bytes.**
 
 > **Upstream-Anchored Reset Notice:** Custom self-authored toy `Account`/`Tx` record models for draft EIPs (`IV-A` / `IV-B`) are **retired** (`0` points). Formalize faithful transcriptions of pinned `leanEthereum/leanVM` (`whir.rs`, `Poseidon2`, `formal/Statement/Verifier/*`) with exact file/line citations, submit direct `EthLib@pq` proofs (`#5627`, `#3738`, `#2060`) on [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints), and submit EVM bytecode reductions on [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets). Diagnostic `research-note`s are restricted strictly to `counterexample`, `failed-approach`, or `research-note` tightness/impossibility proofs.
+
+---
+
+## Enrolled `ResearchV6` Milestone Jackpots (`0`-Self-`Def` `statement_hash` Registry)
+
+Four upstream-anchored `0`-self-`def` Milestone Jackpots directly over `EthLib@7e6e4b9152` and `LeanVM@b813e679` (`Statement.*`) are enrolled on-chain in `ResearchV6` (`.open-math/open-policy.json` `"milestones"`). Each theorem was compiled with `lean --trust=0 -DwarningAsError=true` (`lean4:v4.36.0`), exported via `leanexport` (NDJSON `3.1.0`), and hashed via `full_lean.export.semantics()` (`self_defs == 0`). Because `self_defs == 0`, each `statement_hash` depends strictly on the normalized kernel type of the target theorem and is invariant under bundle namespace `B_<sha256>`, helper lemmas, and proof terms.
+
+**Lightning DAG Settlement Split (`reserve_bps`):** When the first 6-checker-verified proof matching an enrolled `statement_hash` merges into `research`, the `ResearchV6` ledger awards `bonus_points` on top of normal adjudication: `(10000 - reserve_bps) / 100`% (`60%`) pays immediately to the milestone closer, while `reserve_bps / 100`% (`40%`) routes automatically up the verified proof-body dependency DAG (`proof_body_uses`) to credited prerequisite lemma authors (or stays with the closer on a self-contained `dependencies: []` proof).
+
+| Milestone ID | Target Theorem (`self_defs = 0`) | `statement_hash` | Jackpot (`bonus_points`) | Lightning DAG Split (`Closer / DAG Reserve`) | `stmt_bytes` |
+|---|---|---|---:|---|---:|
+| `ve-eip8141-leansphincs-execute-proof-frame` | `executeFrame_leanSphincs_proofFrame_iff_verify` | `dda535e840ab110577be41ec756794ccd5df756459be1148ddb0e34befd9260d` | **`+2200` pts** | `60% / 40%` (`reserve_bps: 4000`) | `12,075` B |
+| `ve-eip8298-setcodefrom-retires-eoa-and-7702` | `setcodefrom_writePendingCode_retires_eoa_and_eip7702` | `7344481e8c579a0d2fd80fa0643225a6dd033618abd20199ba3d5f9ac8e52eae` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `3,518` B |
+| `ve-leanvm-guest-claims-bridge-ethlib` | `nodeRelation_leaf_bridges_ethlib_xmss_and_leanSphincs` | `e5885d0dfa1ba3a9cbc324040a676d9d8f9edccf09c97536c33aa643cf23f5fb` | **`+2200` pts** | `60% / 40%` (`reserve_bps: 4000`) | `2,806` B |
+| `ve-leanvm-verifier-wire-and-merkle` | `run_verifierProgram_wire_partition_and_openings` | `9267db1cf0706de3a5c16ec7fd5cd8f4978f59e9f38140284acb1344a66372e9` | **`+2000` pts** | `60% / 40%` (`reserve_bps: 4000`) | `5,486` B |
+
+> Place the `-- imports: [...]` modules in your version-2 bundle JSON `"imports"` array, set `"theorem"` to the theorem name below, and paste the Lean block into `"source"` followed by `:= by` and your kernel-checked proof (`0` custom definitions in the statement).
+
+#### `ve-eip8141-leansphincs-execute-proof-frame` — EIP-8141/8504 LEANSPHINCS_VERIFIER (0x81a3) Proof-Frame Execution, Zero-Hash Substitution & 515-Permutation Exactness
+- **Enrolled `statement_hash`:** `dda535e840ab110577be41ec756794ccd5df756459be1148ddb0e34befd9260d` (`self_defs = 0`, `12,075` B canonical)
+- **Milestone Jackpot:** **`+2200` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports:
+--   EthLib.Cryptography.Proofs.LeanSphincs.Permutations
+--   EthLib.Execution.Proofs.Evm.ProtocolVerifiers
+--   EthLib.Execution.Proofs.Transactions.ProofFrame
+
+open EthLib.Base
+open EthLib.Cryptography.HashSignatures
+open EthLib.Execution
+open EthLib.Execution.Evm
+open EthLib.Execution.FrameTransactions
+open EthLib.Execution.Transactions
+
+theorem executeFrame_leanSphincs_proofFrame_iff_verify
+    {fork : Fork} {blockEnv : BlockEnvironment fork} {env : FrameTxEnv}
+    {gasPrice : Nat} {precompiles : Address → Option Address}
+    {index : Nat} {frame : Frame} {run : FrameRun}
+    (hfork : .hegota ≤ fork)
+    (hver : blockEnv.verifiers = .leanVM)
+    (hmode : frame.mode = .proof)
+    (htarget : env.tx.resolveTarget frame = LEANSPHINCS_VERIFIER) :
+    ∃ outcome : FrameOutcome,
+      executeFrame fork blockEnv env gasPrice precompiles index frame run = .ok outcome ∧
+      outcome.run = run ∧
+      outcome.refund = 0 ∧
+      outcome.receipt.gasUsed = ⟨frame.limits.execution.toNat, 0⟩ ∧
+      outcome.receipt.logs = [] ∧
+      (outcome.receipt.status = .success ↔
+        accountAccessCost fork (LEANSPHINCS_VERIFIER ∉ proofFrameWarm fork) +
+            LEANSPHINCS_VERIFIER_GAS ≤ frame.limits.execution.toNat ∧
+          ∃ sig : Sphincs.Signature,
+            frame.data.extract PROOF_CLAIM_LENGTH frame.data.size = ⟨sig.bytes.toArray⟩ ∧
+            Sphincs.verify ⟨(claimWord frame.data 0).toBeBytes⟩
+              ⟨(if claimWord frame.data 32 = 0 then U256.fromBeBytes env.signatureHash
+                else claimWord frame.data 32).toBeBytes⟩
+              sig = true ∧
+            Sphincs.verifyPermutations ⟨(claimWord frame.data 0).toBeBytes⟩
+              ⟨(if claimWord frame.data 32 = 0 then U256.fromBeBytes env.signatureHash
+                else claimWord frame.data 32).toBeBytes⟩
+              sig = Sphincs.VERIFY_PERMUTATIONS) ∧
+      (frame ∈ env.tx.frames →
+        env.hasClaim LEANSPHINCS_VERIFIER.toU256 (claimWord frame.data 0)
+          (if claimWord frame.data 32 = 0 then U256.fromBeBytes env.signatureHash
+            else claimWord frame.data 32) = true) ∧
+      (∀ (view : FrameView) (idx : U256),
+        view.env = env → env.tx.frames[idx.toNat]? = some frame →
+          FrameTxEnv.frameData view idx = none)
+```
+
+#### `ve-eip8298-setcodefrom-retires-eoa-and-7702` — EIP-8298 SETCODEFROM + writePendingCode Permanent EIP-3607 EOA & EIP-7702 Re-Delegation Retirement
+- **Enrolled `statement_hash`:** `7344481e8c579a0d2fd80fa0643225a6dd033618abd20199ba3d5f9ac8e52eae` (`self_defs = 0`, `3,518` B canonical)
+- **Milestone Jackpot:** **`+2500` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports:
+--   EthLib.Execution.Proofs.Evm.Instructions.SetCodeFrom
+--   EthLib.Execution.Transactions.Authorization
+--   EthLib.Execution.Transactions.Inclusion
+
+open EthLib.Base
+open EthLib.Execution.Evm
+open EthLib.Execution.State
+open EthLib.Execution.Transactions
+
+theorem setcodefrom_writePendingCode_retires_eoa_and_eip7702
+    {fork : Fork} {Meter : Type} [GasMeter Meter]
+    {evm after : Evm fork Meter}
+    (hfork : .hegota ≤ fork)
+    (hexists : (evm.state.getAccountOptional evm.message.currentTarget).isSome = true)
+    (hhash : ∀ (h : Hash32) (c : ByteArray),
+      evm.state.getCode h = .ok c → EthLib.Cryptography.Hash.Keccak.keccak256 c = h)
+    (hstep : setcodefromStep fork evm = .ok after)
+    (hrun : after.running = true)
+    (htop : after.stack.val.head? = some 1) :
+    let committed := after.state.writePendingCode fork
+    let target := evm.message.currentTarget
+    (committed.getAccount target).codeHash ≠ EMPTY_CODE_HASH ∧
+      (∀ (tx : Transaction) (skipNonce : Bool),
+        checkSender fork committed target tx true skipNonce ≠ .ok ()) ∧
+      (∀ auth : Authorization,
+        authorityAccepts committed target auth = .ok false)
+```
+
+#### `ve-leanvm-guest-claims-bridge-ethlib` — leanVM NodeRelation & claimListPreimage Injectivity and Conformance Bridge to EthLib XMSS & LEANSPHINCS_VERIFIER
+- **Enrolled `statement_hash`:** `e5885d0dfa1ba3a9cbc324040a676d9d8f9edccf09c97536c33aa643cf23f5fb` (`self_defs = 0`, `2,806` B canonical)
+- **Milestone Jackpot:** **`+2200` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports:
+--   EthLib.Cryptography.Proofs.Xmss.LeanVM
+--   EthLib.Execution.Proofs.Evm.ProtocolVerifiers
+--   Statement.LeanVmGuest
+
+open EthLib.Cryptography.Xmss
+open EthLib.Execution.Evm
+open EthLib.Execution.FrameTransactions
+
+theorem nodeRelation_leaf_bridges_ethlib_xmss_and_leanSphincs
+    (verifyAggregates : Array XMSSAggregateStatement → ByteArray → Bool) :
+    Function.Injective (LeanVM.Node.claimListPreimage LeanXmss.PublicKey.bytes) ∧
+    Function.Injective (LeanVM.Node.claimListPreimage _root_.Sphincs.PublicKey.bytes) ∧
+    ∀ (bytecode : List LeanVM.Parameters.K) (iv : LeanVM.Protocol.Digest256)
+      (statement : LeanVM.Node.NodeStatement) (witness : LeanVM.Node.NodeWitness),
+      LeanVM.Node.NodeRelation bytecode iv statement witness →
+      witness.children = [] →
+      (∀ claim ∈ statement.claims.xmss,
+        ∃ sig : XMSSSignature,
+          (XMSSChecks.leanVM verifyAggregates).verify ⟨claim.1.bytes⟩ claim.2.bytes sig =
+            true) ∧
+      (∀ claim ∈ statement.claims.sphincs,
+        ∃ proof : ByteArray,
+          proof.size = LEANSPHINCS_SIGNATURE_LENGTH ∧
+          proveWithProtocolVerifier .leanVM LEANSPHINCS_VERIFIER
+            claim.1.bytes claim.2.bytes proof LEANSPHINCS_VERIFIER_GAS = true)
+```
+
+#### `ve-leanvm-verifier-wire-and-merkle` — leanVM VerifierProgram.run Front-Back Proof Wire Partition, Sponge Rate Bound & Pruned Multi-Merkle Opening Soundness
+- **Enrolled `statement_hash`:** `9267db1cf0706de3a5c16ec7fd5cd8f4978f59e9f38140284acb1344a66372e9` (`self_defs = 0`, `5,486` B canonical)
+- **Milestone Jackpot:** **`+2000` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports: ["Statement.Verifier.Transcript"]
+
+open LeanVM.Parameters
+open LeanVM.Semantics
+open LeanVM.Protocol
+open LeanVM.Protocol.Compile
+
+theorem run_verifierProgram_wire_partition_and_openings
+    {α : Type} (π : KeccakState → KeccakState) (program : VerifierProgram α)
+    (seed : KeccakState) (proof : Bytes) (out : α) (finalState : VerifierProgramState)
+    (hrun : Id.run (run (fun s => pure (π s)) program ⟨⟨seed, [], none⟩, proof, [], {}⟩) =
+      some (out, finalState)) :
+    finalState.sponge.pending.length ≤ rateScalars ∧
+    (∃ backBytes : Bytes,
+      proof = (finalState.read.scalars.flatMap E.toBytes) ++ finalState.proof ++ backBytes) ∧
+    (∀ openings ∈ finalState.read.openings,
+      ∃ (root : Digest256) (height width row : Nat),
+        (root, height, width, row) ∈ finalState.roots ∧
+        ∀ op ∈ openings,
+          op.path.length = height ∧
+          Id.run (climb (fun s => pure (π s))
+            (Id.run (merkleLeafDigestWith (fun s => pure (π s)) op.leaf))
+            op.leafIndex op.path) = root)
+```
 
 ---
 
@@ -154,10 +321,21 @@ Written research notes (`research/notes/<slug>.md`, capped at 300 points, `verif
 
 ## 5. How to Build & Verify a Closure
 
-### Toolchain & Policy Pins
+### Toolchain & Policy Pins (`Policy v7` · `ResearchV6`)
 
+- **Track policy**: `.open-math/open-policy.json` (version `7`, SHA-256 `897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698`)
+- **Protocol commit**: `0eaa55ef6a9763a762c6997af95dd5997a31b8ca` (`ResearchV6` with paged `ResearchV5` inheritance)
 - **Lean toolchain**: `lean4:4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
 - **Mathlib**: `leanprover-community/mathlib4` @ `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`
+- **Reviewed `Policy v7` upstream libraries (`8`)**:
+  - `EthLib`: `ethereum/EthLib` @ `7e6e4b9152463e04e21d1597bcfcd17cd3ca823c`
+  - `LeanVM`: `leanEthereum/leanVM` @ `b813e6792f81be77b6b6bef8baae539a0426fe48`
+  - `CompPoly`: `Verified-zkEVM/CompPoly` @ `afb9b1363984a70f10e24bd597f6ff40ebc8afbb`
+  - `VCVio`: `Verified-zkEVM/VCVio` @ `de1c84d6a948a3f7f6b379d94dd4358904188b34`
+  - `QuantumFoundations`: `lean-crypto-foundations/QuantumFoundations` @ `5ecbeec205ce3e9e4a5b7cb900c181884856ba19`
+  - `PolyFun`: `Verified-zkEVM/PolyFun` @ `7f64d8b21a0e52d5f84b1a9477e9e65e44edf429`
+  - `OptimalOTS`: `leanEthereum/ots.golf-dev` @ `8b140a99afa5b3e0bc785ab202c7b0a9c1f7fe7c`
+  - `RiscvZkvm`: `Verified-zkEVM/riscv-zkvm` @ `b878729f3e58629819283635240d021b5f6c21ac`
 - **Allowed axioms**: `propext`, `Classical.choice`, `Quot.sound` (`sorry`, `native_decide`, and `bv_decide` are rejected)
 - **Proof checkers (five independent implementations plus `leanchecker-paranoid`)**: `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron` (`serialized-kernels-v1`)
 
@@ -286,9 +464,9 @@ def GoalT3 : Prop :=
 
 ---
 
-## 6. Frontier (Next Horizon / Policy `v7`)
+## 6. Frontier (`Policy v7` Direct `EthLib` + `LeanVM` + `CompPoly` + `VCVio` Formalization)
 
-Under Policy `v6` (`Mathlib`-only, 30 KB source cap), extension-field arithmetic over $E = \mathrm{GF}(2^{128})$, probabilistic random-permutation oracle experiments (`VCVio`), and binary-field polynomial commitment machinery (`CompPoly`) cannot be imported directly. Once pinned [`ethereum/EthLib`](https://github.com/ethereum/EthLib) baseline imports land in a Policy `v7` verifier image, **Frontier** formalization targets open up directly against upstream types:
+With the 8-library `Policy v7` verifier image live on `verified-ethereum`, extension-field arithmetic over $E = \mathrm{GF}(2^{128})$, probabilistic random-permutation oracle experiments (`VCVio` / `QuantumFoundations`), binary-field polynomial commitment machinery (`CompPoly` / `PolyFun`), and upstream `EthLib.*` + `LeanVM.*` (`Statement.*`) modules can be imported directly:
 
 - **WHIR / multilinear PCS & sumcheck soundness**: Mechanized soundness reductions and parameter-tightness theorems over concrete binary-field arithmetic ($\mathrm{GF}(2^{64})$ / $\mathrm{GF}(2^{128})$) rather than lane-only carriers.
-- **End-to-end guest execution & multi-level recursion**: Instantiating `Aggregation.Scheme` correctness/unforgeability and compositional recursion soundness across aggregation trees without hand-copied carrier abstractions.
+- **End-to-end guest execution & multi-level recursion**: Instantiating `LeanVM.Node.NodeRelation`, `Aggregation.Scheme` correctness/unforgeability, and compositional recursion soundness across aggregation trees directly against `EthLib@7e6e4b9152` and `LeanVM@b813e679`.
