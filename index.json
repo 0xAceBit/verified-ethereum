@@ -15,6 +15,23 @@
       "title": "Prove the WHIR query buffer layout of leanVM’s aggregation guest",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2135",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2135",
+        "problem": "verified-ethereum",
+        "returned_points": "335",
+        "total_award_budgets": "101025",
+        "total_awarded": "100795",
+        "total_impact_points": "2146",
+        "total_initial_points": "98649",
+        "total_note_points": "11700",
+        "total_reserved_points": "230",
+        "total_returned_points": "18769",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-414-2878fce4febb-701cd1fd303d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48155865977",
-      "updatedAt": "2026-12-08T20:51:26.108Z",
+      "updatedAt": "2026-12-08T20:51:32.414Z",
       "commentId": 7530498812,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-410-c05edbc1daa2-56a3a501880d",
