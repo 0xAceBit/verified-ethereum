@@ -15,13 +15,30 @@
       "title": "Bound calls to hash_leaf and hash_pair in leanVM's Merkle phase decoder",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1200",
+        "problem": "verified-ethereum",
+        "returned_points": "180",
+        "total_award_budgets": "72400",
+        "total_awarded": "72200",
+        "total_impact_points": "1908",
+        "total_initial_points": "70292",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "10032",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-340-4d34e278fd5e-73e308ff66ab.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47960755699",
-      "updatedAt": "2026-12-08T01:38:01.327Z",
+      "updatedAt": "2026-12-08T01:38:08.163Z",
       "commentId": 7501864710,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-341-3891c9439ba6-992bb00e915d",
