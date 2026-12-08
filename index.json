@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "pr-341-3891c9439ba6-992bb00e915d",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 341,
+      "head": "3891c9439ba69f4f7bd82d23674303e06164c46a",
+      "wallet": "0xCD9EF000DfB722CB541477c578F1E854F1d35a4E",
+      "policy": "897e6fc105cd4187dc981d79d670cecb2de2982fd238c380297e7de986128698",
+      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
+      "title": "Submission PR #341",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-341-3891c9439ba6-992bb00e915d.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47960593460",
+      "updatedAt": "2026-12-08T01:20:07.559Z",
+      "commentId": 7501585932,
+      "needsResume": true
+    },
+    {
       "id": "pr-324-8e92becdd9b8-f33678908547",
       "contract": "0xB0252576Fdd4af7d0b33Ee51242ab8aAe8Fc9CC1",
       "chainId": 61999,
@@ -10291,8 +10312,8 @@
   ],
   "mode": "live-github-studio",
   "deployment": {
-    "protocolVersion": 5,
-    "contract": "0xB0252576Fdd4af7d0b33Ee51242ab8aAe8Fc9CC1",
+    "protocolVersion": 6,
+    "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
     "problem": "verified-ethereum",
     "repository": "MuncleUscles/verified-ethereum",
     "branch": "research",
