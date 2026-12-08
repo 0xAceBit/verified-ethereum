@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Root-table relocation and local opening authentication for leanVM verifier programs",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-360-a95619be3b00-3e69b422304c"
+      ],
       "report": "reports/pr-410-c05edbc1daa2-56a3a501880d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48146785473",
-      "updatedAt": "2026-12-08T19:58:55.099Z",
+      "updatedAt": "2026-12-08T19:59:00.784Z",
       "commentId": 7529212788,
       "needsResume": true
     },
