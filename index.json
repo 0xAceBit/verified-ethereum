@@ -15,6 +15,23 @@
       "title": "Exact digest-cache support for replaying an accepted leanVM Merkle opening",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "525",
+        "problem": "verified-ethereum",
+        "returned_points": "45",
+        "total_award_budgets": "99925",
+        "total_awarded": "99725",
+        "total_impact_points": "2105",
+        "total_initial_points": "97620",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "18620",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-396-7ba781809962-cc359b1819c8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48106035073",
-      "updatedAt": "2026-12-08T16:41:15.674Z",
+      "updatedAt": "2026-12-08T16:41:21.886Z",
       "commentId": 7523456648,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-394-da7176f68ba4-c09c2bc07239",
