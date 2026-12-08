@@ -15,6 +15,23 @@
       "title": "leanVM Rust Transcript::merkle (pruned Merkle opening) equals the imported openWith: same verdict, same paths, same bytes left, and no panic",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "2071",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2151",
+        "problem": "verified-ethereum",
+        "returned_points": "191",
+        "total_award_budgets": "85875",
+        "total_awarded": "85675",
+        "total_impact_points": "1908",
+        "total_initial_points": "83767",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14507",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-366-aa3ce3f8c5df-9ba12275c7f5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48001300802",
-      "updatedAt": "2026-12-08T06:49:32.575Z",
+      "updatedAt": "2026-12-08T06:49:38.756Z",
       "commentId": 7508071572,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-337-db8563c0aa81-d9e73fe5f603",
