@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM keccak.rs verify_layer tail (L153-200) refines verifyKeccakLayer's tail",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-76-ddda5921ede3-2b77fc2d6324",
+        "pr-133-b74b59df301f-8f34a0092fac"
+      ],
       "report": "reports/pr-176-aa59f6ba410d-65b3345ef81c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48015787203",
-      "updatedAt": "2026-12-08T10:01:50.039Z",
+      "updatedAt": "2026-12-08T10:01:55.547Z",
       "commentId": 7513135898,
       "needsResume": true
     },
