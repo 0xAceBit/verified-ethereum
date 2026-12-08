@@ -15,6 +15,23 @@
       "title": "Construct valid leaf positions for every intermediate leanVM wire phase size",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "525",
+        "problem": "verified-ethereum",
+        "returned_points": "45",
+        "total_award_budgets": "81775",
+        "total_awarded": "81575",
+        "total_impact_points": "1908",
+        "total_initial_points": "79667",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "13287",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-351-a6bef074ce79-80ca399df086.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47966498643",
-      "updatedAt": "2026-12-08T03:00:28.475Z",
+      "updatedAt": "2026-12-08T03:00:34.502Z",
       "commentId": 7502940508,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-353-9325c41e77f6-6946cfd82ccf",
