@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust transcript API (next_scalar, sample, grind_check, commitment read, merkle, new, finish) simulates the imported run on all five constructors",
       "status": "credited",
-      "points": "260",
+      "points": "283",
       "walletTotalPoints": {
         "impact_points": "80",
         "initial_points": "2713",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "23",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-370-f08c59128885-5f0eee6e2990",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "42",
+        "returned_points": "23",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-370-f08c59128885-5f0eee6e2990.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48015787203",
-      "updatedAt": "2026-12-08T10:17:50.583Z",
+      "updatedAt": "2026-12-08T10:17:57.736Z",
       "commentId": 7510300970,
       "needsResume": true
     },
