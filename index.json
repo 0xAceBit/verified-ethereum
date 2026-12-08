@@ -15,6 +15,23 @@
       "title": "EIP-8141 / EIP-8250 EthLib FrameFees & FrameGas conformance: escrow wei conservation, GASPRICE bounds, uncapped refund exactness, and calldata floor dominance",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "550",
+        "problem": "verified-ethereum",
+        "returned_points": "110",
+        "total_award_budgets": "89425",
+        "total_awarded": "89225",
+        "total_impact_points": "2105",
+        "total_initial_points": "87120",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "15020",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-372-40ba66183b60-4db54d747042.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48021514461",
-      "updatedAt": "2026-12-08T11:02:01.197Z",
+      "updatedAt": "2026-12-08T11:02:06.975Z",
       "commentId": 7511169171,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-246-a351eed0c4ee-f7dc7a7361fd",
