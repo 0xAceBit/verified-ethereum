@@ -15,6 +15,23 @@
       "title": "Exact ordered Keccak request trace of the leanVM opening phase",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "85400",
+        "total_awarded": "85200",
+        "total_impact_points": "1908",
+        "total_initial_points": "83292",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14412",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-337-db8563c0aa81-d9e73fe5f603.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47985173156",
-      "updatedAt": "2026-12-08T05:14:17.682Z",
+      "updatedAt": "2026-12-08T05:14:24.176Z",
       "commentId": 7506455456,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-344-22959bb00c70-3cd5054947f6",
