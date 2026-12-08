@@ -15,6 +15,23 @@
       "title": "EIP-8141 HASCLAIM is sound for leanSPHINCS 0x81a3: in any frame transaction EthLib accepts, every answer 1 comes from a proof frame with a verifying signature",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "8775",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8775",
+        "problem": "verified-ethereum",
+        "returned_points": "3095",
+        "total_award_budgets": "88250",
+        "total_awarded": "87955",
+        "total_impact_points": "2001",
+        "total_initial_points": "85954",
+        "total_note_points": "11700",
+        "total_reserved_points": "295",
+        "total_returned_points": "14794",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-369-9a0ee58ae420-ed7bfc35058a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48015437472",
-      "updatedAt": "2026-12-08T09:45:16.415Z",
+      "updatedAt": "2026-12-08T09:45:24.793Z",
       "commentId": 7510272535,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-205-634f28ee8f4d-e8ae44f2c5f7",
