@@ -15,6 +15,23 @@
       "title": "Merkle opening authentication factors through the query support in leanVM",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "675",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "675",
+        "problem": "verified-ethereum",
+        "returned_points": "75",
+        "total_award_budgets": "100075",
+        "total_awarded": "99875",
+        "total_impact_points": "2105",
+        "total_initial_points": "97770",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "18650",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-408-6b8e31f18928-8c995f67c372.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48133313764",
-      "updatedAt": "2026-12-08T18:57:07.617Z",
+      "updatedAt": "2026-12-08T18:57:13.182Z",
       "commentId": 7527254732,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-405-e38020a21a3b-7f1f4600c2a3",
