@@ -15,6 +15,23 @@
       "title": "Exact flag closure and marked-leaf authentication in the leanVM aggregation guest's Merkle cap",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "verified-ethereum",
+        "returned_points": "75",
+        "total_award_budgets": "101250",
+        "total_awarded": "101050",
+        "total_impact_points": "2166",
+        "total_initial_points": "98884",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "18824",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-412-5abb0f93d80c-8c90faec2a5b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48155865977",
-      "updatedAt": "2026-12-08T21:02:53.839Z",
+      "updatedAt": "2026-12-08T21:02:59.652Z",
       "commentId": 7530522091,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-410-c05edbc1daa2-56a3a501880d",
