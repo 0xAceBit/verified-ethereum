@@ -15,13 +15,30 @@
       "title": "LeanVM zkDSL placeholder substitution preserves quoted runs and resets at newline",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "87150",
+        "total_awarded": "86950",
+        "total_impact_points": "2001",
+        "total_initial_points": "84949",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14669",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-368-41a1ba35196a-ff11b8874875.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48009991667",
-      "updatedAt": "2026-12-08T08:38:50.026Z",
+      "updatedAt": "2026-12-08T08:38:56.557Z",
       "commentId": 7509427655,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-345-0f1d3f4be1e6-2833c58e712f",
