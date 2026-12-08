@@ -15,6 +15,23 @@
       "title": "Frame mode 5 is both EIP-8288's dependency frame and EIP-8209's COMMIT, and EIP-8141's nonce bound excludes EIP-8266's sentinel",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1525",
+        "problem": "verified-ethereum",
+        "returned_points": "305",
+        "total_award_budgets": "89875",
+        "total_awarded": "89675",
+        "total_impact_points": "2105",
+        "total_initial_points": "87570",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "15110",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-362-625e7b495392-16cb087a01d0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48022168216",
-      "updatedAt": "2026-12-08T11:23:45.500Z",
+      "updatedAt": "2026-12-08T11:23:53.191Z",
       "commentId": 7506641505,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-231-329154a82797-39380b40a47f",
