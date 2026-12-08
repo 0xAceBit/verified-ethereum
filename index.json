@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust clmul, spread, reduce, base_mul and K::square (field.rs) are the GF(2)[x] product, square and remainder mod x^64+x^4+x^3+x+1 on every u64 pair",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-335-43008a5c20d8-2ca3b1db40bd.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48012485404",
-      "updatedAt": "2026-12-08T09:07:37.648Z",
+      "updatedAt": "2026-12-08T09:07:41.404Z",
       "commentId": 7511381499,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-296-9b55a0987ad3-13f8cbd1c78f",
