@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-409-5bee9ce2526d-91e67837619a",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-370-f08c59128885-5f0eee6e2990",
+            "points": "21",
+            "reason_excerpt": "The proof body of Sc.result uses pr-370 substantively. Tr.Rel is the state relation inside the definition of Sim. Tr.next_scalar, Tr.sample and Tr.grind_check are the transcript calls in every Rust model. Tr.result supplies sim_read, sim_sample and sim_grind, which every loop and reduction lemma (scalars, samples, sumcheck_round_poly, sumcheck, read_ood, ring_switch) builds on. Without it the loop-level results would rest on assumed transcript steps. The dependency is single-call Rust-to-specification conformance infrastructure, which is known mathematics, so it earns modest infrastructure cre",
+            "reason_hash": "1c396da7d91cf83267ac143dd6708e204315828b297c13250af198aa4c62fcd3"
+          }
+        ],
+        "reason": "Use of pr-370 is necessary and genuine: its Rel, Step and result theorem underpin every simulation in the downstream result, and this was independently verified. It is transcript-call infrastructure, however, and downstream the loops, usize/u128 reductions and ring_switch carry the new mathematical content. Band 1 fits. No higher band is warranted, and the rest of the reserve is not spent."
+      },
       "dependencies": [
         "pr-370-f08c59128885-5f0eee6e2990"
       ],
       "report": "reports/pr-409-5bee9ce2526d-91e67837619a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48139728757",
-      "updatedAt": "2026-12-08T19:35:34.467Z",
+      "updatedAt": "2026-12-08T19:35:42.618Z",
       "commentId": 7528198502,
       "needsResume": true
     },
