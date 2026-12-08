@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Root-table relocation and local opening authentication for leanVM verifier programs",
       "status": "credited",
-      "points": "120",
+      "points": "130",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "795",
@@ -35,15 +35,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "10",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-410-c05edbc1daa2-56a3a501880d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "10",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-410-c05edbc1daa2-56a3a501880d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48155865977",
-      "updatedAt": "2026-12-08T20:53:11.525Z",
+      "updatedAt": "2026-12-08T20:53:17.633Z",
       "commentId": 7529212788,
       "needsResume": true
     },
