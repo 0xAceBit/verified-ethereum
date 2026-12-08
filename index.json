@@ -15,6 +15,23 @@
       "title": "EIP-8052's Keccak-PRNG pseudo-code resets its counter in every extract: the hash-to-point as written returns a constant polynomial or never returns",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1375",
+        "problem": "verified-ethereum",
+        "returned_points": "275",
+        "total_award_budgets": "85250",
+        "total_awarded": "85050",
+        "total_impact_points": "1908",
+        "total_initial_points": "83142",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14382",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-344-22959bb00c70-3cd5054947f6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/47985173156",
-      "updatedAt": "2026-12-08T05:04:55.296Z",
+      "updatedAt": "2026-12-08T05:05:02.111Z",
       "commentId": 7506296130,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-342-844e7c2d2b5b-7b48e7f2f17e",
