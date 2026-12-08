@@ -15,6 +15,23 @@
       "title": "leanVM's product sumcheck round: the folded product is the interpolating quadratic, and a wrong quadratic survives at most two challenges",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "60",
+        "initial_points": "1900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1960",
+        "problem": "verified-ethereum",
+        "returned_points": "320",
+        "total_award_budgets": "89575",
+        "total_awarded": "89375",
+        "total_impact_points": "2105",
+        "total_initial_points": "87270",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "15050",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-246-a351eed0c4ee-f7dc7a7361fd.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48021514461",
-      "updatedAt": "2026-12-08T11:04:49.932Z",
+      "updatedAt": "2026-12-08T11:04:55.653Z",
       "commentId": 7514182156,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-372-40ba66183b60-4db54d747042",
