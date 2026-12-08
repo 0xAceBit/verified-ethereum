@@ -86,6 +86,34 @@
       "statement_hash": "9267db1cf0706de3a5c16ec7fd5cd8f4978f59e9f38140284acb1344a66372e9",
       "bonus_points": 2000,
       "reserve_bps": 4000
+    },
+    {
+      "id": "ve-leanpcs-proof-frame-elision-bridge",
+      "title": "EIP-8141/8288 Proof-Frame Signature-Hash Witness Elision Invariance & Anchored TxHash Binding",
+      "statement_hash": "0c93f55c4aa2ebb5b3e884c4d444c721a470b85b47a08110482e595abd29e71f",
+      "bonus_points": 2500,
+      "reserve_bps": 4000
+    },
+    {
+      "id": "ve-mulfield-gf128-tower-wire-algebra",
+      "title": "MULFIELD / leanPCS GF(2^64) -> GF(2^128) Binary Tower Wire Codec, XOR Addition & Karatsuba Product Laws",
+      "statement_hash": "17a395415a6b7bcc8c6c74b02b88b0757a8c03ca4d61f7941314ddda8d129faf",
+      "bonus_points": 2000,
+      "reserve_bps": 3500
+    },
+    {
+      "id": "ve-leanpcs-ood-multilinear-consistency",
+      "title": "leanPCS GF(2^128) Multilinear Extension Lagrange Kernel, Hypercube Uniqueness & OOD eqEval Symmetry",
+      "statement_hash": "9f104ddaaab9fbe732c3c921fa93a8e4cf67b69a6e7a162ccbad6f18ec9eb7bd",
+      "bonus_points": 2500,
+      "reserve_bps": 4000
+    },
+    {
+      "id": "ve-leanvm-whir-novel-fold-algebra",
+      "title": "WHIR / leanPCS CWYZ26 Multi-Round Affine Row Folding & Binary-Subspace Novel-Basis Split Consistency",
+      "statement_hash": "11334a4ff058af27080e0a92920f9ba7f41b2d1f09c4ce89e4f20683545bdd5c",
+      "bonus_points": 2800,
+      "reserve_bps": 4500
     }
   ],
   "checker": "serialized-kernels-v1"
