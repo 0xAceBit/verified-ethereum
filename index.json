@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust verify_whir level loop with its final level transcribed refines Whir.lean's whirLevels and verifyWhir: #200's hypothesis hF proved",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-200-f4755d634222-9c999446a0f6"
+      ],
       "report": "reports/pr-205-634f28ee8f4d-e8ae44f2c5f7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48014761560",
-      "updatedAt": "2026-12-08T09:23:49.200Z",
+      "updatedAt": "2026-12-08T09:23:55.321Z",
       "commentId": 7512091406,
       "needsResume": true
     },
