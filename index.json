@@ -15,6 +15,23 @@
       "title": "leanVM's Rust Transcript::merkle, MerklePath::root and finish's opening check refine a pure form of Transcript.lean's .query step, over any shared hash",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "652",
+        "initial_points": "7622",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8274",
+        "problem": "verified-ethereum",
+        "returned_points": "1162",
+        "total_award_budgets": "86350",
+        "total_awarded": "86150",
+        "total_impact_points": "1908",
+        "total_initial_points": "84242",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14602",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-297-90c47de16b4f-bb009b17dc67.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48002425593",
-      "updatedAt": "2026-12-08T07:30:03.993Z",
+      "updatedAt": "2026-12-08T07:30:11.332Z",
       "commentId": 7507422250,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-367-53b83790368d-421883db6ce4",
