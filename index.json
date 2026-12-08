@@ -15,6 +15,23 @@
       "title": "Recover direct leanVM verification from an accepted deferred bytecode check",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4525",
+        "problem": "verified-ethereum",
+        "returned_points": "1285",
+        "total_award_budgets": "89200",
+        "total_awarded": "89000",
+        "total_impact_points": "2105",
+        "total_initial_points": "86895",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "14975",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-371-022aa377cedf-b5a3f1395f3c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48019881229",
-      "updatedAt": "2026-12-08T10:31:08.682Z",
+      "updatedAt": "2026-12-08T10:31:14.682Z",
       "commentId": 7510935415,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-370-f08c59128885-5f0eee6e2990",
