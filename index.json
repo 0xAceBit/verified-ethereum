@@ -15,15 +15,32 @@
       "title": "leanVM aggregation trees bind the DA digest to zero or an opened DaClaim, or expose a hash collision",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "99925",
+        "total_awarded": "99725",
+        "total_impact_points": "2105",
+        "total_initial_points": "97620",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "18620",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-17-05e2b648fc4d-e4b0eb1322ed"
       ],
       "report": "reports/pr-405-e38020a21a3b-7f1f4600c2a3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48127192873",
-      "updatedAt": "2026-12-08T18:24:53.629Z",
+      "updatedAt": "2026-12-08T18:25:00.846Z",
       "commentId": 7526407033,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-379-41f1234e1c32-218c0ab2ca33",
