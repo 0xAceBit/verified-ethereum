@@ -15,6 +15,23 @@
       "title": "MULFIELD leanPCS GF(2^128) tower wire codec, XOR addition and Karatsuba",
       "status": "credited",
       "points": "2475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2475",
+        "problem": "verified-ethereum",
+        "returned_points": "795",
+        "total_award_budgets": "92575",
+        "total_awarded": "92375",
+        "total_impact_points": "2105",
+        "total_initial_points": "90270",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "15950",
+        "transferable": false
+      },
       "awardBudget": "2475",
       "initialPaid": "1680",
       "impactReserve": "795",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-387-94ce8598e699-98f305a8be33.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48076667165",
-      "updatedAt": "2026-12-08T14:18:51.074Z",
+      "updatedAt": "2026-12-08T14:18:57.095Z",
       "commentId": 7519358385,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-298-9404196d45cf-094f9f1d3561",
