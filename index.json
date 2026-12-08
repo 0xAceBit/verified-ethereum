@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-363-673d7a26d2d2-df4fcac8331d",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-228-4ddef9032c4f-e06ee16d3c01",
+            "points": "62",
+            "reason_excerpt": "The proof of Ag.recompute_eq calls BytecodeGrouped.result at upstream's field E. It uses the result to show that the grouped Rust evaluator does not panic on the 2^n shape and returns the multilinear extension of the table, with bg_mle linking the dependency's multilinearEval to upstream's. Item 4 (verify returns true iff the deferred claim Holds) depends on this. Without it the evaluator would have to be assumed or re-proved, and the grouped-evaluator proof is substantial and not routine to replace. It is formalization of existing Rust code, so it earns infrastructure credit rather than disco",
+            "reason_hash": "86310e43ee556799f90cef474b9fff06a5ff6acb40cc94829e0b229bc0a47f0c"
+          },
+          {
+            "band": 1,
+            "id": "pr-117-01be14e0c117-d04f267a6d85",
+            "points": "31",
+            "reason_excerpt": "The downstream model reuses pr-117's cell-level definitions (le, ofLe, cellBytes, claimCells, hashToScalars, claimListDigest). The proof of cl_dig invokes the first conjunct of Sd.claim_list_digest to get the bytes each claim list hashes, which feeds items 1 and 2. This is real proof-body use. But it is known layout and binding infrastructure, and a fair amount of it could be re-derived. The downstream also restates the defining equations itself and proves its own byte lemmas (ofLe_le, le16, hs_dB). That makes it useful but replaceable infrastructure, so band 1.",
+            "reason_hash": "a4dd1fbb812213bba87f8fca74f2361df1e420b355965440020395c07578d013"
+          }
+        ],
+        "reason": "Both dependencies are used in the proof body of Ag.result, not just cited. pr-228 carries the substantive recompute/evaluator step in item 4, so it gets band 2. pr-117 supplies the claim-list byte layout and cell model, so it gets band 1. This uses 3 of the 3 allowed bands. Neither record is credited with discovery, since both are formalizations of existing Rust behavior. The allocation does not depend on wallet or account identity."
+      },
       "dependencies": [
         "pr-117-01be14e0c117-d04f267a6d85",
         "pr-228-4ddef9032c4f-e06ee16d3c01"
       ],
       "report": "reports/pr-363-673d7a26d2d2-df4fcac8331d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48005932451",
-      "updatedAt": "2026-12-08T07:50:44.997Z",
+      "updatedAt": "2026-12-08T07:50:53.092Z",
       "commentId": 7506955538,
       "needsResume": true
     },
