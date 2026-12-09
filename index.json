@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-420-9f5fae56a03f-c34fe843e13e",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-409-5bee9ce2526d-91e67837619a",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse is demonstrated in sim_turn: Sc.sim_sumcheck discharges the sumcheck simulation, Sc.sim_scalars handles all three child-table reads, and Sc.sim_samples and Sc.sim_bind establish challenge sampling and continuation-preserving composition. These results feed sim_layers and sim_gkr, rather than serving only as imports or the final uses wrapper. Replacing this dependency would require reproving implementation-to-specification simulations, not substituting routine library facts. The transcript-loop layer and the downstream GKR layer have distinct mathematical obligations, so the e",
+            "reason_hash": "2c4252d89e758a780f14480cdc37b2034cc566f39031d32dbf63f141fa069292"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The downstream independently proves the GKR layer traversal, product checks, multilinear-evaluation compatibility and length invariants; the award credits only the earlier simulation results actually reused. No circular attribution or duplicated award is established. The remaining 33 points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
+      },
       "dependencies": [
         "pr-409-5bee9ce2526d-91e67837619a"
       ],
       "report": "reports/pr-420-9f5fae56a03f-c34fe843e13e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
-      "updatedAt": "2026-12-09T00:37:12.752Z",
+      "updatedAt": "2026-12-09T00:37:19.326Z",
       "commentId": 7535442436,
       "needsResume": true
     },
