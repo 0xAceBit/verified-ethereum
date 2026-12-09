@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust verify_gkr_grand_products simulates the imported verifyGkrGrandProducts under run, with no hypotheses; multilinear_eval, eq_kernel, dot, index_mle",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-420-9f5fae56a03f-c34fe843e13e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
-      "updatedAt": "2026-12-09T00:30:42.933Z",
+      "updatedAt": "2026-12-09T00:30:48.854Z",
       "commentId": 7535442436,
       "needsResume": true
     },
