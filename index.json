@@ -15,6 +15,23 @@
       "title": "Exact soundness and tight carry-bleed threshold for packed carryless multiplication, pentanomial reduction, and Karatsuba over leanPCS MULFIELD GF(2^128)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "625",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "625",
+        "problem": "verified-ethereum",
+        "returned_points": "65",
+        "total_award_budgets": "108225",
+        "total_awarded": "107895",
+        "total_impact_points": "2345",
+        "total_initial_points": "105550",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "19910",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-436-3557a5b6994a-225908f46a8f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48208149008",
-      "updatedAt": "2026-12-09T03:15:08.243Z",
+      "updatedAt": "2026-12-09T03:15:14.412Z",
       "commentId": 7538471302,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-435-c9f9bc06a8f7-caea3dcc0477",
