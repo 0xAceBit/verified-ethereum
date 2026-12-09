@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Completeness of leanVM's bytecode-claim batching: honest hints defer a holding claim for every nonce that passes the grind",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-391-ff0054499c57-824cd2aa2acf"
       ],
       "report": "reports/pr-421-9d6b12d68696-c0547ba42f6b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
-      "updatedAt": "2026-12-09T00:23:02.486Z",
+      "updatedAt": "2026-12-09T00:23:08.722Z",
       "commentId": 7535394251,
       "needsResume": true
     },
