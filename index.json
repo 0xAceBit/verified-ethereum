@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-439-8dcab9d2c31a-0983b507aa61",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "31",
+            "reason_excerpt": "The exact verified sumcheck theorem is applied at each GKR step to the transcript-shifted adaptive prover and the low-degree layer summand, supplying the m*2^s error contribution. This is meaningful proof reuse, not merely a citation or import. However, sumcheck soundness is known infrastructure used in its standard GKR role; it is replaceable by a separate proof, while the downstream result supplies the transcript shifts, layer identities and whole-walk composition. The evidence supports modest infrastructure impact, not discovery credit or a higher band.",
+            "reason_hash": "090081fb0a8090cfe144b19363a4ab4d58d3d8854db1780697ff68fad1701d8a"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point reserve. The evidence establishes concrete mathematical use without establishing artificial splitting, circular attribution or duplicate allocation. Repeated applications within the same downstream proof are credited together, not separately. The remaining 64 reserve points return to the downstream contributor; the existing 380-point upfront payout and fixed 475-point total budget remain unchanged. No recursive propagation occurs."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9"
       ],
       "report": "reports/pr-439-8dcab9d2c31a-0983b507aa61.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48223244883",
-      "updatedAt": "2026-12-09T04:21:29.055Z",
+      "updatedAt": "2026-12-09T04:21:35.872Z",
       "commentId": 7539703123,
       "needsResume": true
     },
