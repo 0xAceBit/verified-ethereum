@@ -15,6 +15,23 @@
       "title": "Elide unused commitment-table entries in the imported leanVM verifier",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1030",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1030",
+        "problem": "verified-ethereum",
+        "returned_points": "130",
+        "total_award_budgets": "110975",
+        "total_awarded": "110645",
+        "total_impact_points": "2459",
+        "total_initial_points": "108186",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20346",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-451-c8f261e53b44-122980b0603d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48261142711",
-      "updatedAt": "2026-12-09T08:43:19.269Z",
+      "updatedAt": "2026-12-09T08:43:25.104Z",
       "commentId": 7545092996,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-452-ddc56748bcb8-3acab93a5f71",
