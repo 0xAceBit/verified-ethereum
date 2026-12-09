@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-445-9a67a8b2f84f-6f7ccbdfd915",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "21",
+            "reason_excerpt": "The verified proof applies this artifact's sumcheck soundness theorem to the shifted adaptive prover, with count 4 and a degree-3 honest table summand, supplying the 3n component of the downstream error bound. This is substantive mathematical reuse, not merely an import or citation. However, it supplies known generic sumcheck infrastructure; the downstream proof separately establishes the multi-height cube identity, degree bounds, xi batching and final-check connection. Replacing it would require another formal sumcheck soundness proof, but the evidence supports modest infrastructure impact ra",
+            "reason_hash": "5dc68854725e8de248cae99af54d19d396b742847e0404a60df186561a334de1"
+          }
+        ],
+        "reason": "Award one band, paying 21 points from the existing 65-point attribution reserve. The dependency and caller address distinct mathematical obligations, with no demonstrated artificial splitting, circular attribution or duplicate allocation. The remaining 44 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. No additional bands are justified."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9"
       ],
       "report": "reports/pr-445-9a67a8b2f84f-6f7ccbdfd915.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48243917970",
-      "updatedAt": "2026-12-09T06:42:26.547Z",
+      "updatedAt": "2026-12-09T06:42:32.451Z",
       "commentId": 7541096030,
       "needsResume": true
     },
