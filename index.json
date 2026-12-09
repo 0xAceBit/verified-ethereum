@@ -15,13 +15,30 @@
       "title": "EIP-8298 irreversible ECDSA retirement: machine-checked closure and immutability (Target 2)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "110275",
+        "total_awarded": "109880",
+        "total_impact_points": "2438",
+        "total_initial_points": "107442",
+        "total_note_points": "11700",
+        "total_reserved_points": "395",
+        "total_returned_points": "20162",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-442-6e4bc798c238-e542156c15e3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48235000883",
-      "updatedAt": "2026-12-09T06:05:02.228Z",
+      "updatedAt": "2026-12-09T06:05:14.050Z",
       "commentId": 7541224942,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-445-9a67a8b2f84f-6f7ccbdfd915",
