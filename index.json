@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-430-d7dffe1a07c8-bbd429b2ef12",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-423-d05f3ea54212-7096fcc50e31",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof applies Kk.sim_layers to simulate all twelve verifier layers and Kk.lay_shape to preserve 1600 position weights and 16 instance weights. These facts support both opening simulations and establish that the final multilinear evaluation's size check passes. Replacing this dependency would require reproving the specialized layer simulation and shape invariants, not merely substituting standard library facts. The vacuous uses @Kk.result wrapper earns no credit; the substantive applications do.",
+            "reason_hash": "3aa60a9a8e9fd8d60308f378053dd11ba57c61f4291c1dea8552021d4c0802a2"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The layer theorem and whole-verifier theorem have distinct mathematical scopes, and the demonstrated composition supports meaningful modular reuse rather than citation-only or artificial splitting. No circular attribution is evidenced. Repeated multilinear-evaluation and logarithm results receive no additional credit. The evidence supports band2, but not unusually strong band3 impact."
+      },
       "dependencies": [
         "pr-423-d05f3ea54212-7096fcc50e31"
       ],
       "report": "reports/pr-430-d7dffe1a07c8-bbd429b2ef12.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48223244883",
-      "updatedAt": "2026-12-09T04:09:34.156Z",
+      "updatedAt": "2026-12-09T04:09:43.220Z",
       "commentId": 7539650945,
       "needsResume": true
     },
