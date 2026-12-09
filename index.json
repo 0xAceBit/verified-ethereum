@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-423-d05f3ea54212-7096fcc50e31",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-409-5bee9ce2526d-91e67837619a",
+            "points": "86",
+            "reason_excerpt": "Substantive compositional reuse: the downstream layer proof applies the earlier simulation lemmas to both sumchecks, the 47- and 3-scalar reads, grinding checks, challenge sampling and sequencing. Its layer and iteration conclusions use the earlier Sim relation. These applications discharge operational simulation obligations rather than merely supplying an import or citation; the redundant final uses wrapper is not the basis for credit. Replacing this dependency would require re-establishing transcript and sumcheck conformance, not simply substituting routine algebraic infrastructure.",
+            "reason_hash": "f3e9dd17ddff09624c86115daad0dbd4f057a277b220107f0b02ba6fae25c7da"
+          }
+        ],
+        "reason": "Award two bands, totaling 86 points from the existing 130-point reserve; return the remaining 44 points to the downstream contributor, leaving the upfront payout unchanged. The bounded dependency excerpt identifies a general transcript-loop simulation artifact, and the downstream proof concretely demonstrates its reuse in a distinct Keccak-layer conformance result. This supports a meaningful modular boundary rather than artificial splitting. No circular attribution or duplicated proof of the credited simulation results is demonstrated. This is formalization impact, not discovery credit for kno"
+      },
       "dependencies": [
         "pr-409-5bee9ce2526d-91e67837619a"
       ],
       "report": "reports/pr-423-d05f3ea54212-7096fcc50e31.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48192880754",
-      "updatedAt": "2026-12-09T01:13:14.255Z",
+      "updatedAt": "2026-12-09T01:13:21.271Z",
       "commentId": 7536065055,
       "needsResume": true
     },
