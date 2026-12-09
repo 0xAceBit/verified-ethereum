@@ -15,6 +15,23 @@
       "title": "leanVM's Rust product_sumcheck is complete against the pinned sumcheck verifier: every round accepted, final claim scale·ã(r)·b̃(r)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1145",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1145",
+        "problem": "verified-ethereum",
+        "returned_points": "125",
+        "total_award_budgets": "107750",
+        "total_awarded": "107420",
+        "total_impact_points": "2345",
+        "total_initial_points": "105075",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "19815",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-434-a067abc29b7d-667f26e17c03.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48208149008",
-      "updatedAt": "2026-12-09T02:55:36.824Z",
+      "updatedAt": "2026-12-09T02:55:43.268Z",
       "commentId": 7538298725,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-433-79a03c6700fb-164cf9152228",
