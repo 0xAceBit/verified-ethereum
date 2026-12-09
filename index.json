@@ -15,6 +15,23 @@
       "title": "Exact shared product scans for leanVM table sumcheck weights",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "7225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "7225",
+        "problem": "verified-ethereum",
+        "returned_points": "1825",
+        "total_award_budgets": "109400",
+        "total_awarded": "108975",
+        "total_impact_points": "2407",
+        "total_initial_points": "106568",
+        "total_note_points": "11700",
+        "total_reserved_points": "425",
+        "total_returned_points": "19988",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-440-146ff5dd3904-941b4079dc36.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48223244883",
-      "updatedAt": "2026-12-09T04:33:25.511Z",
+      "updatedAt": "2026-12-09T04:33:31.107Z",
       "commentId": 7539972306,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-430-d7dffe1a07c8-bbd429b2ef12",
