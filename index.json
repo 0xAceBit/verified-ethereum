@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust verify_layer (Keccak reduction verifier) simulates the imported verifyKeccakLayer under run, and its iteration simulates keccakLayers",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "520",
+      "awardBudget": "650",
+      "initialPaid": "520",
+      "impactReserve": "130",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-409-5bee9ce2526d-91e67837619a"
       ],
       "report": "reports/pr-423-d05f3ea54212-7096fcc50e31.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48192880754",
-      "updatedAt": "2026-12-09T01:11:39.082Z",
+      "updatedAt": "2026-12-09T01:11:46.410Z",
       "commentId": 7536065055,
       "needsResume": true
     },
