@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust verify_keccak and open (the Keccak reduction verifier) simulate the imported verifyKeccak and keccakOpen under run at the deployed depth",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-423-d05f3ea54212-7096fcc50e31"
+      ],
       "report": "reports/pr-430-d7dffe1a07c8-bbd429b2ef12.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48223244883",
-      "updatedAt": "2026-12-09T04:01:01.592Z",
+      "updatedAt": "2026-12-09T04:01:07.035Z",
       "commentId": 7539650945,
       "needsResume": true
     },
