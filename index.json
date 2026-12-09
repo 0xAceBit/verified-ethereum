@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's bus GKR walk is sound: wrong grand-product roots reach the leaf tables' extensions for at most (D^2+2)/2^128 of the challenges",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9"
       ],
       "report": "reports/pr-439-8dcab9d2c31a-0983b507aa61.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48223244883",
-      "updatedAt": "2026-12-09T04:19:28.784Z",
+      "updatedAt": "2026-12-09T04:19:35.940Z",
       "commentId": 7539703123,
       "needsResume": true
     },
