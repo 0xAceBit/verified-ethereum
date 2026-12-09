@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-421-9d6b12d68696-c0547ba42f6b",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-391-ff0054499c57-824cd2aa2acf",
+            "points": "31",
+            "reason_excerpt": "The downstream proof uses the dependency in its proof body. It instantiates leanPcs_multilinearEval_lagrange_and_ood_eq three times: (a) the length of eqKernel, (b) the Lagrange identity multilinearEval T z = dot T (eqKernel z), and (c) multilinearEval (eqKernel z) r = eqEval z r. These facts turn the holding child claims into the batching sumcheck's starting claim (hclaim). They also match the weight table's extension to batchedBytecodeWeight at the final check (hweight). The use is real and not a bare citation, and the facts are stated over the pinned leanVM definitions, so reuse spares a re",
+            "reason_hash": "775ce2fd2e13d6383aa90370f3b08dab7b68af98371d4901c932862dbb55fd68"
+          }
+        ],
+        "reason": "Only one eligible dependency exists, and the verified proof body uses it in the way described. The downstream result's core contributions are its own: the characteristic-two round identity instance, the transcript induction, and the nonce dichotomy. The dependency supplies routine, known multilinear identities, so I allocate one band of the three-band ceiling. I leave the rest of the reserve unspent, and it returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-391-ff0054499c57-824cd2aa2acf"
       ],
       "report": "reports/pr-421-9d6b12d68696-c0547ba42f6b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
-      "updatedAt": "2026-12-09T00:25:40.656Z",
+      "updatedAt": "2026-12-09T00:25:47.235Z",
       "commentId": 7535394251,
       "needsResume": true
     },
