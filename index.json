@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-420-9f5fae56a03f-c34fe843e13e",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 420,
+      "head": "9f5fae56a03f73dd71c34c71f7f7ec596ca6d0b4",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
+      "protocolCommit": "bbc8ea8ac7a7b9c856eaedb01a9b18baa63c4c0a",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM Rust verify_gkr_grand_products simulates the imported verifyGkrGrandProducts under run, with no hypotheses; multilinear_eval, eq_kernel, dot, index_mle",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "143",
+        "initial_points": "3420",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3563",
+        "problem": "verified-ethereum",
+        "returned_points": "260",
+        "total_award_budgets": "103850",
+        "total_awarded": "103460",
+        "total_impact_points": "2166",
+        "total_initial_points": "101294",
+        "total_note_points": "11700",
+        "total_reserved_points": "390",
+        "total_returned_points": "19154",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-420-9f5fae56a03f-c34fe843e13e",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-409-5bee9ce2526d-91e67837619a",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse is demonstrated in sim_turn: Sc.sim_sumcheck discharges the sumcheck simulation, Sc.sim_scalars handles all three child-table reads, and Sc.sim_samples and Sc.sim_bind establish challenge sampling and continuation-preserving composition. These results feed sim_layers and sim_gkr, rather than serving only as imports or the final uses wrapper. Replacing this dependency would require reproving implementation-to-specification simulations, not substituting routine library facts. The transcript-loop layer and the downstream GKR layer have distinct mathematical obligations, so the e",
+            "reason_hash": "2c4252d89e758a780f14480cdc37b2034cc566f39031d32dbf63f141fa069292"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The downstream independently proves the GKR layer traversal, product checks, multilinear-evaluation compatibility and length invariants; the award credits only the earlier simulation results actually reused. No circular attribution or duplicated award is established. The remaining 33 points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
+      },
+      "dependencies": [
+        "pr-409-5bee9ce2526d-91e67837619a"
+      ],
+      "report": "reports/pr-420-9f5fae56a03f-c34fe843e13e.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
+      "updatedAt": "2026-12-09T00:49:38.716Z",
+      "commentId": 7535442436,
+      "needsResume": true
+    },
+    {
       "id": "pr-422-5983c5bd3060-51455ea331bb",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -117,70 +181,6 @@
       "updatedAt": "2026-12-09T00:39:34.736Z",
       "commentId": 7535394251,
       "needsResume": false
-    },
-    {
-      "id": "pr-420-9f5fae56a03f-c34fe843e13e",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 420,
-      "head": "9f5fae56a03f73dd71c34c71f7f7ec596ca6d0b4",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
-      "protocolCommit": "bbc8ea8ac7a7b9c856eaedb01a9b18baa63c4c0a",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM Rust verify_gkr_grand_products simulates the imported verifyGkrGrandProducts under run, with no hypotheses; multilinear_eval, eq_kernel, dot, index_mle",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "143",
-        "initial_points": "3420",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "3563",
-        "problem": "verified-ethereum",
-        "returned_points": "260",
-        "total_award_budgets": "103850",
-        "total_awarded": "103460",
-        "total_impact_points": "2166",
-        "total_initial_points": "101294",
-        "total_note_points": "11700",
-        "total_reserved_points": "390",
-        "total_returned_points": "19154",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-420-9f5fae56a03f-c34fe843e13e",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-409-5bee9ce2526d-91e67837619a",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse is demonstrated in sim_turn: Sc.sim_sumcheck discharges the sumcheck simulation, Sc.sim_scalars handles all three child-table reads, and Sc.sim_samples and Sc.sim_bind establish challenge sampling and continuation-preserving composition. These results feed sim_layers and sim_gkr, rather than serving only as imports or the final uses wrapper. Replacing this dependency would require reproving implementation-to-specification simulations, not substituting routine library facts. The transcript-loop layer and the downstream GKR layer have distinct mathematical obligations, so the e",
-            "reason_hash": "2c4252d89e758a780f14480cdc37b2034cc566f39031d32dbf63f141fa069292"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The downstream independently proves the GKR layer traversal, product checks, multilinear-evaluation compatibility and length invariants; the award credits only the earlier simulation results actually reused. No circular attribution or duplicated award is established. The remaining 33 points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
-      },
-      "dependencies": [
-        "pr-409-5bee9ce2526d-91e67837619a"
-      ],
-      "report": "reports/pr-420-9f5fae56a03f-c34fe843e13e.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
-      "updatedAt": "2026-12-09T00:37:39.727Z",
-      "commentId": 7535442436,
-      "needsResume": true
     },
     {
       "id": "pr-418-240b8139058b-a1b7886b288d",
