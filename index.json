@@ -15,6 +15,23 @@
       "title": "leanVM's table phase is sound: a false bus total or JUMP constraint sum survives the xi batching and table sumcheck for at most (4+3n)/2^128",
       "status": "credited",
       "points": "304",
+      "walletTotalPoints": {
+        "impact_points": "51",
+        "initial_points": "17492",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17543",
+        "problem": "verified-ethereum",
+        "returned_points": "5972",
+        "total_award_budgets": "110425",
+        "total_awarded": "110095",
+        "total_impact_points": "2459",
+        "total_initial_points": "107636",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20236",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -43,9 +60,9 @@
       ],
       "report": "reports/pr-445-9a67a8b2f84f-6f7ccbdfd915.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48243917970",
-      "updatedAt": "2026-12-09T06:46:59.380Z",
+      "updatedAt": "2026-12-09T06:47:06.405Z",
       "commentId": 7541096030,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-446-f9374442d19d-e0070481c91e",
