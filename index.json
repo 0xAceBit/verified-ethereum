@@ -15,6 +15,23 @@
       "title": "leanVM's sumcheck verifier is sound over all its rounds: a false claim survives k rounds for at most k(count-1)/2^128 of the challenges",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "106250",
+        "total_awarded": "106050",
+        "total_impact_points": "2345",
+        "total_initial_points": "103705",
+        "total_note_points": "11700",
+        "total_reserved_points": "200",
+        "total_returned_points": "19645",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-427-de7aef3b10b2-8e66c36925f9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48204398006",
-      "updatedAt": "2026-12-09T02:11:24.187Z",
+      "updatedAt": "2026-12-09T02:11:29.985Z",
       "commentId": 7536966666,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-429-87844c667a12-7b47ae39e9e6",
