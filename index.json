@@ -15,6 +15,23 @@
       "title": "leanVM batching proof of work in the random-permutation model: an honest prover trying N nonces finds none with probability <= (3/4 + o(1))^N + 2^-128",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "51",
+        "initial_points": "16744",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16795",
+        "problem": "verified-ethereum",
+        "returned_points": "5864",
+        "total_award_budgets": "107375",
+        "total_awarded": "107045",
+        "total_impact_points": "2345",
+        "total_initial_points": "104700",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "19740",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-432-eaf6ac519766-51019f064bb0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48204398006",
-      "updatedAt": "2026-12-09T02:32:43.906Z",
+      "updatedAt": "2026-12-09T02:32:49.259Z",
       "commentId": 7537552621,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-431-6530626e275d-9100b4838d0b",
