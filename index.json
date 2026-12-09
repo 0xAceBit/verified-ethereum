@@ -15,13 +15,30 @@
       "title": "leanVM: the stable prover's Dense WHIR table matches the direct inner products",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "verified-ethereum",
+        "returned_points": "65",
+        "total_award_budgets": "110425",
+        "total_awarded": "110095",
+        "total_impact_points": "2459",
+        "total_initial_points": "107636",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20236",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-447-9d0c84993d0d-3aa710877c1d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48247566520",
-      "updatedAt": "2026-12-09T07:11:34.578Z",
+      "updatedAt": "2026-12-09T07:11:41.784Z",
       "commentId": 7543039429,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-445-9a67a8b2f84f-6f7ccbdfd915",
