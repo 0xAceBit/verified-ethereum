@@ -15,15 +15,32 @@
       "title": "leanVM Rust verify_bus_balance simulates the imported verifyBusBalance under run when its four index conditions hold, and returns no Ok when one fails",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "353",
+        "initial_points": "4430",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4783",
+        "problem": "verified-ethereum",
+        "returned_points": "370",
+        "total_award_budgets": "110425",
+        "total_awarded": "110030",
+        "total_impact_points": "2438",
+        "total_initial_points": "107592",
+        "total_note_points": "11700",
+        "total_reserved_points": "395",
+        "total_returned_points": "20192",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-420-9f5fae56a03f-c34fe843e13e"
       ],
       "report": "reports/pr-446-f9374442d19d-e0070481c91e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48243917970",
-      "updatedAt": "2026-12-09T06:36:45.408Z",
+      "updatedAt": "2026-12-09T06:36:54.926Z",
       "commentId": 7541225462,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-444-24e22330e350-f83a3de91bc9",
