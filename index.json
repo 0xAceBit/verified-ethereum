@@ -15,6 +15,23 @@
       "title": "Characterize valid jump-free leanISA executions by exact per-slot checks",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "6300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "6300",
+        "problem": "verified-ethereum",
+        "returned_points": "1640",
+        "total_award_budgets": "104325",
+        "total_awarded": "104030",
+        "total_impact_points": "2197",
+        "total_initial_points": "101833",
+        "total_note_points": "11700",
+        "total_reserved_points": "295",
+        "total_returned_points": "19313",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-422-5983c5bd3060-51455ea331bb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
-      "updatedAt": "2026-12-09T00:49:16.665Z",
+      "updatedAt": "2026-12-09T00:49:22.262Z",
       "commentId": 7535774182,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-421-9d6b12d68696-c0547ba42f6b",
