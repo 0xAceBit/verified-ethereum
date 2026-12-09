@@ -15,6 +15,23 @@
       "title": "leanVM stackOffsets produces an aligned partition of the used stack prefix",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "6850",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "6850",
+        "problem": "verified-ethereum",
+        "returned_points": "1750",
+        "total_award_budgets": "107600",
+        "total_awarded": "107270",
+        "total_impact_points": "2345",
+        "total_initial_points": "104925",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "19785",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-433-79a03c6700fb-164cf9152228.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48204398006",
-      "updatedAt": "2026-12-09T02:42:26.793Z",
+      "updatedAt": "2026-12-09T02:42:32.308Z",
       "commentId": 7537638922,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-432-eaf6ac519766-51019f064bb0",
