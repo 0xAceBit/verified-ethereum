@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Completeness of leanVM's bytecode-claim batching: honest hints defer a holding claim for every nonce that passes the grind",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "20",
         "initial_points": "16205",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-421-9d6b12d68696-c0547ba42f6b",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-421-9d6b12d68696-c0547ba42f6b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48191031623",
-      "updatedAt": "2026-12-09T00:39:19.018Z",
+      "updatedAt": "2026-12-09T00:39:26.989Z",
       "commentId": 7535394251,
       "needsResume": true
     },
